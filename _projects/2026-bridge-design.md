@@ -25,7 +25,7 @@ permalink: /projects/pedestrian-truss-bridge/
 
 The two longitudinal trusses must share the pedestrian loading symmetrically. Include member self-weight in the final verification. Members must be straight, the configuration rigid, and the bridge symmetric about its centerline.
 
-## ★ Cocept Design & Truss Geometry
+## ★ Concept Design & Truss Geometry
 
 With all engineering design problems, we must first decide where we can even begin. With our established design criteria outline aboved, we have creative freedom on what our truss configuration will look like.
 
@@ -37,37 +37,36 @@ Now, Pratt and Howe trusses are relatively similar in appearance, with the main 
 
 With this in mind, I compared the Pratt and Warren configurations under the same loading conditions and with comparable geometries to determine which has greater potential for weight minimization while still meeting our established design criteria.
 
+### Quantitative Comparison: Pratt vs. Warren
+
+### ★ Truss Design and Sketches
+
+### ★ Loads and Free-Body Diagrams
 
 
-
-## ★ Truss Design and Sketches
-
-## ★ Loads and Free-Body Diagrams
-
-
-## ★ Member Forces
+### ★ Member Forces
 
 
 | Member | Length (m) | Axial force (kN) | Tension / compression |
 |---|---:|---:|---|
 | [Member ID] | — | — | — |
 
-## ★ Material and Member Dimensions
+### ★ Material and Member Dimensions
 
 
 | Member / group | Material | Section dimensions | Area | Second moment of area |
 |---|---|---|---|---|
 | [ID] | — | — | — | — |
 
-## ★ Factor of Safety and Buckling
+### ★ Factor of Safety and Buckling
 
 | Member / group | Governing failure mode | Factor of safety |
 |---|---|---:|
 | [ID] | — | — |
 
-## ★ Deflection
+### ★ Deflection
 
-## ★ Weight Optimization
+### ★ Weight Optimization
 
 | Iteration | Total truss mass (kg) | Minimum factor of safety | Maximum deflection (mm) |
 |---|---:|---:|---:|
