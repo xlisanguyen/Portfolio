@@ -1,0 +1,91 @@
+---
+layout: project
+title: Lightweight Pedestrian Truss Bridge
+featured: true
+image: /assets/images/truss-bridge/placeholder.svg
+imagealt: Project cover placeholder
+permalink: /projects/pedestrian-truss-bridge/
+---
+
+## ★ Project Overview
+
+
+## ★ Design Requirements
+
+| Parameter | Requirement |
+|---|---|
+| Bridge span | 12 m |
+| Truss height | 2.0–3.0 m |
+| Bridge width | 2.0 m |
+| Total pedestrian load | 30 kN, uniformly distributed |
+| Minimum factor of safety | 2.0 |
+| Maximum vertical deflection | 25 mm |
+| Supports | Pin and roller |
+| Structural configuration | Planar, pin-jointed truss |
+
+The two longitudinal trusses must share the pedestrian loading symmetrically. Include member self-weight in the final verification. Members must be straight, the configuration rigid, and the bridge symmetric about its centerline.
+
+## ★ Cocept Design & Truss Geometry
+
+With all engineering design problems, we must first decide where we can even begin. With our established design criteria outline aboved, we have creative freedom on what our truss configuration will look like.
+
+Immediately, I knew I wanted to do a flat truss design since they’re typically lighter and work well for short connections. Before getting into the calculations, I thought about the bridges I’ve personally walked on just to get a few ideas. The Fall Creek Suspension Bridge here in Ithaca is a 270-foot-long pedestrian wire suspension bridge spanning Fall Creek Gorge near Cornell University. It appears to incorporate a Warren truss configuration with vertical members. I will say, if you’ve ever walked across this bridge, it feels quite wobbly and, frankly, a little scary. Though this is likely due in part to its length and flexible cable suspension system, stiffness was something I really wanted to consider when developing my own design. While I drew some initial inspiration from the Warren truss used in this bridge, I still wanted to consider other configurations before settling on a design. For simplicity and convention, I decided to explore the Pratt, Warren, and Howe trusses for our lightweight pedestrian bridge. 
+
+Considering that our bridge is only 12 meters long, I didn’t see much reason to immediately jump into more complicated configurations such as the K or Baltimore truss. While these designs have their own structural advantages, the additional members and connections could introduce unnecessary weight and complexity. 
+
+Now, Pratt and Howe trusses are relatively similar in appearance, with the main difference being the orientation of their diagonal members. Under typical vertical loading, the interior diagonals of a Pratt truss primarily experience tension, whereas those of a Howe truss generally experience compression. Since compression introduces the additional concern of buckling, I decided to move on with just analyzing the Pratt design as opposed to the Howe to cut out some extra calculations.
+
+With this in mind, I compared the Pratt and Warren configurations under the same loading conditions and with comparable geometries to determine which has greater potential for weight minimization while still meeting our established design criteria.
+
+
+
+
+## ★ Truss Design and Sketches
+
+## ★ Loads and Free-Body Diagrams
+
+
+## ★ Member Forces
+
+
+| Member | Length (m) | Axial force (kN) | Tension / compression |
+|---|---:|---:|---|
+| [Member ID] | — | — | — |
+
+## ★ Material and Member Dimensions
+
+
+| Member / group | Material | Section dimensions | Area | Second moment of area |
+|---|---|---|---|---|
+| [ID] | — | — | — | — |
+
+## ★ Factor of Safety and Buckling
+
+| Member / group | Governing failure mode | Factor of safety |
+|---|---|---:|
+| [ID] | — | — |
+
+## ★ Deflection
+
+## ★ Weight Optimization
+
+| Iteration | Total truss mass (kg) | Minimum factor of safety | Maximum deflection (mm) |
+|---|---:|---:|---:|
+| [ID] | — | — | — |
+
+## ★ Final Design and Conclusion
+
+[Insert final design drawing and discuss limitations.]
+
+| Requirement | Final result | Status |
+|---|---|---|
+| Span | — | Pending |
+| Height | — | Pending |
+| Width | — | Pending |
+| Load including member self-weight | — | Pending |
+| Minimum factor of safety | — | Pending |
+| Maximum vertical deflection | — | Pending |
+| Rigidity and symmetry | — | Pending |
+| Total truss weight | — | Report result |
+
+## ★ References
