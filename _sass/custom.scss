@@ -501,3 +501,15 @@ main {
     animation: none !important;
   }
 }
+
+// Give engineering project pages extra space for diagrams and tables.
+main.container:has(> article.project) {
+  width: 94%;
+  max-width: 1200px;
+}
+.project-hero {
+  width: 100%;
+  max-width: 100%;
+  left: auto;
+  transform: none;
+}
