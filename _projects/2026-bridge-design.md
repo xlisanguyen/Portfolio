@@ -46,32 +46,35 @@ With this in mind, I compared the Pratt and Warren configurations under the same
   <img src="{{ '/assets/images/IMG_0312.PNG' | relative_url }}" alt="Truss design sketch 2" style="flex: 1 1 260px; width: 48%; min-width: 0; height: auto;">
 </div>
 
-### [2] Loads and Free-Body Diagrams
+### Calculations: 
+[2] 
+
+### [3] Loads and Free-Body Diagrams
 
 
-### [3] Member Forces
+### [4] Member Forces
 
 
 | Member | Length (m) | Axial force (kN) | Tension / compression |
 |---|---:|---:|---|
 | [Member ID] | — | — | — |
 
-### [4] Material and Member Dimensions
+### [5] Material and Member Dimensions
 
 
 | Member / group | Material | Section dimensions | Area | Second moment of area |
 |---|---|---|---|---|
 | [ID] | — | — | — | — |
 
-### [5] Factor of Safety and Buckling
+### [7] Factor of Safety and Buckling
 
 | Member / group | Governing failure mode | Factor of safety |
 |---|---|---:|
 | [ID] | — | — |
 
-### [6] Deflection
+### [8] Deflection
 
-### [7] Weight Optimization
+### [9] Weight Optimization
 
 | Iteration | Total truss mass (kg) | Minimum factor of safety | Maximum deflection (mm) |
 |---|---:|---:|---:|
