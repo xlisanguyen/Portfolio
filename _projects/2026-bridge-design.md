@@ -41,6 +41,11 @@ With this in mind, I compared the Pratt and Warren configurations under the same
 
 ### [1] Truss Design and Sketches
 
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start;">
+  <img src="{{ '/assets/images/IMG_0311.PNG' | relative_url }}" alt="Truss design sketch 1" style="flex: 1 1 260px; width: 48%; min-width: 0; height: auto;">
+  <img src="{{ '/assets/images/IMG_0312.PNG' | relative_url }}" alt="Truss design sketch 2" style="flex: 1 1 260px; width: 48%; min-width: 0; height: auto;">
+</div>
+
 ### [2] Loads and Free-Body Diagrams
 
 
