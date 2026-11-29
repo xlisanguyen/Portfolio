@@ -11,7 +11,7 @@ Mechanical engineering student with experience in robotics, CAD, prototyping and
 ## Education
 
 **Cornell University** — B.S. in Mechanical Engineering  
-Expected graduation: December 2028
+Expected graduation: May 2029
 
 ## Engineering Experience
 
