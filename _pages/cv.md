@@ -3,58 +3,44 @@ layout: cv
 title: CV
 permalink: /cv/
 ---
+
 # Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
-
-
----
-
-## Objective
-One or two sentences: what you are studying, and what you are looking for next.
-
----
+Mechanical engineering student with experience in robotics, CAD, prototyping and mechanical systems research.
 
 ## Education
-- **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
 
----
+**Cornell University** — B.S. in Mechanical Engineering  
+Expected graduation: December 2028
 
-## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+## Engineering Experience
 
----
+**Aerospace Adversary Lab — Undergraduate Research Assistant**  
+September 2026 – Present
 
-## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- Support drone hardware development for the Magpie Project, including mechanical design and electronics integration.
 
----
+**Cornell CUP Robotics — Mechanical Engineer**  
+Starting November 2025
 
-## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+- Designed steering and chassis components for an AR Kart robot.
+- Created CAD renderings for submarine project documentation and supported fabrication equipment maintenance.
 
----
+## Additional Experience
 
-## Achievements & Certifications
-- Certification, issuing organization, year  
+**Le & Chang Family Urgent Care — Medical Assistant**  
+November 2023 – April 2025
 
----
+- Supported patient care and clinical operations.
 
-## Extracurricular Activities
-- Member of a club or project team  
+**Worcester Public Schools — Robotics Camp Counselor**  
+June – July 2023
 
----
+- Taught elementary school students robotics and block-based programming using VEX IQ.
 
-## References
-Available upon request.
+## Technical Skills
 
+- **CAD and analysis:** SolidWorks, Inventor, Onshape, Fusion 360, Autodesk FEA and MATLAB.
+- **Fabrication:** CNC milling, lathe operation, 3D printing, laser cutting and soldering.
+- **Robotics:** Arduino, Betaflight and QGroundControl.
+- **Documentation:** Technical drawings, schematics and CAD rendering.
