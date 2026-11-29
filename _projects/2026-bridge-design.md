@@ -25,7 +25,7 @@ permalink: /projects/pedestrian-truss-bridge/
 
 The two longitudinal trusses must share the pedestrian loading symmetrically. Include member self-weight in the final verification. Members must be straight, the configuration rigid, and the bridge symmetric about its centerline.
 
-## ★ Concept Design & Truss Geometry
+## ★ Concept Design & Truss Configuration
 
 With all engineering design problems, we must first decide where we can even begin. With our established design criteria outline aboved, we have creative freedom on what our truss configuration will look like.
 
