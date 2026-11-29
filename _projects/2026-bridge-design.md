@@ -37,36 +37,36 @@ Now, Pratt and Howe trusses are relatively similar in appearance, with the main 
 
 With this in mind, I compared the Pratt and Warren configurations under the same loading conditions and with comparable geometries to determine which has greater potential for weight minimization while still meeting our established design criteria.
 
-### Quantitative Comparison: Pratt vs. Warren
+## ★ Quantitative Comparison: Pratt vs. Warren
 
-### ★ Truss Design and Sketches
+### [1] Truss Design and Sketches
 
-### ★ Loads and Free-Body Diagrams
+### [2] Loads and Free-Body Diagrams
 
 
-### ★ Member Forces
+### [3] Member Forces
 
 
 | Member | Length (m) | Axial force (kN) | Tension / compression |
 |---|---:|---:|---|
 | [Member ID] | — | — | — |
 
-### ★ Material and Member Dimensions
+### [4] Material and Member Dimensions
 
 
 | Member / group | Material | Section dimensions | Area | Second moment of area |
 |---|---|---|---|---|
 | [ID] | — | — | — | — |
 
-### ★ Factor of Safety and Buckling
+### [5] Factor of Safety and Buckling
 
 | Member / group | Governing failure mode | Factor of safety |
 |---|---|---:|
 | [ID] | — | — |
 
-### ★ Deflection
+### [6] Deflection
 
-### ★ Weight Optimization
+### [7] Weight Optimization
 
 | Iteration | Total truss mass (kg) | Minimum factor of safety | Maximum deflection (mm) |
 |---|---:|---:|---:|
