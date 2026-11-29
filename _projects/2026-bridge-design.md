@@ -49,7 +49,13 @@ With this in mind, I compared the Pratt and Warren configurations under the same
 ### Calculations: 
 [2] 
 
+<img src="{{ '/assets/images/Static%20conditions' | relative_url }}" alt="Static conditions" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
+
 ### [3] Loads and Free-Body Diagrams
+
+<img src="{{ '/assets/images/Loads1' | relative_url }}" alt="Load calculations" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
+
+<img src="{{ '/assets/images/Rxn1' | relative_url }}" alt="Reaction calculations and free-body diagram" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
 
 
 ### [4] Member Forces
