@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Merriweather:opsz,wght@18..144,400..700&display=swap">
-  <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}{% if page.url == '/projects/pedestrian-truss-bridge/' %}?v=white-bg-2{% endif %}">
 </head>
 
 <body{% if page.url == '/projects/pedestrian-truss-bridge/' %} class="bridge-theme"{% endif %}>
