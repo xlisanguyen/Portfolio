@@ -143,3 +143,30 @@ With this in mind, I compared the Pratt and Warren configurations under the same
 [1] For adding tables into GitHub: https://www.tablesgenerator.com/markdown_tables?utm_source=chatgpt.com
   
 [2] Fall Creek Bridge Info: https://www.bridgehunter.com/bridges/83894
+
+<small><em>Note: Due to difficulties with HTML coding, ChatGPT was used solely to formatting purposed under **[1] Truss Design and Sketches** section. No AI usage was implemented for calculations or other parts. Happy to provide other documentation history concerning notes and organization upon request (Google Docs history). 
+
+AI Usage Documentation:
+Purpose: image formatting under [1] Truss Design and Sketches.
+Prompt: "i have two tables and two images
+      | Member Type | Quantity | Individual Length (m) | Total Length (m) |
+      |---|---:|---:|---:|
+      | Bottom Chord | 6 | 2.000 | 12.000 |
+      | Top Chord | 4 | 2.000 | 8.000 |
+      | Vertical | 5 | 2.500 | 12.500 |
+      | Diagonal | 6 | 3.202 | 19.209 |
+      | **Total** | **21** | | **51.709** |
+      
+      | Member Type | Quantity | Individual Length (m) | Total Length (m) |
+      |---|---:|---:|---:|
+      | Bottom Chord | 6 | 2.000 | 12.000 |
+      | Top Chord | 5 | 2.000 | 10.000 |
+      | Diagonal | 12 | 2.693 | 32.311 |
+      | **Total** | **23** | | **54.311** |
+
+can you format it so that when i add into my github website code  they are side by side underneath the side by side images.""
+**note: image file of sketches was uploaded
+
+AI Output: ChatGPT generated HTML code using a flexbox layout to display the sketches and their corresponding tables side by side. Represented in the code. 
+
+No further iterations were requested. All other formatting changes were done by myself, including but not limited to background color, page width, text format. 
