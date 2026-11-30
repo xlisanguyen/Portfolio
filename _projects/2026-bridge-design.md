@@ -138,6 +138,7 @@ With this in mind, I compared the Pratt and Warren configurations under the same
 | Total truss weight | — | Report result |
 
 ## ★ References
-[1] For adding tables into GitHub: https://www.tablesgenerator.com/markdown_tables?utm_source=chatgpt.com
 
+[1] For adding tables into GitHub: https://www.tablesgenerator.com/markdown_tables?utm_source=chatgpt.com
+  
 [2] Fall Creek Bridge Info: https://www.bridgehunter.com/bridges/83894
