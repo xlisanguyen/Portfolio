@@ -151,7 +151,7 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 <div style="font-size: 0.75rem; line-height: 1.5; font-style: italic;">
 
 
-<p>Note: After an hour of just trying to get the images to be side by side, I accepted human defeat. Due to difficulties with HTML coding, ChatGPT was used solely for formatting purposes under the <strong>[1] Truss Design and Sketches</strong> section. No AI usage was implemented for calculations or other parts. Happy to provide other documentation history concerning notes and organization upon request (Google Docs history). You should also be able to see my coding history in the repository.</p>
+<p>Note: After an hour of just trying to get the images to be side by side, I accepted human defeat. Due to difficulties with HTML coding, ChatGPT was used solely for formatting purposes under the [1] Truss Design and Sketches section. No AI usage was implemented for calculations or other parts. Happy to provide other documentation history concerning notes and organization upon request (Google Docs history). You should also be able to see my coding history in the repository.</p>
 
 <details>
   <summary style="cursor: pointer;"><strong>AI Usage Documentation</strong></summary>
