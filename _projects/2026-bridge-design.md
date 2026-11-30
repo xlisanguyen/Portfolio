@@ -82,7 +82,7 @@ With this in mind, I compared the Pratt and Warren configurations under the same
 | Members | 21 | 23 |
 | Total Member Length (m) | 51.709 | 54.311 |
 
-### Additional Calculations: 
+## Additional Calculations: 
 ### [2]
 
 
