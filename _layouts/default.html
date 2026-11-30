@@ -21,7 +21,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Merriweather:opsz,wght@18..144,400..700&display=swap">
-  <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}{% if page.url == '/projects/pedestrian-truss-bridge/' %}?v=white-bg-2{% endif %}">
+  <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}{% if page.url == '/projects/pedestrian-truss-bridge/' %}?v=white-bg-3{% endif %}">
+  {% if page.url == '/projects/pedestrian-truss-bridge/' %}
+  <style>
+    html, body.bridge-theme, body.bridge-theme main, body.bridge-theme article.project, body.bridge-theme footer { background-color: #ffffff !important; }
+    body.bridge-theme, body.bridge-theme * { color: #000000 !important; }
+    body.bridge-theme h1, body.bridge-theme h2, body.bridge-theme h3, body.bridge-theme h4 { font-weight: 700 !important; }
+    body.bridge-theme header { background-color: #fff5f8 !important; }
+    body.bridge-theme main table { background-color: #ffffff; border: 2px solid #b77b95; border-collapse: collapse; }
+    body.bridge-theme main th, body.bridge-theme main td { border: 1px solid #b77b95; }
+    body.bridge-theme main th { background-color: #fbe8ef !important; }
+    body.bridge-theme main tbody tr:nth-child(even) { background-color: #fff9fb; }
+  </style>
+  {% endif %}
 </head>
 
 <body{% if page.url == '/projects/pedestrian-truss-bridge/' %} class="bridge-theme"{% endif %}>
