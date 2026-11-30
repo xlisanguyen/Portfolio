@@ -82,11 +82,11 @@ With this in mind, I compared the Pratt and Warren configurations under the same
 | Members | 21 | 23 |
 | Total Member Length (m) | 51.709 | 54.311 |
 
-Note: If both designs used the same material and cross-sectional area, the Pratt would already be lighter just based on this info. 
+Note: If both designs used the same material and cross-sectional area, the Pratt would already be lighter just based on this info.
 
-## Additional Calculations: 
+## Additional Calculations:
+
 ### [2]
-
 
 <img src="{{ '/assets/images/Static%20conditions' | relative_url }}" alt="Static conditions" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
 
