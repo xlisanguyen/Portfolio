@@ -108,7 +108,7 @@ With this in mind, I compared the Pratt and Warren configurations under the same
 |---|---|---|---|---|
 | [ID] | — | — | — | — |
 
-### [7] Factor of Safety and Buckling
+### [7] Factor of Safety
 
 | Member / group | Governing failure mode | Factor of safety |
 |---|---|---:|
