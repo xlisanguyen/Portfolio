@@ -144,11 +144,21 @@ With this in mind, I compared the Pratt and Warren configurations under the same
   
 [2] Fall Creek Bridge Info: https://www.bridgehunter.com/bridges/83894
 
-<small><em>Note: Due to difficulties with HTML coding, ChatGPT was used solely to formatting purposed under **[1] Truss Design and Sketches** section. No AI usage was implemented for calculations or other parts. Happy to provide other documentation history concerning notes and organization upon request (Google Docs history). 
+<hr>
 
-AI Usage Documentation:
-Purpose: image formatting under [1] Truss Design and Sketches.
-Prompt: "i have two tables and two images
+<div style="font-size: 0.75rem; line-height: 1.5; font-style: italic;">
+
+<p>Note: After an hour of just trying to get the images to be side by side, I accepted human defeat.Due to difficulties with HTML coding, ChatGPT was used solely for formatting purposes under <strong>[1] Truss Design and Sketches</strong>strong> section. No AI usage was implemented for calculations or other parts. Happy to provide other documentation history concerning notes and organization upon request (Google Docs history). you should also able to see my coding history in the repository</p>p>
+
+<details>
+  <summary style="cursor: pointer;">AI Usage Documentation</summary>summary>
+
+  <p><strong>Purpose:</strong>strong> image formatting under [1] Truss Design and Sketches.</p>p>
+
+  <p><strong>Prompt:</strong>strong></p>p>
+
+  <pre style="font-family: inherit; font-size: inherit; font-style: italic; white-space: pre-wrap;">
+    ""i have two tables and two images
       | Member Type | Quantity | Individual Length (m) | Total Length (m) |
       |---|---:|---:|---:|
       | Bottom Chord | 6 | 2.000 | 12.000 |
@@ -156,7 +166,7 @@ Prompt: "i have two tables and two images
       | Vertical | 5 | 2.500 | 12.500 |
       | Diagonal | 6 | 3.202 | 19.209 |
       | **Total** | **21** | | **51.709** |
-      
+
       | Member Type | Quantity | Individual Length (m) | Total Length (m) |
       |---|---:|---:|---:|
       | Bottom Chord | 6 | 2.000 | 12.000 |
@@ -164,9 +174,14 @@ Prompt: "i have two tables and two images
       | Diagonal | 12 | 2.693 | 32.311 |
       | **Total** | **23** | | **54.311** |
 
-can you format it so that when i add into my github website code  they are side by side underneath the side by side images.""
-**note: image file of sketches was uploaded
+can you format it so that when i add into my github website code they are side by side underneath the side by side images."
+</pre>
 
-AI Output: ChatGPT generated HTML code using a flexbox layout to display the sketches and their corresponding tables side by side. Represented in the code. 
+<p><strong>note:</strong> image file of sketches was uploaded</p>
+<p>AI Output: ChatGPT generated HTML code using a flexbox layout to display the sketches and their corresponding tables side by side. Represented in the code.</p>
 
-No further iterations were requested. All other formatting changes were done by myself, including but not limited to background color, page width, text format. 
+
+<p>No further iterations were requested. All other formatting changes were done by myself with the use of google, YouTube tutorials, prior knowledge of other coding languages, hair pulling, frustration, and Gatorade. Self creative formatting edits include, but is not limited to, background color, page width, text formatted, etc...</p>p>
+
+</details>
+</details>div></p>
