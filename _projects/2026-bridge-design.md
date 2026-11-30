@@ -44,6 +44,18 @@ With this in mind, I compared the Pratt and Warren configurations under the same
 <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start;">
   <div style="flex: 1 1 260px; min-width: 0;">
     <img src="{{ '/assets/images/IMG_0311.PNG' | relative_url }}" alt="Pratt truss sketch" style="width: 100%; height: auto;">
+    <div style="overflow-x: auto; margin-top: 12px;">
+      <table>
+        <thead><tr><th>Member Type</th><th>Quantity</th><th>Individual Length (m)</th><th>Total Length (m)</th></tr></thead>
+        <tbody>
+          <tr><td>Bottom Chord</td><td>6</td><td>2.000</td><td>12.000</td></tr>
+          <tr><td>Top Chord</td><td>4</td><td>2.000</td><td>8.000</td></tr>
+          <tr><td>Vertical</td><td>5</td><td>2.500</td><td>12.500</td></tr>
+          <tr><td>Diagonal</td><td>6</td><td>3.202</td><td>19.209</td></tr>
+          <tr><td><strong>Total</strong></td><td><strong>21</strong></td><td></td><td><strong>51.709</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
   <div style="flex: 1 1 260px; min-width: 0;">
     <img src="{{ '/assets/images/IMG_0312.PNG' | relative_url }}" alt="Warren truss sketch" style="width: 100%; height: auto;">
