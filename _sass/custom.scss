@@ -513,3 +513,50 @@ main.container:has(> article.project) {
   left: auto;
   transform: none;
 }
+
+
+// Bridge project only: rose palette and complete table gridlines.
+body.bridge-theme {
+  background-color: #fff5f8;
+  color: #34242d;
+}
+.bridge-theme header {
+  background: #fce4ec;
+  border-bottom-color: #d9a1b7;
+}
+.bridge-theme .navbar-brand,
+.bridge-theme .navbar { color: #78334f; }
+.bridge-theme .navbar {
+  --bs-navbar-color: #78334f;
+  --bs-navbar-hover-color: #a12d59;
+}
+.bridge-theme .project h1 { color: #802c50; }
+.bridge-theme .project h2 {
+  color: #802c50;
+  border-bottom: 1px solid #d9a1b7;
+  padding-bottom: .5rem;
+}
+.bridge-theme .project h3 { color: #8b3b5d; }
+.bridge-theme main a { color: #96345d; }
+.bridge-theme .site-footer { border-color: #d9a1b7; color: #78334f; }
+.bridge-theme main table {
+  border: 2px solid #b77b95;
+  background: #fff;
+  border-collapse: collapse;
+}
+.bridge-theme main th,
+.bridge-theme main td {
+  border: 1px solid #b77b95;
+  padding: .6rem .65rem;
+  vertical-align: middle;
+  overflow-wrap: normal;
+}
+.bridge-theme main th {
+  background: #f5d5e2;
+  color: #64243e;
+}
+.bridge-theme main tbody tr:nth-child(even) { background: #fff3f7; }
+.bridge-theme main tbody tr:hover { background: #fce5ee; }
+@media print {
+  body.bridge-theme { background: #fff; color: #000; }
+}
