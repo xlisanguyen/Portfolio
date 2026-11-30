@@ -517,11 +517,11 @@ main.container:has(> article.project) {
 
 // Bridge project only: rose palette and complete table gridlines.
 body.bridge-theme {
-  background-color: #fff5f8;
+  background-color: #fffdfE;
   color: #34242d;
 }
 .bridge-theme header {
-  background: #fce4ec;
+  background: #fff5f8;
   border-bottom-color: #d9a1b7;
 }
 .bridge-theme .navbar-brand,
@@ -530,13 +530,14 @@ body.bridge-theme {
   --bs-navbar-color: #78334f;
   --bs-navbar-hover-color: #a12d59;
 }
-.bridge-theme .project h1 { color: #802c50; }
+.bridge-theme .project h1 { color: #50152e; font-weight: 800; }
 .bridge-theme .project h2 {
-  color: #802c50;
+  color: #50152e;
+  font-weight: 700;
   border-bottom: 1px solid #d9a1b7;
   padding-bottom: .5rem;
 }
-.bridge-theme .project h3 { color: #8b3b5d; }
+.bridge-theme .project h3 { color: #60213c; font-weight: 700; }
 .bridge-theme main a { color: #96345d; }
 .bridge-theme .site-footer { border-color: #d9a1b7; color: #78334f; }
 .bridge-theme main table {
@@ -552,10 +553,10 @@ body.bridge-theme {
   overflow-wrap: normal;
 }
 .bridge-theme main th {
-  background: #f5d5e2;
+  background: #fbe8ef;
   color: #64243e;
 }
-.bridge-theme main tbody tr:nth-child(even) { background: #fff3f7; }
+.bridge-theme main tbody tr:nth-child(even) { background: #fff9fb; }
 .bridge-theme main tbody tr:hover { background: #fce5ee; }
 @media print {
   body.bridge-theme { background: #fff; color: #000; }
