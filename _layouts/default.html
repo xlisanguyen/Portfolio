@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
 </head>
 
-<body>
+<body{% if page.url == '/projects/pedestrian-truss-bridge/' %} class="bridge-theme"{% endif %}>
 
   <header>
     <nav class="navbar navbar-expand-lg">
