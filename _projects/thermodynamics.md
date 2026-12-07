@@ -57,9 +57,11 @@ table [1]:
 
 Given:
 
+<div style="border: 1px solid black; padding: 8px; margin-left: 30px; width: fit-content;" markdown="0">
 $$
 T_e = T_1 = T_4 = 5^\circ\mathrm{C}
 $$
+</div>
 
 Using the saturation-pressure relation:
 
@@ -83,9 +85,11 @@ $$
 
 Given:
 
+<div style="border: 1px solid black; padding: 8px; margin-left: 30px; width: fit-content;" markdown="0">
 $$
 T_c = T_3 = 50^\circ\mathrm{C}
 $$
+</div>
 
 Using the saturation-pressure relation:
 
