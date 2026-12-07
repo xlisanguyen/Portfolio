@@ -61,8 +61,6 @@ $$
 T_e = T_1 = T_4 = 5^\circ\mathrm{C}
 $$
 
-Using the saturation-pressure relation:
-
 $$
 P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(T_e)
 $$
@@ -87,8 +85,6 @@ $$
 T_c = T_3 = 50^\circ\mathrm{C}
 $$
 
-Using the saturation-pressure relation:
-
 $$
 P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(T_c)
 $$
@@ -107,20 +103,18 @@ $$
 
 ### A.3 Compressor Pressure Ratio
 
-Using absolute pressures:
+<u>Given:</u> Absolute pressures
 
 $$
 r_p = \frac{P_{\mathrm{discharge}}}{P_{\mathrm{suction}}}
 $$
-
-For this cycle:
 
 $$
 r_p = \frac{P_2}{P_1}
 = \frac{P_{\mathrm{sat}}(T_c)}{P_{\mathrm{sat}}(T_e)}
 $$
 
-For R-1234yf:
+R-1234yf:
 
 $$
 r_{p,\mathrm{1234yf}} = \frac{13.023\ \mathrm{bar\ (abs)}}{3.73075\ \mathrm{bar\ (abs)}}
@@ -136,7 +130,7 @@ r_{p,\mathrm{1234yf}} \approx 3.49
 $$
 </div>
 
-Supplied R-134a baseline gives (for comparision):
+R-134a (baseline):
 
 $$
 P_{1,\mathrm{134a}} = 3.626\ \mathrm{bar\ (abs)}
@@ -156,7 +150,7 @@ $$
 
 *note: units cancel out*
 
-Absolute change in pressure ratio(reported baseline ratio of 3.64):
+Absolute change:
 
 $$
 \Delta r_p = r_{p,\mathrm{1234yf}}-r_{p,\mathrm{134a}}
@@ -166,7 +160,7 @@ $$
 \Delta r_p = 3.490719\ldots-3.64 = -0.149281\ldots
 $$
 
-Percentage change relative to the reported R-134a baseline:
+Percentage change:
 
 $$
 \%\Delta r_p = \frac{\Delta r_p}{r_{p,\mathrm{134a}}}\times 100\%
@@ -196,10 +190,10 @@ $$
 | R-1234yf | 3.49 |
 | Percentage Change | −4.10% |
 
-The conversion to R-1234yf results in a 4.10% reduction in the compressor pressure ratio relative to the supplied R-134a baseline.
+The pressure ratio decreases by 4.10%.
 
 ## References
-[1] MAE 2210. *R-1234yf Property Tables — Textbook Format.
+[1] MAE 2210. *R-1234yf Property Tables — Textbook Format.*
 
 [2] help with LaTeX formatting: https://latexeditor.lagrida.com/
 
