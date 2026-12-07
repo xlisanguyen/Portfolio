@@ -190,8 +190,8 @@ $$
 $$
 </div>
 
-| Refrigerant | Compressor Pressure Ratio |
-|---|---:|
+| Refrigerant / Comparison | Compressor Pressure Ratio |
+| --- | ---: |
 | R-134a | 3.64 |
 | R-1234yf | 3.49 |
 | Percentage Change | −4.10% |
