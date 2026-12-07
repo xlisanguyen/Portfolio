@@ -8,7 +8,6 @@ permalink: /projects/thermodynamics/
 The system follows a conventional vapor-compression refrigeration cycle composed of four main components: a compressor, a condenser, an expansion valve, and an evaporator.
 
 The refrigerant follows the sequence:
-
 **1 → 2 → 3 → 4 → 1**
 <ul style="margin-left: 30px;">
   <li>1 → 2: Compression (ηc = 0.75)</li>
