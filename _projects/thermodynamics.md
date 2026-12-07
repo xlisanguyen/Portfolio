@@ -75,8 +75,10 @@ $$
 P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(5^\circ\mathrm{C})
 $$
 
-<div class="answer-highlight">
-\[P_1 = P_4 = 3.73075\ \mathrm{bar\ (abs)}\]
+<div class="answer-highlight" markdown="0">
+$$
+P_1 = P_4 = 3.73075\ \mathrm{bar\ (abs)}
+$$
 </div>
 
 ### A.2 Condenser Pressure
@@ -99,8 +101,10 @@ $$
 P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(50^\circ\mathrm{C})
 $$
 
-<div class="answer-highlight">
-\[P_{2s} = P_2 = P_3 = 13.023\ \mathrm{bar\ (abs)}\]
+<div class="answer-highlight" markdown="0">
+$$
+P_{2s} = P_2 = P_3 = 13.023\ \mathrm{bar\ (abs)}
+$$
 </div>
 
 ### A.3 Compressor Pressure Ratio
@@ -128,8 +132,10 @@ $$
 r_{p,\mathrm{1234yf}} = 3.490719\ldots
 $$
 
-<div class="answer-highlight">
-\[r_{p,\mathrm{1234yf}} \approx 3.49\]
+<div class="answer-highlight" markdown="0">
+$$
+r_{p,\mathrm{1234yf}} \approx 3.49
+$$
 </div>
 
 Supplied R-134a baseline gives (for comparision):
@@ -180,8 +186,10 @@ $$
 \%\Delta r_p = -4.101125\ldots\%
 $$
 
-<div class="answer-highlight">
-\[\%\Delta r_p = -4.10\%\]
+<div class="answer-highlight" markdown="0">
+$$
+\%\Delta r_p = -4.10\%
+$$
 </div>
 
 | Refrigerant | Compressor Pressure Ratio |
