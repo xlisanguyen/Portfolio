@@ -132,7 +132,7 @@ $$
 \[r_{p,\mathrm{1234yf}} \approx 3.49\]
 </div>
 
-For comparison, the supplied R-134a baseline gives:
+Supplied R-134a baseline gives (for comparision):
 
 $$
 P_{1,\mathrm{134a}} = 3.626\ \mathrm{bar\ (abs)}
@@ -152,7 +152,7 @@ $$
 
 The pressure ratios are dimensionless because the pressure units cancel.
 
-The absolute change in pressure ratio, using the reported baseline ratio of 3.64, is:
+The absolute change in pressure ratio( reported baseline ratio of 3.64):
 
 $$
 \Delta r_p = r_{p,\mathrm{1234yf}}-r_{p,\mathrm{134a}}
