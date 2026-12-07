@@ -201,6 +201,4 @@ The conversion to R-1234yf results in a 4.10% reduction in the compressor pressu
 ## References
 
 [1] MAE 2210. *R-1234yf Property Tables — Textbook Format.*
-Course-supplied spreadsheet, Temperature Table, rows 13
-and 22. Saturation properties based on the 2025 ASHRAE
-Handbook—Fundamentals (SI Edition).
+
