@@ -65,12 +65,22 @@ table [1]:
 
 ### A.1 Evaporator Pressure
 
+Given the evaporator saturation temperature and negligible pressure losses:
+
 $$
 T_e = T_1 = T_4 = 5^\circ\mathrm{C}
 $$
 
+The governing saturation-pressure relation is:
+
 $$
-P_1 = P_4 = P_{\mathrm{sat}}(5^\circ\mathrm{C})
+P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(T_e)
+$$
+
+Substituting the specified temperature and reading the supplied temperature table [1], row 13:
+
+$$
+P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(5^\circ\mathrm{C})
 $$
 
 $$
@@ -79,12 +89,22 @@ $$
 
 ### A.2 Condenser Pressure
 
+Given the condenser saturation temperature and negligible pressure losses:
+
 $$
 T_c = T_3 = 50^\circ\mathrm{C}
 $$
 
+The governing saturation-pressure relation is:
+
 $$
-P_{2s} = P_2 = P_3 = P_{\mathrm{sat}}(50^\circ\mathrm{C})
+P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(T_c)
+$$
+
+Substituting the specified temperature and reading the supplied temperature table [1], row 22:
+
+$$
+P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(50^\circ\mathrm{C})
 $$
 
 $$
@@ -93,34 +113,83 @@ $$
 
 ### A.3 Compressor Pressure Ratio
 
+The compressor pressure ratio is defined using absolute discharge and suction pressures:
+
+$$
+r_p = \frac{P_{\mathrm{discharge}}}{P_{\mathrm{suction}}}
+$$
+
+For this cycle:
+
 $$
 r_p = \frac{P_2}{P_1}
+= \frac{P_{\mathrm{sat}}(T_c)}{P_{\mathrm{sat}}(T_e)}
+$$
+
+For R-1234yf:
+
+$$
+r_{p,\mathrm{1234yf}} = \frac{13.023\ \mathrm{bar\ (abs)}}{3.73075\ \mathrm{bar\ (abs)}}
 $$
 
 $$
-r_{p,\mathrm{1234yf}} = \frac{13.023\ \mathrm{bar\ (abs)}}{3.73075\ \mathrm{bar\ (abs)}} = 3.49072
+r_{p,\mathrm{1234yf}} = 3.490719\ldots
 $$
 
 $$
 \boxed{r_{p,\mathrm{1234yf}} \approx 3.49}
 $$
 
-From the supplied R-134a baseline:
+For comparison, the supplied R-134a baseline gives:
 
 $$
-r_{p,\mathrm{134a}} = 3.64
-$$
-
-$$
-\%\ \mathrm{Change} = \frac{r_{p,\mathrm{1234yf}}-r_{p,\mathrm{134a}}}{r_{p,\mathrm{134a}}}\times 100
+P_{1,\mathrm{134a}} = 3.626\ \mathrm{bar\ (abs)}
 $$
 
 $$
-= \frac{3.49072-3.64}{3.64}\times 100
+P_{2,\mathrm{134a}} = 13.189\ \mathrm{bar\ (abs)}
 $$
 
 $$
-\boxed{\%\ \mathrm{Change} = -4.10\%}
+r_{p,\mathrm{134a}} = \frac{P_{2,\mathrm{134a}}}{P_{1,\mathrm{134a}}}
+$$
+
+$$
+r_{p,\mathrm{134a}} = \frac{13.189\ \mathrm{bar\ (abs)}}{3.626\ \mathrm{bar\ (abs)}} \approx 3.64
+$$
+
+The pressure ratios are dimensionless because the pressure units cancel.
+
+The absolute change in pressure ratio, using the reported baseline ratio of 3.64, is:
+
+$$
+\Delta r_p = r_{p,\mathrm{1234yf}}-r_{p,\mathrm{134a}}
+$$
+
+$$
+\Delta r_p = 3.490719\ldots-3.64 = -0.149281\ldots
+$$
+
+The percentage change relative to the reported R-134a baseline is:
+
+$$
+\%\Delta r_p = \frac{\Delta r_p}{r_{p,\mathrm{134a}}}\times 100\%
+$$
+
+$$
+\%\Delta r_p = \frac{r_{p,\mathrm{1234yf}}-r_{p,\mathrm{134a}}}{r_{p,\mathrm{134a}}}\times 100\%
+$$
+
+$$
+\%\Delta r_p = \frac{3.490719\ldots-3.64}{3.64}\times 100\%
+$$
+
+$$
+\%\Delta r_p = -4.101125\ldots\%
+$$
+
+$$
+\boxed{\%\Delta r_p = -4.10\%}
 $$
 
 | Refrigerant | Compressor Pressure Ratio |
