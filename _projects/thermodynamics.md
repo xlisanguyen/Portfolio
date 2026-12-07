@@ -65,7 +65,7 @@ $$
 P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(T_e)
 $$
 
-From the temperature table [1], row 13:
+<u>From the temperature table [1], row 13:</u>
 
 $$
 P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(5^\circ\mathrm{C})
@@ -89,7 +89,7 @@ $$
 P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(T_c)
 $$
 
-From the temperature table [1], row 22:
+<u>From the temperature table [1], row 22:</u>
 
 $$
 P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(50^\circ\mathrm{C})
@@ -114,7 +114,7 @@ r_p = \frac{P_2}{P_1}
 = \frac{P_{\mathrm{sat}}(T_c)}{P_{\mathrm{sat}}(T_e)}
 $$
 
-R-1234yf:
+<u>R-1234yf:</u>
 
 $$
 r_{p,\mathrm{1234yf}} = \frac{13.023\ \mathrm{bar\ (abs)}}{3.73075\ \mathrm{bar\ (abs)}}
@@ -130,7 +130,7 @@ r_{p,\mathrm{1234yf}} \approx 3.49
 $$
 </div>
 
-R-134a (baseline):
+<u>R-134a (baseline):</u>
 
 $$
 P_{1,\mathrm{134a}} = 3.626\ \mathrm{bar\ (abs)}
@@ -150,7 +150,7 @@ $$
 
 *note: units cancel out*
 
-Absolute change:
+<u>Absolute change:</u>
 
 $$
 \Delta r_p = r_{p,\mathrm{1234yf}}-r_{p,\mathrm{134a}}
@@ -160,7 +160,7 @@ $$
 \Delta r_p = 3.490719\ldots-3.64 = -0.149281\ldots
 $$
 
-Percentage change:
+<u>Percentage change:</u>
 
 $$
 \%\Delta r_p = \frac{\Delta r_p}{r_{p,\mathrm{134a}}}\times 100\%
