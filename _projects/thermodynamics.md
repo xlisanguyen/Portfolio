@@ -37,3 +37,21 @@ The system follows a conventional vapor-compression refrigeration cycle composed
 </strong>
 
 ## ★ Fixed Design Requirements
+The following design requirements remain constant for both 
+the original R-134a system and the redesigned R-1234yf system.
+
+| Parameter | Specified Value |
+|---|:---:|
+| Evaporator cooling capacity (Q̇ₑ) | 6.50 kW |
+| Evaporator saturation temperature (Tₑ) | 5°C |
+| Condenser saturation temperature (T꜀) | 50°C |
+| Compressor inlet superheat | 0 K |
+| Condenser outlet subcooling | 0 K |
+| Compressor isentropic efficiency (η꜀) | 0.75 |
+| Expansion valve process | Isenthalpic |
+
+*Both saturation temperatures are held constant to isolate 
+the thermodynamic effects of changing the refrigerant while 
+maintaining the same cooling capacity.*
+
+## Part A: Determining the R-1234yf operating pressures
