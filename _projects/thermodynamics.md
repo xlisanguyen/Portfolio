@@ -77,9 +77,3 @@ P₂ = P₃ = 13.023 bar (absolute)
 Course-supplied spreadsheet, Temperature Table, rows 13 
 and 22. Saturation properties based on the 2025 ASHRAE 
 Handbook—Fundamentals (SI Edition).
-
-
-the thermodynamic effects of changing the refrigerant while 
-maintaining the same cooling capacity.*
-
-## Part A: Determining the R-1234yf operating pressures
