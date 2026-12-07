@@ -53,6 +53,22 @@ the original R-134a system and the redesigned R-1234yf system.
 *Both saturation temperatures are held constant to isolate*
 
 ## Part A: Determining the R-1234yf operating pressures
+Using supplied R-1234yf saturated-temperature property 
+table [1]:
+
+| Temperature (°C) | Saturation Pressure (bar abs) |
+|---:|---:|
+| 5 | 3.73075 |
+| 50 | 13.023 |
+
+### A.1 Evaporator Pressure
+P₁ = P₄ = 3.73075 bar (absolute)
+
+### A.2 Condenser Pressure
+P₂ = P₃ = 13.023 bar (absolute)
+
+### A.3 Compressor Pressure Ratio
+<!--insert handwritten calculations later here--> 
 
 
 ## References
