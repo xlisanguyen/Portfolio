@@ -50,7 +50,19 @@ the original R-134a system and the redesigned R-1234yf system.
 | Compressor isentropic efficiency (η꜀) | 0.75 |
 | Expansion valve process | Isenthalpic |
 
-*Both saturation temperatures are held constant to isolate 
+*Both saturation temperatures are held constant to isolate*
+
+## Part A: Determining the R-1234yf operating pressures
+
+
+## References
+
+[1] MAE 2210. *R-1234yf Property Tables — Textbook Format.*
+Course-supplied spreadsheet, Temperature Table, rows 13 
+and 22. Saturation properties based on the 2025 ASHRAE 
+Handbook—Fundamentals (SI Edition).
+
+
 the thermodynamic effects of changing the refrigerant while 
 maintaining the same cooling capacity.*
 
