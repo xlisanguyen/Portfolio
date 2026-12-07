@@ -45,7 +45,7 @@ the original R-134a system and the redesigned R-1234yf system.
 *Both saturation temperatures are held constant to isolate the thermodynamic effects of changing the refrigerant while maintaining the same cooling capacity.*
 
 ## Part A: Determining the R-1234yf operating pressures
-Using supplied R-1234yf saturated-temperature property
+Using R-1234yf saturated-temperature property
 table [1]:
 
 | Temperature | Value (°C) | Saturation Pressure (bar abs) |
