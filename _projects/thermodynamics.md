@@ -20,8 +20,7 @@ The system follows a conventional vapor-compression refrigeration cycle composed
 
 <div style="margin-top: 32px;"></div>
 
-##
-
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 <u>We assume the following apply to both the R-134a and R-1234yf refrigeration systems:</u>
 
 <ul style="margin-left: 30px; margin-top: 8px;">
@@ -34,7 +33,7 @@ The system follows a conventional vapor-compression refrigeration cycle composed
   <li>Negligible changes in kinetic and potential energy.</li>
 </ul>
 </li></li>
-</strong>
+
 
 ## ★ Fixed Design Requirements
 The following design requirements remain constant for both 
