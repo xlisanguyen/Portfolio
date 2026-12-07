@@ -195,6 +195,10 @@ The pressure ratio decreases by 4.10%.
 <!--section 2--> 
 ## Part B: The four thermodynamic states
 
+### B.1 State 1 — Compressor Inlet
+
+<u>Given:</u>
+
 
 
 
