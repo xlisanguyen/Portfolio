@@ -8,14 +8,14 @@ permalink: /projects/thermodynamics/
 The system follows a conventional vapor-compression refrigeration cycle composed of four main components: a compressor, a condenser, an expansion valve, and an evaporator.
 
 The refrigerant follows the sequence:
-**1 → 2 → 3 → 4 → 1**
-<ul style="margin-left: 30px;">
+
+<p style="margin-bottom: 4px;"><strong>1 → 2 → 3 → 4 → 1</strong></p>
+<ul style="margin-left: 30px; margin-top: 0;">
   <li>1 → 2: Compression (ηc = 0.75)</li>
   <li>2 → 3: Condensation and heat rejection (T₃ = 50°C)</li>
   <li>3 → 4: Isenthalpic expansion (h₄ = h₃)</li>
   <li>4 → 1: Evaporation and heat absorption (Tₑ = 5°C)</li>
 </ul>
-
 
 We assume the following apply to both the R-134a and R-1234yf refrigeration systems:
 <ul style="margin-left: 30px;">
