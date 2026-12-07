@@ -47,14 +47,17 @@
     main article.project h1, main article.project h2, main article.project h3, main article.project h4, main article.project table, main article.project p, main article.project li { font-family: inherit !important; }
     main article.project mjx-container { font-size: 100% !important; }
     main article.project mjx-container mjx-mtext { font-family: "Instrument Sans", sans-serif !important; }
-    main article.project .answer-highlight { text-align: center; margin: 1rem 0; }
-    main article.project .answer-highlight mjx-container { display: inline-block !important; background: #d9f2df; padding: 0.45rem 0.85rem; border-radius: 4px; margin: 0 !important; max-width: 100%; overflow-x: auto; }
+    main article.project .answer-highlight { text-align: left; margin: 10px 0; }
+    main article.project .answer-highlight mjx-container { display: inline-block !important; background: #d9f2df; padding: 4px 8px; margin: 0 !important; max-width: 100%; overflow-x: auto; }
     main article.project .project-hero[src=""], main article.project .project-hero:not([src]) { display: none; }
   </style>
   {% endif %}
   {% if page.url == '/projects/thermodynamics/' %}
   <script>
-    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['$', '$'], ['\\[', '\\]']] } };
+    window.MathJax = {
+      tex: {displayMath: [['$$', '$$'], ['\\[', '\\]']]},
+      chtml: {displayAlign: 'left', displayIndent: '0'}
+    };
   </script>
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
   {% endif %}
