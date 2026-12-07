@@ -61,15 +61,75 @@ table [1]:
 | T₁ = T₄ | 5 | 3.73075 |
 | T₃ | 50 | 13.023 |
 
+*No additional interpolation is necessary because both temperatures are explicitly listed in the supplied property table.*
+
 ### A.1 Evaporator Pressure
-P₁ = P₄ = 3.73075 bar (absolute)
+
+$$
+T_e = T_1 = T_4 = 5^\circ\mathrm{C}
+$$
+
+$$
+P_1 = P_4 = P_{\mathrm{sat}}(5^\circ\mathrm{C})
+$$
+
+$$
+\boxed{P_1 = P_4 = 3.73075\ \mathrm{bar\ (abs)}}
+$$
 
 ### A.2 Condenser Pressure
-P₂ = P₃ = 13.023 bar (absolute)
+
+$$
+T_c = T_3 = 50^\circ\mathrm{C}
+$$
+
+$$
+P_{2s} = P_2 = P_3 = P_{\mathrm{sat}}(50^\circ\mathrm{C})
+$$
+
+$$
+\boxed{P_{2s} = P_2 = P_3 = 13.023\ \mathrm{bar\ (abs)}}
+$$
 
 ### A.3 Compressor Pressure Ratio
-<!--insert handwritten calculations later here--> 
 
+$$
+r_p = \frac{P_2}{P_1}
+$$
+
+$$
+r_{p,\mathrm{1234yf}} = \frac{13.023\ \mathrm{bar\ (abs)}}{3.73075\ \mathrm{bar\ (abs)}} = 3.49072
+$$
+
+$$
+\boxed{r_{p,\mathrm{1234yf}} \approx 3.49}
+$$
+
+From the supplied R-134a baseline:
+
+$$
+r_{p,\mathrm{134a}} = 3.64
+$$
+
+$$
+\%\ \mathrm{Change} = \frac{r_{p,\mathrm{1234yf}}-r_{p,\mathrm{134a}}}{r_{p,\mathrm{134a}}}\times 100
+$$
+
+$$
+= \frac{3.49072-3.64}{3.64}\times 100
+$$
+
+$$
+\boxed{\%\ \mathrm{Change} = -4.10\%}
+$$
+
+| Refrigerant | Compressor Pressure Ratio |
+|---|---:|
+| R-134a | 3.64 |
+| R-1234yf | 3.49 |
+| Percentage Change | −4.10% |
+
+The conversion to R-1234yf results in a 4.10% reduction in the compressor pressure ratio relative to the supplied R-134a baseline.
 
 ## References
 
