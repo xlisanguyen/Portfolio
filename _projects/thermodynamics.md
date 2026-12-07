@@ -203,5 +203,7 @@ $$
 The conversion to R-1234yf results in a 4.10% reduction in the compressor pressure ratio relative to the supplied R-134a baseline.
 
 ## References
-[1] MAE 2210. *R-1234yf Property Tables — Textbook Format.*
+[1] MAE 2210. *R-1234yf Property Tables — Textbook Format.
+
+[2] help with LaTeX formatting: https://latexeditor.lagrida.com/
 
