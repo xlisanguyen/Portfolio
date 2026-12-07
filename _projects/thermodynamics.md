@@ -53,8 +53,6 @@ table [1]:
 | T₁ = T₄ | 5 | 3.73075 |
 | T₃ | 50 | 13.023 |
 
-*No additional interpolation is necessary because both temperatures are explicitly listed in the supplied property table.*
-
 ### A.1 Evaporator Pressure
 
 Given:
