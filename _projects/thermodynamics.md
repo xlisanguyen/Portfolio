@@ -9,33 +9,27 @@ The system follows a conventional vapor-compression refrigeration cycle composed
 
 <u>The refrigerant follows the sequence:</u>
 
-<p style="margin-bottom: 4px;"><strong>1 → 2 → 3 → 4 → 1</strong></p>
+**1 → 2 → 3 → 4 → 1**
 
-<ul style="margin-left: 30px; margin-top: 0;">
-  <li>1 → 2: Compression (ηc = 0.75)</li>
-  <li>2 → 3: Condensation and heat rejection (T₃ = 50°C)</li>
-  <li>3 → 4: Isenthalpic expansion (h₄ = h₃)</li>
-  <li>4 → 1: Evaporation and heat absorption (Tₑ = 5°C)</li>
-</ul>
+- 1 → 2: Compression (ηc = 0.75)
+- 2 → 3: Condensation and heat rejection (T₃ = 50°C)
+- 3 → 4: Isenthalpic expansion (h₄ = h₃)
+- 4 → 1: Evaporation and heat absorption (Tₑ = 5°C)
 
-<div style="margin-top: 32px;"></div>
-
+### Assumptions
 
 <u>We assume the following apply to both the R-134a and R-1234yf refrigeration systems:</u>
 
-<ul style="margin-left: 30px; margin-top: 8px;">
-  <li>Steady-state operation.</li>
-  <li>Negligible pressure losses in the evaporator, condenser, and connecting lines.</li>
-  <li>Saturated vapor enters the compressor (zero superheat).</li>
-  <li>Saturated liquid leaves the condenser (zero subcooling).</li>
-  <li>Isenthalpic expansion (h₄ = h₃).</li>
-  <li>Compressor isentropic efficiency of 75%.</li>
-  <li>Negligible changes in kinetic and potential energy.</li>
-</ul>
-
+- Steady-state operation.
+- Negligible pressure losses in the evaporator, condenser, and connecting lines.
+- Saturated vapor enters the compressor (zero superheat).
+- Saturated liquid leaves the condenser (zero subcooling).
+- Isenthalpic expansion (h₄ = h₃).
+- Compressor isentropic efficiency of 75%.
+- Negligible changes in kinetic and potential energy.
 
 ## ★ Fixed Design Requirements
-The following design requirements remain constant for both 
+The following design requirements remain constant for both
 the original R-134a system and the redesigned R-1234yf system.
 
 | Parameter | Specified Value |
@@ -51,7 +45,7 @@ the original R-134a system and the redesigned R-1234yf system.
 *Both saturation temperatures are held constant to isolate the thermodynamic effects of changing the refrigerant while maintaining the same cooling capacity.*
 
 ## Part A: Determining the R-1234yf operating pressures
-Using supplied R-1234yf saturated-temperature property 
+Using supplied R-1234yf saturated-temperature property
 table [1]:
 
 | Temperature | Value (°C) | Saturation Pressure (bar abs) |
@@ -63,19 +57,19 @@ table [1]:
 
 ### A.1 Evaporator Pressure
 
-Given the evaporator saturation temperature and negligible pressure losses:
+Given:
 
 $$
 T_e = T_1 = T_4 = 5^\circ\mathrm{C}
 $$
 
-The governing saturation-pressure relation is:
+Using the saturation-pressure relation:
 
 $$
 P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(T_e)
 $$
 
-Substituting the specified temperature and reading the supplied temperature table [1], row 13:
+From the temperature table [1], row 13:
 
 $$
 P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(5^\circ\mathrm{C})
@@ -87,19 +81,19 @@ $$
 
 ### A.2 Condenser Pressure
 
-Given the condenser saturation temperature and negligible pressure losses:
+Given:
 
 $$
 T_c = T_3 = 50^\circ\mathrm{C}
 $$
 
-The governing saturation-pressure relation is:
+Using the saturation-pressure relation:
 
 $$
 P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(T_c)
 $$
 
-Substituting the specified temperature and reading the supplied temperature table [1], row 22:
+From the temperature table [1], row 22:
 
 $$
 P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(50^\circ\mathrm{C})
@@ -111,7 +105,7 @@ $$
 
 ### A.3 Compressor Pressure Ratio
 
-The compressor pressure ratio is defined using absolute discharge and suction pressures:
+Using absolute pressures:
 
 $$
 r_p = \frac{P_{\mathrm{discharge}}}{P_{\mathrm{suction}}}
@@ -201,6 +195,6 @@ The conversion to R-1234yf results in a 4.10% reduction in the compressor pressu
 ## References
 
 [1] MAE 2210. *R-1234yf Property Tables — Textbook Format.*
-Course-supplied spreadsheet, Temperature Table, rows 13 
-and 22. Saturation properties based on the 2025 ASHRAE 
+Course-supplied spreadsheet, Temperature Table, rows 13
+and 22. Saturation properties based on the 2025 ASHRAE
 Handbook—Fundamentals (SI Edition).
