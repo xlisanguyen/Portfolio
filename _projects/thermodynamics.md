@@ -154,7 +154,7 @@ $$
 r_{p,\mathrm{134a}} = \frac{13.189\ \mathrm{bar\ (abs)}}{3.626\ \mathrm{bar\ (abs)}} \approx 3.64
 $$
 
-note: units cancel
+note: units cancel out
 
 Absolute change in pressure ratio(reported baseline ratio of 3.64):
 
