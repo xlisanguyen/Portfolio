@@ -154,9 +154,9 @@ $$
 r_{p,\mathrm{134a}} = \frac{13.189\ \mathrm{bar\ (abs)}}{3.626\ \mathrm{bar\ (abs)}} \approx 3.64
 $$
 
-The pressure ratios are dimensionless because the pressure units cancel.
+note: units cancel
 
-The absolute change in pressure ratio( reported baseline ratio of 3.64):
+Absolute change in pressure ratio(reported baseline ratio of 3.64):
 
 $$
 \Delta r_p = r_{p,\mathrm{1234yf}}-r_{p,\mathrm{134a}}
@@ -166,7 +166,7 @@ $$
 \Delta r_p = 3.490719\ldots-3.64 = -0.149281\ldots
 $$
 
-The percentage change relative to the reported R-134a baseline is:
+Percentage change relative to the reported R-134a baseline:
 
 $$
 \%\Delta r_p = \frac{\Delta r_p}{r_{p,\mathrm{134a}}}\times 100\%
