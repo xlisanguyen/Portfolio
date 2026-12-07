@@ -20,7 +20,7 @@ The system follows a conventional vapor-compression refrigeration cycle composed
 
 <div style="margin-top: 32px;"></div>
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 <u>We assume the following apply to both the R-134a and R-1234yf refrigeration systems:</u>
 
 <ul style="margin-left: 30px; margin-top: 8px;">
@@ -32,7 +32,6 @@ The system follows a conventional vapor-compression refrigeration cycle composed
   <li>Compressor isentropic efficiency of 75%.</li>
   <li>Negligible changes in kinetic and potential energy.</li>
 </ul>
-</li></li>
 
 
 ## ★ Fixed Design Requirements
@@ -82,9 +81,9 @@ $$
 P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(5^\circ\mathrm{C})
 $$
 
-$$
-\boxed{P_1 = P_4 = 3.73075\ \mathrm{bar\ (abs)}}
-$$
+<div class="answer-highlight">
+\[P_1 = P_4 = 3.73075\ \mathrm{bar\ (abs)}\]
+</div>
 
 ### A.2 Condenser Pressure
 
@@ -106,9 +105,9 @@ $$
 P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(50^\circ\mathrm{C})
 $$
 
-$$
-\boxed{P_{2s} = P_2 = P_3 = 13.023\ \mathrm{bar\ (abs)}}
-$$
+<div class="answer-highlight">
+\[P_{2s} = P_2 = P_3 = 13.023\ \mathrm{bar\ (abs)}\]
+</div>
 
 ### A.3 Compressor Pressure Ratio
 
@@ -135,9 +134,9 @@ $$
 r_{p,\mathrm{1234yf}} = 3.490719\ldots
 $$
 
-$$
-\boxed{r_{p,\mathrm{1234yf}} \approx 3.49}
-$$
+<div class="answer-highlight">
+\[r_{p,\mathrm{1234yf}} \approx 3.49\]
+</div>
 
 For comparison, the supplied R-134a baseline gives:
 
@@ -187,9 +186,9 @@ $$
 \%\Delta r_p = -4.101125\ldots\%
 $$
 
-$$
-\boxed{\%\Delta r_p = -4.10\%}
-$$
+<div class="answer-highlight">
+\[\%\Delta r_p = -4.10\%\]
+</div>
 
 | Refrigerant | Compressor Pressure Ratio |
 |---|---:|
