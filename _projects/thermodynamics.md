@@ -55,13 +55,11 @@ table [1]:
 
 ### A.1 Evaporator Pressure
 
-Given:
+<u>Given:</u>
 
-<div style="border: 1px solid black; padding: 8px; margin-left: 30px; width: fit-content;" markdown="0">
 $$
 T_e = T_1 = T_4 = 5^\circ\mathrm{C}
 $$
-</div>
 
 Using the saturation-pressure relation:
 
@@ -83,13 +81,11 @@ $$
 
 ### A.2 Condenser Pressure
 
-Given:
+<u>Given:</u>
 
-<div style="border: 1px solid black; padding: 8px; margin-left: 30px; width: fit-content;" markdown="0">
 $$
 T_c = T_3 = 50^\circ\mathrm{C}
 $$
-</div>
 
 Using the saturation-pressure relation:
 
@@ -158,7 +154,7 @@ $$
 r_{p,\mathrm{134a}} = \frac{13.189\ \mathrm{bar\ (abs)}}{3.626\ \mathrm{bar\ (abs)}} \approx 3.64
 $$
 
-note: units cancel out
+*note: units cancel out*
 
 Absolute change in pressure ratio(reported baseline ratio of 3.64):
 
