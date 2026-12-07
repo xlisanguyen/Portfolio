@@ -20,7 +20,7 @@ The system follows a conventional vapor-compression refrigeration cycle composed
 
 <div style="margin-top: 32px;"></div>
 
-### Assumptions
+###### Assumptions
 
 <u>We assume the following apply to both the R-134a and R-1234yf refrigeration systems:</u>
 
