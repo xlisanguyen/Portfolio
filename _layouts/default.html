@@ -46,6 +46,12 @@
     main article.project .project-hero[src=""], main article.project .project-hero:not([src]) { display: none; }
   </style>
   {% endif %}
+  {% if page.url == '/projects/thermodynamics/' %}
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['$', '$'], ['\\[', '\\]']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  {% endif %}
 </head>
 
 <body{% if page.url == '/projects/pedestrian-truss-bridge/' %} class="bridge-theme"{% endif %}>
