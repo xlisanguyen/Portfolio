@@ -192,6 +192,13 @@ $$
 
 The pressure ratio decreases by 4.10%.
 
+<!--section 2--> 
+## Part B: The four thermodynamic states
+
+
+
+
+
 ## References
 [1] MAE 2210. *R-1234yf Property Tables — Textbook Format.*
 
