@@ -137,6 +137,46 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
   </div>
 </div>
 
+#### Warren Truss
+
+<div class="pratt-force-layout">
+  <div class="pratt-force-image">
+    <img src="{{ '/assets/images/WarrenMembers.png' | relative_url }}" alt="Warren truss member force calculations" style="display: block; width: 100%; height: auto;">
+  </div>
+  <div class="pratt-force-table">
+    <div style="overflow-x: auto;">
+      <table>
+        <thead><tr><th>Member</th><th>Length (m)</th><th>Axial force (kN)</th><th>Tension / compression</th></tr></thead>
+        <tbody>
+          <tr><td>AB</td><td>2.000</td><td>2.500</td><td>Tension</td></tr>
+          <tr><td>BC</td><td>2.000</td><td>6.500</td><td>Tension</td></tr>
+          <tr><td>CD</td><td>2.000</td><td>8.500</td><td>Tension</td></tr>
+          <tr><td>DE</td><td>2.000</td><td>8.500</td><td>Tension</td></tr>
+          <tr><td>EF</td><td>2.000</td><td>6.500</td><td>Tension</td></tr>
+          <tr><td>FG</td><td>2.000</td><td>2.500</td><td>Tension</td></tr>
+          <tr><td>HI</td><td>2.000</td><td>5.000</td><td>Compression</td></tr>
+          <tr><td>IJ</td><td>2.000</td><td>8.000</td><td>Compression</td></tr>
+          <tr><td>JK</td><td>2.000</td><td>9.000</td><td>Compression</td></tr>
+          <tr><td>KL</td><td>2.000</td><td>8.000</td><td>Compression</td></tr>
+          <tr><td>LM</td><td>2.000</td><td>5.000</td><td>Compression</td></tr>
+          <tr><td>AH</td><td>2.693</td><td>6.731</td><td>Compression</td></tr>
+          <tr><td>HB</td><td>2.693</td><td>6.731</td><td>Tension</td></tr>
+          <tr><td>BI</td><td>2.693</td><td>4.039</td><td>Compression</td></tr>
+          <tr><td>IC</td><td>2.693</td><td>4.039</td><td>Tension</td></tr>
+          <tr><td>CJ</td><td>2.693</td><td>1.346</td><td>Compression</td></tr>
+          <tr><td>JD</td><td>2.693</td><td>1.346</td><td>Tension</td></tr>
+          <tr><td>DK</td><td>2.693</td><td>1.346</td><td>Tension</td></tr>
+          <tr><td>KE</td><td>2.693</td><td>1.346</td><td>Compression</td></tr>
+          <tr><td>EL</td><td>2.693</td><td>4.039</td><td>Tension</td></tr>
+          <tr><td>LF</td><td>2.693</td><td>4.039</td><td>Compression</td></tr>
+          <tr><td>FM</td><td>2.693</td><td>6.731</td><td>Tension</td></tr>
+          <tr><td>MG</td><td>2.693</td><td>6.731</td><td>Compression</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
 ### [5] Material and Member Dimensions
 
 
