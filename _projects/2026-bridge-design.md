@@ -40,7 +40,7 @@ With this in mind, I compared the Pratt and Warren configurations under the same
 
 <div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
-### [1] Schematic 
+### [1] Schematics
 
 <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start;">
   <div style="flex: 1 1 260px; min-width: 0;">
