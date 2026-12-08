@@ -39,7 +39,7 @@ With this in mind, I compared the Pratt and Warren configurations under the same
 
 ## ★ Quantitative Comparison: Pratt vs. Warren
 
-### [1] Dimensioned Engineering Drawing
+### [1] Schematic 
 
 <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start;">
   <div style="flex: 1 1 260px; min-width: 0;">
@@ -88,9 +88,10 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 <img src="{{ '/assets/images/Static%20conditions' | relative_url }}" alt="Static conditions" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
 
-### [2] Free-Body Diagrams
-
+#### Additional Calculations
 <img src="{{ '/assets/images/Loads1' | relative_url }}" alt="Load calculations" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
+
+### [2] Free-Body Diagrams
 
 <img src="{{ '/assets/images/Rxn1' | relative_url }}" alt="Reaction calculations and free-body diagram" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
 
