@@ -106,8 +106,7 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
     <img src="{{ '/assets/images/PrattNew%20.png' | relative_url }}" alt="Pratt truss internal member force calculations" style="display: block; width: 100%; height: auto;">
   </div>
   <div class="pratt-force-table">
-    <strong>Pratt Truss – Member Forces</strong>
-    <div style="overflow-x: auto; margin-top: 12px;">
+    <div style="overflow-x: auto;">
       <table>
         <thead><tr><th>Member</th><th>Length (m)</th><th>Axial force (kN)</th><th>Tension / compression</th></tr></thead>
         <tbody>
