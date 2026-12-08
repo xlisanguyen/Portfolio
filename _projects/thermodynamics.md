@@ -602,15 +602,16 @@ T_2 \approx 53.16^\circ\mathrm{C}
 $$
 </div>
 
-### R-1234yf State Table
+### Part B: Answer Summary
 
-| State | Phase | P (bar abs) | T (°C) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) | x |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | Saturated vapor | 3.73075 | 5 | 366.52 | 1.5987 | 0.048235 | 1 |
-| 2s | Liquid-vapor mixture | 13.023 | 50 | 388.5875 | 1.5987 | — | 0.9722 |
-| 2 | Superheated vapor | 13.023 | 53.16 | 395.9433 | — | — | — |
-| 3 | Saturated liquid | 13.023 | 50 | 269.85 | — | — | 0 |
-| 4 | Liquid-vapor mixture | 3.73075 | 5 | 269.85 | — | — | 0.3959 |
+- **B.1:** h₁ = 366.52 kJ/kg, s₁ = 1.5987 kJ/(kg·K), v₁ = 0.048235 m³/kg
+- **B.2:** h₃ = 269.85 kJ/kg
+- **B.3:** h₄ = 269.85 kJ/kg, x₄ = 0.3959
+- **B.4:** h₂ₛ = 388.5875 kJ/kg, T₂ₛ = 50°C (inside saturation dome)
+- **B.5:** h₂ = 395.9433 kJ/kg, T₂ = 53.16°C (superheated vapor)
+
+
+
 
 ## References
 [1] MAE 2210. *R-1234yf Property Tables — Textbook Format.*
