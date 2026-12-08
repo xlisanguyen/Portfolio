@@ -10,6 +10,8 @@ permalink: /projects/pedestrian-truss-bridge/
 ## ★ Project Overview
 
 
+<div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
+
 ## ★ Design Requirements
 
 | Parameter | Requirement |
@@ -25,6 +27,8 @@ permalink: /projects/pedestrian-truss-bridge/
 
 The two longitudinal trusses must share the pedestrian loading symmetrically. Include member self-weight in the final verification. Members must be straight, the configuration rigid, and the bridge symmetric about its centerline.
 
+<div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
+
 ## ★ Concept Design & Truss Configuration
 
 With all engineering design problems, we must first decide where we can even begin. With our established design criteria outline aboved, we have creative freedom on what our truss configuration will look like.
@@ -36,6 +40,8 @@ Considering that our bridge is only 12 meters long, I didn’t see much reason t
 Now, Pratt and Howe trusses are relatively similar in appearance, with the main difference being the orientation of their diagonal members. Under typical vertical loading, the interior diagonals of a Pratt truss primarily experience tension, whereas those of a Howe truss generally experience compression. Since compression introduces the additional concern of buckling, I decided to move on with just analyzing the Pratt design as opposed to the Howe to cut out some extra calculations.
 
 With this in mind, I compared the Pratt and Warren configurations under the same loading conditions and with comparable geometries to determine which has greater potential for weight minimization while still meeting our established design criteria.
+
+<div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
 ## ★ Quantitative Comparison: Pratt vs. Warren
 
@@ -91,10 +97,14 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 #### Additional Calculations
 <img src="{{ '/assets/images/Loads1' | relative_url }}" alt="Load calculations" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
 
+<div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
+
 ### [2] Free-Body Diagrams
 
 <img src="{{ '/assets/images/Rxn1' | relative_url }}" alt="Reaction calculations and free-body diagram" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
 
+
+<div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
 ### [3] Complete Member-Force Analysis
 
@@ -178,6 +188,8 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
   </div>
 </div>
 
+<div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
+
 ### [4] Material and Cross-Section Selection Justification with Stress Analysis
 
 #### A. Material Selection
@@ -217,15 +229,23 @@ Steel is stronger and stiffer, but aluminum has nearly twice the specific streng
 |---|---|---:|
 | [ID] | — | — |
 
+<div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
+
 ### [5] Vertical Deflection Calculation
 
+<div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
+
 ### [6] Total Structural Mass Calculation
+
+<div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
 ### [7] Comparison of Design Iterations
 
 | Iteration | Total truss mass (kg) | Minimum factor of safety | Maximum deflection (mm) |
 |---|---:|---:|---:|
 | [ID] | — | — | — |
+
+<div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
 ### [8] Final Design Drawing and Engineering Recommendations
 
@@ -241,6 +261,8 @@ Steel is stronger and stiffer, but aluminum has nearly twice the specific streng
 | Maximum vertical deflection | — | Pending |
 | Rigidity and symmetry | — | Pending |
 | Total truss weight | — | Report result |
+
+<div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
 ## ★ References
 
