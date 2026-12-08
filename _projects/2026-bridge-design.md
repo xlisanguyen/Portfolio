@@ -101,7 +101,7 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 #### Pratt Truss
 
-<img src="{{ '/assets/images/PrattMembers%20.png' | relative_url }}" alt="Pratt truss internal member force calculations" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
+<img src="{{ '/assets/images/PrattNew%20.png' | relative_url }}" alt="Pratt truss internal member force calculations" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
 
 
 
