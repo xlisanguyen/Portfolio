@@ -122,7 +122,7 @@ r_{p,\mathrm{1234yf}} = \frac{13.023\ \mathrm{bar}}{3.73075\ \mathrm{bar}}
 $$
 
 $$
-r_{p,\mathrm{1234yf}} = 3.490719\ldots
+r_{p,\mathrm{1234yf}} = 3.490719
 $$
 
 <div class="answer-highlight" markdown="0">
@@ -144,7 +144,7 @@ $$
 $$
 
 $$
-\Delta r_p = 3.490719\ldots-3.64 = -0.149281\ldots
+\Delta r_p = 3.490719-3.64 = -0.149281
 $$
 
 <u>Percentage change:</u>
@@ -158,11 +158,11 @@ $$
 $$
 
 $$
-\%\Delta r_p = \frac{3.490719\ldots-3.64}{3.64}\times 100\%
+\%\Delta r_p = \frac{3.490719-3.64}{3.64}\times 100\%
 $$
 
 $$
-\%\Delta r_p = -4.101125\ldots\%
+\%\Delta r_p = -4.101125\%
 $$
 
 <div class="answer-highlight" markdown="0">
@@ -400,7 +400,7 @@ x_{2s} = \frac{0.3675}{0.3780}
 $$
 
 $$
-x_{2s} = 0.972222...
+x_{2s} = 0.972222
 $$
 
 <u>Enthalpy:</u>
