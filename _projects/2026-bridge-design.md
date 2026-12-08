@@ -210,8 +210,8 @@ The first two metals I thought about using were aluminum and steel. Looking thro
 
 | Parameter | ASTM-A709 Grade 345 | Aluminum 6061-T6 |
 |---|---:|---:|
-| Specific strength, σᵧ/ρ (kN·m/kg) | 43.89 | **88.56** |
-| Specific stiffness, E/ρ (MN·m/kg) | 25.45 | **25.83** |
+| Specific strength, **σᵧ/ρ** (kN·m/kg) | 43.89 | **88.56** |
+| Specific stiffness, **E/ρ** (MN·m/kg) | 25.45 | **25.83** |
 
 #### A.3 Material Selection
 
