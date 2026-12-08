@@ -5,4 +5,4 @@ title: Home
 
 ## About me
 
-I'm Lisa Le Nguyen, an undergraduate mechanical engineering student at Cornell University, expecting to graduate in May 2029. I'm interested in engineering design and applying what I learn in class to hands-on projects. This portfolio highlights some of my work in structural analysis, thermodynamics, and mechanical engineering.
+I'm a mechanical engineering student at Cornell with 5+ years of robotics and technical project experience. My interests include mechanical design, CAD, prototyping, and fabrication. I also come from a medical background, which has taught me to thrive in fast-paced environments.
