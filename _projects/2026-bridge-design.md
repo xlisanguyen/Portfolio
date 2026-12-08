@@ -146,7 +146,7 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 <div class="pratt-force-layout">
   <div class="pratt-force-image">
-    <img src="{{ '/assets/images/WarrenMembers.png' | relative_url }}" alt="Warren truss member force calculations" style="display: block; width: 100%; height: auto;">
+    <img src="{{ '/assets/images/WarrenNew.png' | relative_url }}" alt="Warren truss member force calculations" style="display: block; width: 100%; height: auto;">
   </div>
   <div class="pratt-force-table">
     <div style="overflow-x: auto;">
