@@ -519,11 +519,6 @@ $$
 $$
 
 $$
-h-h_a =
-\frac{P-P_a}{P_b-P_a}(h_b-h_a)
-$$
-
-$$
 h = h_a+\frac{P-P_a}{P_b-P_a}(h_b-h_a)
 $$
 
@@ -532,14 +527,6 @@ h = 398.3\ \mathrm{kJ/kg}+
 \frac{(13.023-13)\ \mathrm{bar}}
 {(14-13)\ \mathrm{bar}}
 (395.8-398.3)\ \mathrm{kJ/kg}
-$$
-
-$$
-h = [398.3+(0.023)(-2.5)]\ \mathrm{kJ/kg}
-$$
-
-$$
-h = (398.3-0.0575)\ \mathrm{kJ/kg}
 $$
 
 $$
@@ -563,11 +550,6 @@ $$
 $$
 
 $$
-T_2-T_a =
-\frac{h_2-h_a}{h_b-h_a}(T_b-T_a)
-$$
-
-$$
 T_2 = T_a+
 \frac{h_2-h_a}{h_b-h_a}(T_b-T_a)
 $$
@@ -577,14 +559,6 @@ T_2 = 50^\circ\mathrm{C}+
 \frac{(395.9433-391.98)\ \mathrm{kJ/kg}}
 {(398.2425-391.98)\ \mathrm{kJ/kg}}
 (55-50)^\circ\mathrm{C}
-$$
-
-$$
-T_2 = 50+\frac{3.9633}{6.2625}(5)
-$$
-
-$$
-T_2 = 50+3.1643
 $$
 
 <div class="answer-highlight" markdown="0">
