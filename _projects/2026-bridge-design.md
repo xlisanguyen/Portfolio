@@ -107,7 +107,27 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 | Member | Length (m) | Axial force (kN) | Tension / compression |
 |---|---:|---:|---|
-| [Member ID] | — | — | — |
+| AB | 2.000 | 5.000 | Tension |
+| BC | 2.000 | 5.000 | Tension |
+| CD | 2.000 | 8.000 | Tension |
+| DE | 2.000 | 8.000 | Tension |
+| EF | 2.000 | 5.000 | Tension |
+| FG | 2.000 | 5.000 | Tension |
+| HI | 2.000 | 8.000 | Compression |
+| IJ | 2.000 | 9.000 | Compression |
+| JK | 2.000 | 9.000 | Compression |
+| KL | 2.000 | 8.000 | Compression |
+| BH | 2.500 | 2.500 | Tension |
+| CI | 2.500 | 1.250 | Compression |
+| DJ | 2.500 | 0.000 | Zero-force |
+| EK | 2.500 | 1.250 | Compression |
+| FL | 2.500 | 2.500 | Tension |
+| AH | 3.202 | 8.004 | Compression |
+| HC | 3.202 | 4.802 | Tension |
+| ID | 3.202 | 1.601 | Tension |
+| DK | 3.202 | 1.601 | Tension |
+| EL | 3.202 | 4.802 | Tension |
+| LG | 3.202 | 8.004 | Compression |
 
 ### [5] Material and Member Dimensions
 
