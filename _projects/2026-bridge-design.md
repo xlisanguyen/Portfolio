@@ -101,11 +101,11 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 #### Pratt Truss
 
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
-  <div style="flex: 1 1 420px; min-width: 0;">
+<div class="pratt-force-layout">
+  <div class="pratt-force-image">
     <img src="{{ '/assets/images/PrattNew%20.png' | relative_url }}" alt="Pratt truss internal member force calculations" style="display: block; width: 100%; height: auto;">
   </div>
-  <div style="flex: 1 1 420px; min-width: 0;">
+  <div class="pratt-force-table">
     <strong>Pratt Truss – Internal Member Forces</strong>
     <div style="overflow-x: auto; margin-top: 12px;">
       <table>
