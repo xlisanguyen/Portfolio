@@ -130,25 +130,11 @@ r_{p,\mathrm{1234yf}} \approx 3.49
 $$
 </div>
 
-<u>R-134a (baseline):</u>
+<u>R-134a (given baseline):</u>
 
 $$
-P_{1,\mathrm{134a}} = 3.626\ \mathrm{bar\ (abs)}
+r_{p,\mathrm{134a}} = 3.64
 $$
-
-$$
-P_{2,\mathrm{134a}} = 13.189\ \mathrm{bar\ (abs)}
-$$
-
-$$
-r_{p,\mathrm{134a}} = \frac{P_{2,\mathrm{134a}}}{P_{1,\mathrm{134a}}}
-$$
-
-$$
-r_{p,\mathrm{134a}} = \frac{13.189\ \mathrm{bar\ (abs)}}{3.626\ \mathrm{bar\ (abs)}} \approx 3.64
-$$
-
-*note: units cancel out*
 
 <u>Absolute change:</u>
 
