@@ -287,7 +287,7 @@ $$
 206.51 < 269.85 < 366.52
 $$
 
-State 4: saturated liquid-vapor mixture.
+<em style="color: #777;">State 4: saturated liquid-vapor mixture</em>
 
 $$
 T_4 = T_{\mathrm{sat}}(P_4)
@@ -364,7 +364,7 @@ $$
 1.2312 < 1.5987 < 1.6092
 $$
 
-State 2s: saturated liquid-vapor mixture (inside saturation dome).
+<em style="color: #777;">State 2s: saturated liquid-vapor mixture (inside saturation dome)</em>
 
 $$
 T_{2s} = T_{\mathrm{sat}}(P_{2s})
@@ -496,7 +496,7 @@ $$
 395.9433 > 391.98
 $$
 
-State 2: superheated vapor.
+<em style="color: #777;">State 2: superheated vapor</em>
 
 <u>Temperature:</u>
 
@@ -791,7 +791,7 @@ $$
 $$
 </div>
 
-Mass flow rate increases by 33.65%.
+<em style="color: #777;">Mass flow rate increases by 33.65%</em>
 
 ### D.2 Compressor Inlet Volumetric Flow Rate
 
@@ -813,7 +813,7 @@ $$
 $$
 </div>
 
-Volumetric flow rate increases by 14.59%.
+<em style="color: #777;">Volumetric flow rate increases by 14.59%</em>
 
 ### D.3 Compressor Displacement
 
@@ -869,7 +869,7 @@ $$
 $$
 </div>
 
-Compressor displacement must increase by 14.59%.
+<em style="color: #777;">Compressor displacement must increase by 14.59%</em>
 
 ### D.4 Compressor Power
 
