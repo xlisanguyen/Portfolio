@@ -181,6 +181,10 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 ### [5] Material and Member Dimensions
 
+#### A. Material Selection
+
+The first two metals I thought about using were aluminum and steel. Looking through Appendix C of *Statics and Mechanics of Materials* by Ferdinand P. Beer et al., I narrowed my options down to ASTM-A709 Grade 50 steel and Aluminum 6061-T6.  Steel A709 Grade 50 for its  higher yield strength than A36 steel (50 ksi compared to 36 ksi). And 6061-T6 for its reasonable yield strength at a considerably lower specific weight.
+
 
 | Member / group | Material | Section dimensions | Area | Second moment of area |
 |---|---|---|---|---|
