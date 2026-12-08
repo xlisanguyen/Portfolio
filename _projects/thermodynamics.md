@@ -207,7 +207,6 @@ $$
 P_1 = 3.73075\ \mathrm{bar\ (abs)}
 $$
 
-
 <u>From saturated-temperature table [1]:</u>
 
 $$
@@ -240,7 +239,6 @@ v_1 = 0.048235\ \mathrm{m^3/kg}
 $$
 </div>
 
-
 ### B.2 State 3: Determining h₃
 
 <u>Given:</u> Saturated liquid at 50°C.
@@ -253,7 +251,6 @@ $$
 P_3 = 13.023\ \mathrm{bar\ (abs)}
 $$
 
-
 <u>From saturated-temperature table [1]:</u>
 
 $$
@@ -265,7 +262,6 @@ $$
 h_3 = 269.85\ \mathrm{kJ/kg}
 $$
 </div>
-
 
 ### B.3 State 4: Determining h₄ and x₄
 
@@ -285,7 +281,7 @@ $$
 $$
 h_4 = 269.85\ \mathrm{kJ/kg}
 $$
-</div>div>
+</div>
 
 <u>From saturated-temperature table [1]:</u>
 
@@ -349,10 +345,9 @@ $$
 $$
 x_4 \approx 0.3959
 $$
-</div>div>
+</div>
 
 *note: units cancel out*
-
 
 ### B.4 State 2s: Determining h₂ₛ
 
@@ -383,7 +378,9 @@ $$
 
 $$
 s_f < s_{2s} < s_g
-$$$$
+$$
+
+$$
 1.2312 < 1.5987 < 1.6092
 $$
 
@@ -391,9 +388,9 @@ State 2s is inside the saturation dome.
 
 $$
 T_{2s} = T_{\mathrm{sat}}(P_{2s})
-$
+$$
 
-$
+$$
 T_{2s} = 50^\circ\mathrm{C}
 $$
 
@@ -450,8 +447,7 @@ $$
 $$
 h_{2s} = 388.5875\ \mathrm{kJ/kg}
 $$
-</div>div>
-
+</div>
 
 ### B.5 State 2: Determining h₂
 
@@ -508,7 +504,7 @@ $$
 $$
 h_2 \approx 395.9433\ \mathrm{kJ/kg}
 $$
-</div>div>
+</div>
 
 <u>Phase:</u>
 
@@ -525,7 +521,7 @@ Superheated vapor.
 <u>Temperature:</u>
 
 $$
-P_2 = 13.023\ \mathrm{bar\ (bs)}
+P_2 = 13.023\ \mathrm{bar\ (abs)}
 $$
 
 <u>From superheated-vapor table [1]:</u>
@@ -575,7 +571,7 @@ At P = 13.023 bar:
 
 | T (°C) | h (kJ/kg) |
 | ---: | ---: |
-| 50 | 391.98|
+| 50 | 391.98 |
 | T₂ | 395.9433 |
 | 55 | 398.2425 |
 
@@ -601,7 +597,7 @@ $$
 
 $$
 T_2 = 50^\circ\mathrm{C}+
-\frac{(395.9433-391.98)\ \mathrm{kJkg}}
+\frac{(395.9433-391.98)\ \mathrm{kJ/kg}}
 {(398.2425-391.98)\ \mathrm{kJ/kg}}
 (55-50)^\circ\mathrm{C}
 $$
@@ -617,8 +613,8 @@ $$
 <div class="answer-highlight" markdown="0">
 $$
 T_2 \approx 53.16^\circ\mathrm{C}
-$</div>div>
-
+$$
+</div>
 
 ### R-1234yf State Table
 
@@ -629,10 +625,6 @@ $</div>div>
 | 2 | Superheated vapor | 13.023 | 53.16 | 395.9433 | — | — | — |
 | 3 | Saturated liquid | 13.023 | 50 | 269.85 | — | — | 0 |
 | 4 | Liquid-vapor mixture | 3.73075 | 5 | 269.85 | — | — | 0.3959 |
-
-
-
-
 
 ## References
 [1] MAE 2210. *R-1234yf Property Tables — Textbook Format.*
