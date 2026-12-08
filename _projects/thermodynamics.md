@@ -7,6 +7,9 @@ imagealt: Automobile air-conditioning system
 permalink: /projects/thermodynamics/
 ---
 ## ★ System Description and Assumptions
+
+<small><em style="color: #777;">Note: All pressures reported are absolute pressures</em></small>
+
 The system follows a conventional vapor-compression refrigeration cycle composed of four main components: a compressor, a condenser, an expansion valve, and an evaporator.
 
 <u>The refrigerant follows the sequence:</u>
@@ -50,8 +53,8 @@ the original R-134a system and the redesigned R-1234yf system.
 Using R-1234yf saturated-temperature property
 table [1]:
 
-- T₁ = T₄ = 5°C: Pₛₐₜ = 3.73075 bar (abs)
-- T₃ = 50°C: Pₛₐₜ = 13.023 bar (abs)
+- T₁ = T₄ = 5°C: Pₛₐₜ = 3.73075 bar
+- T₃ = 50°C: Pₛₐₜ = 13.023 bar
 
 ### A.1 Evaporator Pressure
 
@@ -73,7 +76,7 @@ $$
 
 <div class="answer-highlight" markdown="0">
 $$
-P_1 = P_4 = 3.73075\ \mathrm{bar\ (abs)}
+P_1 = P_4 = 3.73075\ \mathrm{bar}
 $$
 </div>
 
@@ -97,13 +100,11 @@ $$
 
 <div class="answer-highlight" markdown="0">
 $$
-P_{2s} = P_2 = P_3 = 13.023\ \mathrm{bar\ (abs)}
+P_{2s} = P_2 = P_3 = 13.023\ \mathrm{bar}
 $$
 </div>
 
 ### A.3 Compressor Pressure Ratio
-
-<u>Given:</u> Absolute pressures
 
 $$
 r_p = \frac{P_{\mathrm{discharge}}}{P_{\mathrm{suction}}}
@@ -117,7 +118,7 @@ $$
 <u>R-1234yf:</u>
 
 $$
-r_{p,\mathrm{1234yf}} = \frac{13.023\ \mathrm{bar\ (abs)}}{3.73075\ \mathrm{bar\ (abs)}}
+r_{p,\mathrm{1234yf}} = \frac{13.023\ \mathrm{bar}}{3.73075\ \mathrm{bar}}
 $$
 
 $$
@@ -172,8 +173,8 @@ $$
 
 ### Part A: Answer Summary
 
-- **A.1 (States 1 and 4):** P₁ = P₄ = 3.73075 bar (abs)
-- **A.2 (States 2, 2s and 3):** P₂ = P₃ = P₂ₛ = 13.023 bar (abs)
+- **A.1 (States 1 and 4):** P₁ = P₄ = 3.73075 bar
+- **A.2 (States 2, 2s and 3):** P₂ = P₃ = P₂ₛ = 13.023 bar
 - **A.3:** Pressure ratio = 3.49 (R-134a baseline = 3.64), decrease of 4.10%
 
 <!--section 2--> 
@@ -188,7 +189,7 @@ T_1 = 5^\circ\mathrm{C}
 $$
 
 $$
-P_1 = 3.73075\ \mathrm{bar\ (abs)}
+P_1 = 3.73075\ \mathrm{bar}
 $$
 
 <u>From saturated-temperature table [1]:</u>
@@ -232,7 +233,7 @@ T_3 = 50^\circ\mathrm{C}
 $$
 
 $$
-P_3 = 13.023\ \mathrm{bar\ (abs)}
+P_3 = 13.023\ \mathrm{bar}
 $$
 
 <u>From saturated-temperature table [1]:</u>
@@ -252,7 +253,7 @@ $$
 <u>Given:</u>
 
 $$
-P_4 = P_1 = 3.73075\ \mathrm{bar\ (abs)}
+P_4 = P_1 = 3.73075\ \mathrm{bar}
 $$
 
 Isenthalpic expansion:
@@ -338,7 +339,7 @@ $$
 <u>Given:</u>
 
 $$
-P_{2s} = P_2 = 13.023\ \mathrm{bar\ (abs)}
+P_{2s} = P_2 = 13.023\ \mathrm{bar}
 $$
 
 $$
@@ -501,13 +502,13 @@ $$
 <u>Temperature:</u>
 
 $$
-P_2 = 13.023\ \mathrm{bar\ (abs)}
+P_2 = 13.023\ \mathrm{bar}
 $$
 
 <u>From superheated-vapor table [1]:</u>
 
-- P = 13 bar (abs), T = 55°C: h = 398.3 kJ/kg
-- P = 14 bar (abs), T = 55°C: h = 395.8 kJ/kg
+- P = 13 bar, T = 55°C: h = 398.3 kJ/kg
+- P = 14 bar, T = 55°C: h = 395.8 kJ/kg
 
 <u>Interpolation at 55°C:</u>
 
@@ -602,7 +603,7 @@ $$
 
 ### R-1234yf State Table
 
-| State | Phase | P (bar abs) | T (°C) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) | x |
+| State | Phase | P (bar) | T (°C) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) | x |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | Saturated vapor | 3.73075 | 5 | 366.52 | 1.5987 | 0.048235 | 1 |
 | 2s | Liquid-vapor mixture | 13.023 | 50 | 388.5875 | 1.5987 | — | 0.9722 |
@@ -1059,8 +1060,8 @@ The conversion also increases compressor power and condenser heat rejection whil
 
 | Quantity | R-134a | R-1234yf |
 | --- | ---: | ---: |
-| Evaporator pressure (bar abs) | 3.626 | 3.73075 |
-| Condenser pressure (bar abs) | 13.189 | 13.023 |
+| Evaporator pressure (bar) | 3.626 | 3.73075 |
+| Condenser pressure (bar) | 13.189 | 13.023 |
 | Refrigeration effect (kJ/kg) | 129.20 | 96.67 |
 | Mass flow rate (kg/s) | 0.05031 | 0.06724 |
 | Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.9433 |
