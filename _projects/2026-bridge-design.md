@@ -192,11 +192,11 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 ### [4] Material and Cross-Section Selection Justification with Stress Analysis
 
-#### A. Material Selection
+#### A. Material Selection Reasoning
 
 The first two metals I thought about using were aluminum and steel. Looking through Appendix C of *Statics and Mechanics of Materials* by Ferdinand P. Beer et al., I narrowed my options down to ASTM-A709 Grade 50 steel and Aluminum 6061-T6.  Steel A709 Grade 50 for its  higher yield strength than A36 steel (50 ksi compared to 36 ksi). And 6061-T6 for its reasonable yield strength at a considerably lower specific weight.
 
-#### A.1 Material Properties
+#### A.1 Properties
 
 *From Appendix C of Statics and Mechanics of Materials (p. A7).*
 
@@ -206,7 +206,7 @@ The first two metals I thought about using were aluminum and steel. Looking thro
 | Yield strength, σᵧ (MPa) | 345 | 240 |
 | Modulus of elasticity, E (GPa) | 200 | 70 |
 
-#### A.2 Material Comparison
+#### A.2 Comparison
 
 | Parameter | ASTM-A709 Grade 345 | Aluminum 6061-T6 |
 |---|---:|---:|
