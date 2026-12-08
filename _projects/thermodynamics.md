@@ -68,7 +68,7 @@ $$
 P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(T_e)
 $$
 
-<u>From temperature table [1]:</u>
+<em>From temperature table [1]:</em>
 
 $$
 P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(5^\circ\mathrm{C})
@@ -92,7 +92,7 @@ $$
 P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(T_c)
 $$
 
-<u>From temperature table [1]:</u>
+<em>From temperature table [1]:</em>
 
 $$
 P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(50^\circ\mathrm{C})
@@ -192,7 +192,7 @@ $$
 P_1 = 3.73075\ \mathrm{bar}
 $$
 
-<u>From saturated-temperature table [1]:</u>
+<em>From saturated-temperature table [1]:</em>
 
 $$
 h_1 = h_g(T_1)
@@ -236,7 +236,7 @@ $$
 P_3 = 13.023\ \mathrm{bar}
 $$
 
-<u>From saturated-temperature table [1]:</u>
+<em>From saturated-temperature table [1]:</em>
 
 $$
 h_3 = h_f(T_3)
@@ -268,7 +268,7 @@ h_4 = 269.85\ \mathrm{kJ/kg}
 $$
 </div>
 
-<u>From saturated-temperature table [1]:</u>
+<em>From saturated-temperature table [1]:</em>
 
 $$
 h_f = 206.51\ \mathrm{kJ/kg}
@@ -350,7 +350,7 @@ $$
 s_{2s} = 1.5987\ \mathrm{kJ/(kg\cdot K)}
 $$
 
-<u>From saturated-temperature table [1] at 50°C:</u>
+<em>From saturated-temperature table [1] at 50°C:</em>
 
 - s<sub>f</sub> = 1.2312 kJ/(kg·K), s<sub>g</sub> = 1.6092 kJ/(kg·K)
 - h<sub>f</sub> = 269.85 kJ/kg, h<sub>g</sub> = 391.98 kJ/kg
@@ -505,7 +505,7 @@ $$
 P_2 = 13.023\ \mathrm{bar}
 $$
 
-<u>From superheated-vapor table [1]:</u>
+<em>From superheated-vapor table [1]:</em>
 
 - P = 13 bar, T = 55°C: h = 398.3 kJ/kg
 - P = 14 bar, T = 55°C: h = 395.8 kJ/kg
