@@ -142,7 +142,7 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 ## ★ References
 
-[1] For adding tables into GitHub: https://www.tablesgenerator.com/markdown_tables?utm_source=chatgpt.com
+[1] For adding tables into GitHub: https://www.tablesgenerator.com/markdown_tables?
   
 [2] Fall Creek Bridge Info: https://www.bridgehunter.com/bridges/83894
 
