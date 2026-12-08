@@ -175,7 +175,7 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 ## ★ References
 
-[1] For adding tables into GitHub: https://www.tablesgenerator.com/markdown_tables?
+[1] For adding tables into GitHub: https://www.tablesgenerator.com/markdown_tables
   
 [2] Fall Creek Bridge Info: https://www.bridgehunter.com/bridges/83894
 
@@ -212,7 +212,9 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 can you format it so that when i add into my github website code they are side by side underneath the side by side images."
   </pre>
 
-  <p><strong>Note:</strong> Image files of sketches were uploaded.</p>
+  <p><strong>Note:</strong> Image files of sketches were uploaded. The outputted code was used as a template for section [4] Member Forces through manual edit. 
+  
+  </p>
 
   <p><strong>AI Output:</strong> ChatGPT generated HTML code using a flexbox layout to display the sketches and their corresponding tables side by side. Represented in the code.</p>
 
