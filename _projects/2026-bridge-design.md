@@ -39,7 +39,7 @@ With this in mind, I compared the Pratt and Warren configurations under the same
 
 ## ★ Quantitative Comparison: Pratt vs. Warren
 
-### [1] Truss Design and Sketches
+### [1] Dimensioned Engineering Drawing
 
 <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start;">
   <div style="flex: 1 1 260px; min-width: 0;">
@@ -84,20 +84,18 @@ With this in mind, I compared the Pratt and Warren configurations under the same
 
 Note: If both designs used the same material and cross-sectional area, the Pratt would already be lighter just based on this info.
 
-## Additional Calculations:
-
-### [2]
+#### Statics Conditions
 
 <img src="{{ '/assets/images/Static%20conditions' | relative_url }}" alt="Static conditions" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
 
-### [3] Loads and Free-Body Diagrams
+### [2] Free-Body Diagrams
 
 <img src="{{ '/assets/images/Loads1' | relative_url }}" alt="Load calculations" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
 
 <img src="{{ '/assets/images/Rxn1' | relative_url }}" alt="Reaction calculations and free-body diagram" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
 
 
-### [4] Member Forces
+### [3] Complete Member-Force Analysis
 
 #### Pratt Truss:
 
@@ -179,7 +177,7 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
   </div>
 </div>
 
-### [5] Material and Member Dimensions
+### [4] Material and Cross-Section Selection Justification with Stress Analysis
 
 #### A. Material Selection
 
@@ -212,21 +210,23 @@ Steel is stronger and stiffer, but aluminum has nearly twice the specific streng
 |---|---|---|---|---|
 | [ID] | — | — | — | — |
 
-### [7] Stress Analysis and Factor of Safety
+#### C. Stress Analysis and Factor of Safety
 
 | Member / group | Governing failure mode | Factor of safety |
 |---|---|---:|
 | [ID] | — | — |
 
-### [8] Deflection
+### [5] Vertical Deflection Calculation
 
-### [9] Weight Optimization
+### [6] Total Structural Mass Calculation
+
+### [7] Comparison of Design Iterations
 
 | Iteration | Total truss mass (kg) | Minimum factor of safety | Maximum deflection (mm) |
 |---|---:|---:|---:|
 | [ID] | — | — | — |
 
-## ★ Final Design and Conclusion
+### [8] Final Design Drawing and Engineering Recommendations
 
 [Insert final design drawing and discuss limitations.]
 
