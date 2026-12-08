@@ -2,6 +2,8 @@
 layout: project
 title: Automobile Air-Conditioning System
 featured: true
+image: /assets/images/Screenshot 2026-12-07 203653.png
+imagealt: Automobile air-conditioning system
 permalink: /projects/thermodynamics/
 ---
 ## ★ System Description and Assumptions
