@@ -170,8 +170,8 @@ $$
 
 ### Part A: Answer Summary
 
-- **A.1:** P₁ = P₄ = 3.73075 bar (abs)
-- **A.2:** P₂ = P₃ = P₂ₛ = 13.023 bar (abs)
+- **A.1 (States 1 and 4):** P₁ = P₄ = 3.73075 bar (abs)
+- **A.2 (States 2, 2s and 3):** P₂ = P₃ = P₂ₛ = 13.023 bar (abs)
 - **A.3:** Pressure ratio = 3.49 (R-134a baseline = 3.64), decrease of 4.10%
 
 <!--section 2--> 
@@ -592,11 +592,11 @@ $$
 
 ### Part B: Answer Summary
 
-- **B.1:** h₁ = 366.52 kJ/kg, s₁ = 1.5987 kJ/(kg·K), v₁ = 0.048235 m³/kg
-- **B.2:** h₃ = 269.85 kJ/kg
-- **B.3:** h₄ = 269.85 kJ/kg, x₄ = 0.3959
-- **B.4:** h₂ₛ = 388.5875 kJ/kg, T₂ₛ = 50°C (inside saturation dome)
-- **B.5:** h₂ = 395.9433 kJ/kg, T₂ = 53.16°C (superheated vapor)
+- **B.1 (State 1):** h₁ = 366.52 kJ/kg, s₁ = 1.5987 kJ/(kg·K), v₁ = 0.048235 m³/kg
+- **B.2 (State 3):** h₃ = 269.85 kJ/kg
+- **B.3 (State 4):** h₄ = 269.85 kJ/kg, x₄ = 0.3959
+- **B.4 (State 2s):** h₂ₛ = 388.5875 kJ/kg, T₂ₛ = 50°C (inside saturation dome)
+- **B.5 (State 2):** h₂ = 395.9433 kJ/kg, T₂ = 53.16°C (superheated vapor)
 
 ### R-1234yf State Table
 
