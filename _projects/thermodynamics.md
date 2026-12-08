@@ -760,9 +760,329 @@ $$
 - **C.5 (Condenser heat rejection):** 8.48 kW
 - **C.6 (Compressor inlet volumetric flow rate):** 0.003243 m³/s or 11.68 m³/h
 
+<!------Section D----------------------------------------------------------------------------------------------------------->
+## Part D: Evaluate the Conversion
+
+All percentage changes are calculated relative to the R-134a baseline, using the results reported in Parts A–C.
+
+$$
+\%\Delta =
+\frac{\text{New value}-\text{Baseline value}}
+{\text{Baseline value}}\times100\%
+$$
+
+### D.1 Refrigerant Mass Flow Rate
+
+$$
+\%\Delta\dot{m} =
+\frac{\dot{m}_{yf}-\dot{m}_{134a}}
+{\dot{m}_{134a}}\times100\%
+$$
+
+$$
+\%\Delta\dot{m} =
+\frac{(0.06724-0.05031)\ \mathrm{kg/s}}
+{0.05031\ \mathrm{kg/s}}\times100\%
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\%\Delta\dot{m} = +33.65\%
+$$
+</div>
+
+Mass flow rate increases by 33.65%.
+
+### D.2 Compressor Inlet Volumetric Flow Rate
+
+$$
+\%\Delta\dot{V}_1 =
+\frac{\dot{V}_{1,yf}-\dot{V}_{1,134a}}
+{\dot{V}_{1,134a}}\times100\%
+$$
+
+$$
+\%\Delta\dot{V}_1 =
+\frac{(0.003243-0.002830)\ \mathrm{m^3/s}}
+{0.002830\ \mathrm{m^3/s}}\times100\%
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\%\Delta\dot{V}_1 = +14.59\%
+$$
+</div>
+
+Volumetric flow rate increases by 14.59%.
+
+### D.3 Compressor Displacement
+
+<u>Given:</u> Constant compressor speed and volumetric efficiency.
+
+$$
+\dot{V}_1 = \eta_v V_d N
+$$
+
+$$
+V_d = \frac{\dot{V}_1}{\eta_v N}
+$$
+
+$$
+\frac{V_{d,yf}}{V_{d,134a}}
+=
+\frac{\dot{V}_{1,yf}/(\eta_v N)}
+{\dot{V}_{1,134a}/(\eta_v N)}
+$$
+
+$$
+\frac{V_{d,yf}}{V_{d,134a}}
+=
+\frac{\dot{V}_{1,yf}}{\dot{V}_{1,134a}}
+$$
+
+$$
+\frac{V_{d,yf}}{V_{d,134a}}
+=
+\frac{0.003243\ \mathrm{m^3/s}}
+{0.002830\ \mathrm{m^3/s}}
+$$
+
+$$
+\frac{V_{d,yf}}{V_{d,134a}} = 1.14594
+$$
+
+<u>Percentage change:</u>
+
+$$
+\%\Delta V_d =
+\left(\frac{V_{d,yf}}{V_{d,134a}}-1\right)
+\times100\%
+$$
+
+$$
+\%\Delta V_d = (1.14594-1)\times100\%
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\%\Delta V_d = +14.59\%
+$$
+</div>
+
+Compressor displacement must increase by 14.59%.
+
+### D.4 Compressor Power
+
+$$
+\Delta\dot{W}_c =
+\dot{W}_{c,yf}-\dot{W}_{c,134a}
+$$
+
+$$
+\Delta\dot{W}_c = (1.98-1.79)\ \mathrm{kW}
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\Delta\dot{W}_c = +0.19\ \mathrm{kW}
+$$
+</div>
+
+<u>Percentage change:</u>
+
+$$
+\%\Delta\dot{W}_c =
+\frac{\Delta\dot{W}_c}{\dot{W}_{c,134a}}\times100\%
+$$
+
+$$
+\%\Delta\dot{W}_c =
+\frac{0.19\ \mathrm{kW}}{1.79\ \mathrm{kW}}
+\times100\%
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\%\Delta\dot{W}_c = +10.61\%
+$$
+</div>
+
+### D.5 Cooling COP
+
+$$
+\Delta COP_R = COP_{R,yf}-COP_{R,134a}
+$$
+
+$$
+\Delta COP_R = 3.29-3.63
+$$
+
+$$
+\Delta COP_R = -0.34
+$$
+
+<u>Percentage change:</u>
+
+$$
+\%\Delta COP_R =
+\frac{\Delta COP_R}{COP_{R,134a}}\times100\%
+$$
+
+$$
+\%\Delta COP_R =
+\frac{-0.34}{3.63}\times100\%
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\%\Delta COP_R = -9.37\%
+$$
+</div>
+
+### D.6 Condenser Heat-Rejection Requirement
+
+$$
+\Delta\dot{Q}_c =
+\dot{Q}_{c,yf}-\dot{Q}_{c,134a}
+$$
+
+$$
+\Delta\dot{Q}_c = (8.48-8.29)\ \mathrm{kW}
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\Delta\dot{Q}_c = +0.19\ \mathrm{kW}
+$$
+</div>
+
+<u>Percentage change:</u>
+
+$$
+\%\Delta\dot{Q}_c =
+\frac{\Delta\dot{Q}_c}{\dot{Q}_{c,134a}}\times100\%
+$$
+
+$$
+\%\Delta\dot{Q}_c =
+\frac{0.19\ \mathrm{kW}}{8.29\ \mathrm{kW}}
+\times100\%
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\%\Delta\dot{Q}_c = +2.29\%
+$$
+</div>
+
+### D.7 Operating Pressures
+
+<u>Evaporator pressure (States 1 and 4):</u>
+
+$$
+\Delta P_e = P_{e,yf}-P_{e,134a}
+$$
+
+$$
+\Delta P_e = (3.73075-3.626)\ \mathrm{bar}
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\Delta P_e = +0.10475\ \mathrm{bar}
+$$
+</div>
+
+<u>Percentage change:</u>
+
+$$
+\%\Delta P_e =
+\frac{\Delta P_e}{P_{e,134a}}\times100\%
+$$
+
+$$
+\%\Delta P_e =
+\frac{0.10475\ \mathrm{bar}}
+{3.626\ \mathrm{bar}}\times100\%
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\%\Delta P_e = +2.89\%
+$$
+</div>
+
+<u>Condenser pressure (States 2, 2s and 3):</u>
+
+$$
+\Delta P_c = P_{c,yf}-P_{c,134a}
+$$
+
+$$
+\Delta P_c = (13.023-13.189)\ \mathrm{bar}
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\Delta P_c = -0.166\ \mathrm{bar}
+$$
+</div>
+
+<u>Percentage change:</u>
+
+$$
+\%\Delta P_c =
+\frac{\Delta P_c}{P_{c,134a}}\times100\%
+$$
+
+$$
+\%\Delta P_c =
+\frac{-0.166\ \mathrm{bar}}
+{13.189\ \mathrm{bar}}\times100\%
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\%\Delta P_c = -1.26\%
+$$
+</div>
+
+### D.8 Engineering Discussion
+
+R-1234yf has a lower refrigeration effect, so a greater mass flow rate is required to maintain the same cooling capacity. The compressor displacement must increase by 14.59% if compressor speed and volumetric efficiency remain unchanged. The expansion valve may also need to be resized to accommodate the higher mass flow rate and different operating pressures.
+
+The conversion also increases compressor power and condenser heat rejection while decreasing the cooling COP. Therefore, changes to system components may be necessary even though the cooling capacity and evaporator temperature remain the same.
+
+### Part D: Answer Summary
+
+- **D.1 (Mass flow rate):** 33.65% increase
+- **D.2 (Volumetric flow rate):** 14.59% increase
+- **D.3 (Compressor displacement):** 14.59% increase
+- **D.4 (Compressor power):** 10.61% increase
+- **D.5 (Cooling COP):** 9.37% decrease
+- **D.6 (Condenser heat rejection):** 2.29% increase
+- **D.7 (Operating pressures):** Evaporator pressure increases by 2.89%; condenser pressure decreases by 1.26%.
+
+### R-134a & R-1234yf Comparison Table
+
+| Quantity | R-134a | R-1234yf |
+| --- | ---: | ---: |
+| Evaporator pressure (bar abs) | 3.626 | 3.73075 |
+| Condenser pressure (bar abs) | 13.189 | 13.023 |
+| Refrigeration effect (kJ/kg) | 129.20 | 96.67 |
+| Mass flow rate (kg/s) | 0.05031 | 0.06724 |
+| Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.9433 |
+| Compressor power (kW) | 1.79 | 1.98 |
+| Cooling COP | 3.63 | 3.29 |
+| Condenser heat rejection (kW) | 8.29 | 8.48 |
+| Compressor inlet volume flow (m³/s) | 0.002830 | 0.003243 |
+| Compressor inlet volume flow (m³/h) | 10.19 | 11.68 |
+| Compressor pressure ratio | 3.64 | 3.49 |
+
 
 ## References
 [1] MAE 2210. *R-1234yf Property Tables — Textbook Format.*
 
-[2] help with LaTeX formatting: https://latexeditor.lagrida.com/
+[2] For adding tables into GitHub: https://www.tablesgenerator.com/markdown_tables
 
+[3] help w/ LaTeX: https://latexeditor.lagrida.com/
