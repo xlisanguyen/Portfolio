@@ -46,7 +46,7 @@ the original R-134a system and the redesigned R-1234yf system.
 
 *Both saturation temperatures are held constant to isolate the thermodynamic effects of changing the refrigerant while maintaining the same cooling capacity.*
 
-## Part A: Determining the R-1234yf operating pressures
+## ★ Part A: Determining the R-1234yf operating pressures
 Using R-1234yf saturated-temperature property
 table [1]:
 
@@ -177,7 +177,7 @@ $$
 - **A.3:** Pressure ratio = 3.49 (R-134a baseline = 3.64), decrease of 4.10%
 
 <!--section 2--> 
-## Part B: The four thermodynamic states
+## ★ Part B: The four thermodynamic states
 
 ### B.1 State 1 — Compressor Inlet
 
@@ -611,7 +611,7 @@ $$
 | 4 | Liquid-vapor mixture | 3.73075 | 5 | 269.85 | — | — | 0.3959 |
 
 <!-----section 3--------------------------------------------------------------------->
-## Part C: R-1234yf System Performance
+## ★ Part C: R-1234yf System Performance
 
 ### C.1 Refrigeration Effect
 
@@ -761,7 +761,7 @@ $$
 - **C.6 (Compressor inlet volumetric flow rate):** 0.003243 m³/s or 11.68 m³/h
 
 <!------Section D----------------------------------------------------------------------------------------------------------->
-## Part D: Evaluate the Conversion
+## ★ Part D: Evaluate the Conversion
 
 ### D.1 Refrigerant Mass Flow Rate
 
