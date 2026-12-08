@@ -406,30 +406,14 @@ $$
 
 <u>Given:</u>
 
-$$
-\eta_c = 0.75
-$$
-
-$$
-h_1 = 366.52\ \mathrm{kJ/kg}
-$$
-
-$$
-h_{2s} = 388.5875\ \mathrm{kJ/kg}
-$$
+- η꜀ = 0.75
+- h₁ = 366.52 kJ/kg
+- h₂ₛ = 388.5875 kJ/kg
 
 <u>Enthalpy:</u>
 
 $$
 \eta_c = \frac{h_{2s}-h_1}{h_2-h_1}
-$$
-
-$$
-\eta_c(h_2-h_1) = h_{2s}-h_1
-$$
-
-$$
-h_2-h_1 = \frac{h_{2s}-h_1}{\eta_c}
 $$
 
 $$
@@ -441,16 +425,6 @@ h_2 =
 \left[366.52+
 \frac{388.5875-366.52}{0.75}\right]
 \mathrm{kJ/kg}
-$$
-
-$$
-h_2 =
-\left[366.52+\frac{22.0675}{0.75}\right]
-\mathrm{kJ/kg}
-$$
-
-$$
-h_2 = (366.52+29.423333)\ \mathrm{kJ/kg}
 $$
 
 <div class="answer-highlight" markdown="0">
