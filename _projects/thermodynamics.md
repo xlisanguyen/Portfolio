@@ -763,14 +763,6 @@ $$
 <!------Section D----------------------------------------------------------------------------------------------------------->
 ## Part D: Evaluate the Conversion
 
-All percentage changes are calculated relative to the R-134a baseline, using the results reported in Parts A–C.
-
-$$
-\%\Delta =
-\frac{\text{New value}-\text{Baseline value}}
-{\text{Baseline value}}\times100\%
-$$
-
 ### D.1 Refrigerant Mass Flow Rate
 
 $$
