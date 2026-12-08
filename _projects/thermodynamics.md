@@ -173,9 +173,9 @@ $$
 
 ### Part A: Answer Summary
 
-- **A.1 (States 1 and 4):** P₁ = P₄ = 3.73075 bar
-- **A.2 (States 2, 2s and 3):** P₂ = P₃ = P₂ₛ = 13.023 bar
-- **A.3:** Pressure ratio = 3.49 (R-134a baseline = 3.64), decrease of 4.10%
+- **A.1** (States 1 and 4): P₁ = P₄ = 3.73075 bar
+- **A.2** (States 2, 2s and 3): P₂ = P₃ = P₂ₛ = 13.023 bar
+- **A.3** (Pressure ratio): rₚ = 3.49 (R-134a baseline = 3.64), decrease of 4.10%
 
 <!--section 2--> 
 ## ★ Part B: The four thermodynamic states
@@ -595,11 +595,11 @@ $$
 
 ### Part B: Answer Summary
 
-- **B.1 (State 1 — saturated vapor):** h₁ = 366.52 kJ/kg, s₁ = 1.5987 kJ/(kg·K), v₁ = 0.048235 m³/kg
-- **B.2 (State 3 — saturated liquid):** h₃ = 269.85 kJ/kg
-- **B.3 (State 4 — saturated liquid-vapor mixture):** h₄ = 269.85 kJ/kg, x₄ = 0.3959
-- **B.4 (State 2s — saturated liquid-vapor mixture):** h₂ₛ = 388.5875 kJ/kg, T₂ₛ = 50°C
-- **B.5 (State 2 — superheated vapor):** h₂ = 395.9433 kJ/kg, T₂ = 53.16°C
+- **B.1** (State 1 — saturated vapor): h₁ = 366.52 kJ/kg, s₁ = 1.5987 kJ/(kg·K), v₁ = 0.048235 m³/kg
+- **B.2** (State 3 — saturated liquid): h₃ = 269.85 kJ/kg
+- **B.3** (State 4 — saturated liquid-vapor mixture): h₄ = 269.85 kJ/kg, x₄ = 0.3959
+- **B.4** (State 2s — saturated liquid-vapor mixture): h₂ₛ = 388.5875 kJ/kg, T₂ₛ = 50°C
+- **B.5** (State 2 — superheated vapor): h₂ = 395.9433 kJ/kg, T₂ = 53.16°C
 
 ### R-1234yf State Table
 
@@ -754,12 +754,12 @@ $$
 
 ### Part C: Answer Summary
 
-- **C.1 (Refrigeration effect):** 96.67 kJ/kg
-- **C.2 (Refrigerant mass flow rate):** 0.06724 kg/s
-- **C.3 (Compressor power):** 1.98 kW
-- **C.4 (Cooling COP):** 3.29
-- **C.5 (Condenser heat rejection):** 8.48 kW
-- **C.6 (Compressor inlet volumetric flow rate):** 0.003243 m³/s or 11.68 m³/h
+- **C.1** (Refrigeration effect): qₑ = 96.67 kJ/kg
+- **C.2** (Refrigerant mass flow rate): ṁ = 0.06724 kg/s
+- **C.3** (Compressor power): Ẇ꜀ = 1.98 kW
+- **C.4** (Cooling COP): COP<sub>R</sub> = 3.29
+- **C.5** (Condenser heat rejection): Q̇<sub>out</sub> (Q̇꜀) = 8.48 kW
+- **C.6** (Compressor inlet volumetric flow rate): V̇₁ = 0.003243 m³/s or 11.68 m³/h
 
 <!------Section D----------------------------------------------------------------------------------------------------------->
 ## ★ Part D: Evaluate the Conversion
@@ -1048,13 +1048,13 @@ The conversion also increases compressor power and condenser heat rejection whil
 
 ### Part D: Answer Summary
 
-- **D.1** (Mass flow rate):33.65% increase
-- **D.2** (Volumetric flow rate): 14.59% increase
-- **D.3** (Compressor displacement): 14.59% increase
-- **D.4** (Compressor power): 10.61% increase
-- **D.5** (Cooling COP): 9.37% decrease
-- **D.6** (Condenser heat rejection): 2.29% increase
-- **D.7** (Operating pressures): Evaporator pressure increases by 2.89%; condenser pressure decreases by 1.26%.
+- **D.1** (Mass flow rate, ṁ): 33.65% increase
+- **D.2** (Volumetric flow rate, V̇₁): 14.59% increase
+- **D.3** (Compressor displacement, V<sub>d</sub>): 14.59% increase
+- **D.4** (Compressor power, Ẇ꜀): 10.61% increase
+- **D.5** (Cooling COP, COP<sub>R</sub>): 9.37% decrease
+- **D.6** (Condenser heat rejection, Q̇<sub>out</sub>): 2.29% increase
+- **D.7** (Operating pressures): Pₑ increases by 2.89%; P꜀ decreases by 1.26%.
 
 ### R-134a & R-1234yf Comparison Table
 
