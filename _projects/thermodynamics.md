@@ -285,7 +285,7 @@ $$
 206.51 < 269.85 < 366.52
 $$
 
-Saturated liquid-vapor mixture.
+State 4: saturated liquid-vapor mixture.
 
 $$
 T_4 = T_{\mathrm{sat}}(P_4)
@@ -362,7 +362,7 @@ $$
 1.2312 < 1.5987 < 1.6092
 $$
 
-State 2s is inside the saturation dome.
+State 2s: saturated liquid-vapor mixture (inside saturation dome).
 
 $$
 T_{2s} = T_{\mathrm{sat}}(P_{2s})
@@ -494,7 +494,7 @@ $$
 395.9433 > 391.98
 $$
 
-Superheated vapor.
+State 2: superheated vapor.
 
 <u>Temperature:</u>
 
@@ -592,11 +592,11 @@ $$
 
 ### Part B: Answer Summary
 
-- **B.1 (State 1):** h₁ = 366.52 kJ/kg, s₁ = 1.5987 kJ/(kg·K), v₁ = 0.048235 m³/kg
-- **B.2 (State 3):** h₃ = 269.85 kJ/kg
-- **B.3 (State 4):** h₄ = 269.85 kJ/kg, x₄ = 0.3959
-- **B.4 (State 2s):** h₂ₛ = 388.5875 kJ/kg, T₂ₛ = 50°C (inside saturation dome)
-- **B.5 (State 2):** h₂ = 395.9433 kJ/kg, T₂ = 53.16°C (superheated vapor)
+- **B.1 (State 1 — saturated vapor):** h₁ = 366.52 kJ/kg, s₁ = 1.5987 kJ/(kg·K), v₁ = 0.048235 m³/kg
+- **B.2 (State 3 — saturated liquid):** h₃ = 269.85 kJ/kg
+- **B.3 (State 4 — saturated liquid-vapor mixture):** h₄ = 269.85 kJ/kg, x₄ = 0.3959
+- **B.4 (State 2s — saturated liquid-vapor mixture):** h₂ₛ = 388.5875 kJ/kg, T₂ₛ = 50°C
+- **B.5 (State 2 — superheated vapor):** h₂ = 395.9433 kJ/kg, T₂ = 53.16°C
 
 ### R-1234yf State Table
 
