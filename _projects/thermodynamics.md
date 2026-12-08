@@ -197,7 +197,7 @@ The pressure ratio decreases by 4.10%.
 
 ### B.1 State 1 — Compressor Inlet
 
-<u>Given:</u>
+<u>Given:</u> Saturated vapor at 5°C.
 
 $$
 T_1 = 5^\circ\mathrm{C}
@@ -207,19 +207,18 @@ $$
 P_1 = 3.73075\ \mathrm{bar\ (abs)}
 $$
 
-Saturated vapor.
 
-<u>From the saturated-temperature table [1]:</>
+<u>From the saturated-temperature table [1]:</u>
 
 $$
 h_1 = h_g(T_1)
 $$
 
-<div class="answer-highlight" markdown=0">
+<div class="answer-highlight" markdown="0">
 $$
 h_1 = 366.52\ \mathrm{kJ/kg}
 $$
-</div>div>
+</div>
 
 $$
 s_1 = s_g(T_1)
@@ -229,7 +228,7 @@ $$
 $$
 s_1 = 1.5987\ \mathrm{kJ/(kg\cdot K)}
 $$
-</div>div>
+</div>
 
 $$
 v_1 = v_g(T_1)
@@ -239,12 +238,12 @@ $$
 $$
 v_1 = 0.048235\ \mathrm{m^3/kg}
 $$
-</div>div>
+</div>
 
 
 ### B.2 State 3: Determining h₃
 
-<u>Given:</u>
+<u>Given:</u> Saturated liquid at 50°C.
 
 $$
 T_3 = 50^\circ\mathrm{C}
@@ -254,7 +253,6 @@ $$
 P_3 = 13.023\ \mathrm{bar\ (abs)}
 $$
 
-Saturated liquid.
 
 <u>From the saturated-temperature table [1]:</u>
 
@@ -266,7 +264,7 @@ $$
 $$
 h_3 = 269.85\ \mathrm{kJ/kg}
 $$
-</div>div>
+</div>
 
 
 ### B.3 State 4: Determining h₄ and x₄
