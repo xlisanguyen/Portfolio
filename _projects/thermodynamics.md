@@ -305,10 +305,6 @@ h_4 = h_f+x_4(h_g-h_f)
 $$
 
 $$
-h_4-h_f = x_4(h_g-h_f)
-$$
-
-$$
 x_4 = \frac{h_4-h_f}{h_g-h_f}
 $$
 
@@ -316,14 +312,6 @@ $$
 x_4 =
 \frac{(269.85-206.51)\ \mathrm{kJ/kg}}
 {(366.52-206.51)\ \mathrm{kJ/kg}}
-$$
-
-$$
-x_4 = \frac{63.34}{160.01}
-$$
-
-$$
-x_4 = 0.395850
 $$
 
 <div class="answer-highlight" markdown="0">
@@ -382,10 +370,6 @@ s_{2s} = s_f+x_{2s}(s_g-s_f)
 $$
 
 $$
-s_{2s}-s_f = x_{2s}(s_g-s_f)
-$$
-
-$$
 x_{2s} = \frac{s_{2s}-s_f}{s_g-s_f}
 $$
 
@@ -396,11 +380,7 @@ x_{2s} =
 $$
 
 $$
-x_{2s} = \frac{0.3675}{0.3780}
-$$
-
-$$
-x_{2s} = 0.972222
+x_{2s} \approx 0.972222
 $$
 
 <u>Enthalpy:</u>
@@ -410,18 +390,10 @@ h_{2s} = h_f+x_{2s}(h_g-h_f)
 $$
 
 $$
-h_{2s} = h_f+x_{2s}h_{fg}
-$$
-
-$$
 h_{2s} =
 \left[269.85+
 \frac{0.3675}{0.3780}(391.98-269.85)\right]
 \mathrm{kJ/kg}
-$$
-
-$$
-h_{2s} = (269.85+118.7375)\ \mathrm{kJ/kg}
 $$
 
 <div class="answer-highlight" markdown="0">
