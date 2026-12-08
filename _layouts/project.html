@@ -3,6 +3,7 @@ layout: default
 ---
 
 {% assign year = page.path | split: "/" | last | slice: 0, 4 %}
+{% if page.url == '/projects/thermodynamics/' %}{% assign year = '2026' %}{% endif %}
 {% assign yearnum = year | plus: 0 %}
 
 <article class="project">
