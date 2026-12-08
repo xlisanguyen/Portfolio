@@ -199,6 +199,85 @@ The pressure ratio decreases by 4.10%.
 
 <u>Given:</u>
 
+$$
+T_1 = 5^\circ\mathrm{C}
+$$
+
+$$
+P_1 = 3.73075\ \mathrm{bar\ (abs)}
+$$
+
+Saturated vapor.
+
+<u>From the saturated-temperature table [1]:</>
+
+$$
+h_1 = h_g(T_1)
+$$
+
+<div class="answer-highlight" markdown=0">
+$$
+h_1 = 366.52\ \mathrm{kJ/kg}
+$$
+</div>div>
+
+$$
+s_1 = s_g(T_1)
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+s_1 = 1.5987\ \mathrm{kJ/(kg\cdot K)}
+$$
+</div>div>
+
+$$
+v_1 = v_g(T_1)
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+v_1 = 0.048235\ \mathrm{m^3/kg}
+$$
+</div>div>
+
+
+### B.2 State 3: Determining h₃
+
+<u>Given:</u>
+
+$$
+T_3 = 50^\circ\mathrm{C}
+$$
+
+$$
+P_3 = 13.023\ \mathrm{bar\ (abs)}
+$$
+
+Saturated liquid.
+
+<u>From the saturated-temperature table [1]:</u>
+
+$$
+h_3 = h_f(T_3)
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+h_3 = 269.85\ \mathrm{kJ/kg}
+$$
+</div>div>
+
+
+### B.3 State 4: Determining h₄ and x₄
+
+<u>Given:</u>
+
+$$
+P_4 = P_1 = 3.73075\ \mathrm{bar\ (abs)}
+$$
+
+Isenthalpic expansion
 
 
 
