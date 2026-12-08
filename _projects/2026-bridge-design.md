@@ -137,7 +137,7 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
   </div>
 </div>
 
-<hr class="truss-force-divider" style="border: 0; border-top: 2px solid #b77b95; opacity: 1; margin: 36px 0 28px;">
+<div class="truss-force-divider" role="separator" style="display: block; width: 100%; height: 3px; background: #b77b95; margin: 40px 0 32px;"></div>
 
 #### Warren Truss:
 
