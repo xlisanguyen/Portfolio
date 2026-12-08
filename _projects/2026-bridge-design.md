@@ -101,35 +101,42 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 #### Pratt Truss
 
-<img src="{{ '/assets/images/PrattNew%20.png' | relative_url }}" alt="Pratt truss internal member force calculations" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
-
-
-
-**Pratt Truss – Internal Member Forces**
-
-| Member | Length (m) | Axial force (kN) | Tension / compression |
-|---|---:|---:|---|
-| AB | 2.000 | 5.000 | Tension |
-| BC | 2.000 | 5.000 | Tension |
-| CD | 2.000 | 8.000 | Tension |
-| DE | 2.000 | 8.000 | Tension |
-| EF | 2.000 | 5.000 | Tension |
-| FG | 2.000 | 5.000 | Tension |
-| HI | 2.000 | 8.000 | Compression |
-| IJ | 2.000 | 9.000 | Compression |
-| JK | 2.000 | 9.000 | Compression |
-| KL | 2.000 | 8.000 | Compression |
-| BH | 2.500 | 2.500 | Tension |
-| CI | 2.500 | 1.250 | Compression |
-| DJ | 2.500 | 0.000 | Zero-force |
-| EK | 2.500 | 1.250 | Compression |
-| FL | 2.500 | 2.500 | Tension |
-| AH | 3.202 | 8.004 | Compression |
-| HC | 3.202 | 4.802 | Tension |
-| ID | 3.202 | 1.601 | Tension |
-| DK | 3.202 | 1.601 | Tension |
-| EL | 3.202 | 4.802 | Tension |
-| LG | 3.202 | 8.004 | Compression |
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+  <div style="flex: 1 1 420px; min-width: 0;">
+    <img src="{{ '/assets/images/PrattNew%20.png' | relative_url }}" alt="Pratt truss internal member force calculations" style="display: block; width: 100%; height: auto;">
+  </div>
+  <div style="flex: 1 1 420px; min-width: 0;">
+    <strong>Pratt Truss – Internal Member Forces</strong>
+    <div style="overflow-x: auto; margin-top: 12px;">
+      <table>
+        <thead><tr><th>Member</th><th>Length (m)</th><th>Axial force (kN)</th><th>Tension / compression</th></tr></thead>
+        <tbody>
+          <tr><td>AB</td><td>2.000</td><td>5.000</td><td>Tension</td></tr>
+          <tr><td>BC</td><td>2.000</td><td>5.000</td><td>Tension</td></tr>
+          <tr><td>CD</td><td>2.000</td><td>8.000</td><td>Tension</td></tr>
+          <tr><td>DE</td><td>2.000</td><td>8.000</td><td>Tension</td></tr>
+          <tr><td>EF</td><td>2.000</td><td>5.000</td><td>Tension</td></tr>
+          <tr><td>FG</td><td>2.000</td><td>5.000</td><td>Tension</td></tr>
+          <tr><td>HI</td><td>2.000</td><td>8.000</td><td>Compression</td></tr>
+          <tr><td>IJ</td><td>2.000</td><td>9.000</td><td>Compression</td></tr>
+          <tr><td>JK</td><td>2.000</td><td>9.000</td><td>Compression</td></tr>
+          <tr><td>KL</td><td>2.000</td><td>8.000</td><td>Compression</td></tr>
+          <tr><td>BH</td><td>2.500</td><td>2.500</td><td>Tension</td></tr>
+          <tr><td>CI</td><td>2.500</td><td>1.250</td><td>Compression</td></tr>
+          <tr><td>DJ</td><td>2.500</td><td>0.000</td><td>Zero-force</td></tr>
+          <tr><td>EK</td><td>2.500</td><td>1.250</td><td>Compression</td></tr>
+          <tr><td>FL</td><td>2.500</td><td>2.500</td><td>Tension</td></tr>
+          <tr><td>AH</td><td>3.202</td><td>8.004</td><td>Compression</td></tr>
+          <tr><td>HC</td><td>3.202</td><td>4.802</td><td>Tension</td></tr>
+          <tr><td>ID</td><td>3.202</td><td>1.601</td><td>Tension</td></tr>
+          <tr><td>DK</td><td>3.202</td><td>1.601</td><td>Tension</td></tr>
+          <tr><td>EL</td><td>3.202</td><td>4.802</td><td>Tension</td></tr>
+          <tr><td>LG</td><td>3.202</td><td>8.004</td><td>Compression</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
 
 ### [5] Material and Member Dimensions
 
