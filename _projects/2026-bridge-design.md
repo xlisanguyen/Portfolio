@@ -99,7 +99,7 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 ### [4] Member Forces
 
-#### Pratt Truss
+#### Pratt Truss:
 
 <div class="pratt-force-layout">
   <div class="pratt-force-image">
@@ -137,7 +137,7 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
   </div>
 </div>
 
-#### Warren Truss
+#### Warren Truss:
 
 <div class="pratt-force-layout">
   <div class="pratt-force-image">
