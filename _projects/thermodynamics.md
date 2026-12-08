@@ -1048,13 +1048,13 @@ The conversion also increases compressor power and condenser heat rejection whil
 
 ### Part D: Answer Summary
 
-- **D.1 (Mass flow rate):** 33.65% increase
-- **D.2 (Volumetric flow rate):** 14.59% increase
-- **D.3 (Compressor displacement):** 14.59% increase
-- **D.4 (Compressor power):** 10.61% increase
-- **D.5 (Cooling COP):** 9.37% decrease
-- **D.6 (Condenser heat rejection):** 2.29% increase
-- **D.7 (Operating pressures):** Evaporator pressure increases by 2.89%; condenser pressure decreases by 1.26%.
+- **D.1** (Mass flow rate):33.65% increase
+- **D.2** (Volumetric flow rate): 14.59% increase
+- **D.3** (Compressor displacement): 14.59% increase
+- **D.4** (Compressor power): 10.61% increase
+- **D.5** (Cooling COP): 9.37% decrease
+- **D.6** (Condenser heat rejection): 2.29% increase
+- **D.7** (Operating pressures): Evaporator pressure increases by 2.89%; condenser pressure decreases by 1.26%.
 
 ### R-134a & R-1234yf Comparison Table
 
