@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm Lisa Le Nguyen, an undergraduate mechanical engineering student at Cornell University, expecting to graduate in May 2029. I'm interested in engineering design and applying what I learn in class to hands-on projects. This portfolio highlights some of my work in structural analysis, thermodynamics, and mechanical engineering.
