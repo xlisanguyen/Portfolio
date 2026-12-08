@@ -212,7 +212,7 @@ Steel is stronger and stiffer, but aluminum has nearly twice the specific streng
 |---|---|---|---|---|
 | [ID] | — | — | — | — |
 
-### [7] Factor of Safety
+### [7] Stress Analysis and Factor of Safety
 
 | Member / group | Governing failure mode | Factor of safety |
 |---|---|---:|
