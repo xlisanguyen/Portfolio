@@ -32,6 +32,18 @@
     body.bridge-theme main th, body.bridge-theme main td { border: 1px solid #b77b95; }
     body.bridge-theme main th { background-color: #fbe8ef !important; }
     body.bridge-theme main tbody tr:nth-child(even) { background-color: #fff9fb; }
+    body.bridge-theme main.container { width: 96%; max-width: 1600px !important; }
+    .pratt-force-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
+    .pratt-force-image { position: relative; min-width: 0; }
+    .pratt-force-image img { position: absolute; inset: 0; width: 100%; height: 100% !important; object-fit: contain; object-position: top center; }
+    .pratt-force-table { min-width: 0; }
+    .pratt-force-table table { margin-bottom: 0; }
+    .pratt-force-table th, .pratt-force-table td { padding: .4rem .5rem; }
+    @media (max-width: 850px) {
+      .pratt-force-layout { grid-template-columns: minmax(0, 1fr); }
+      .pratt-force-image img { position: static; height: auto !important; }
+    }
+
   </style>
   {% endif %}
   {% if page.url == '/projects/thermodynamics/' %}
