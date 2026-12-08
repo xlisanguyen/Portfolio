@@ -213,9 +213,7 @@ Steel is stronger and stiffer, but aluminum has nearly twice the specific streng
 
 #### B. Member Dimensions
 
-| Member / group | Material | Section dimensions | Area | Second moment of area |
-|---|---|---|---|---|
-| [ID] | — | — | — | — |
+<img src="{{ '/assets/images/CrossB.png' | relative_url }}" alt="Handwritten cross-section and member dimension calculations" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
 
 #### C. Stress Analysis and Factor of Safety
 
