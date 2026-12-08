@@ -7,7 +7,7 @@ imagealt: Project cover placeholder
 permalink: /projects/pedestrian-truss-bridge/
 ---
 
-## ★ Project Overview
+## ★ Abstract
 
 ## ★ Design Requirements
 
