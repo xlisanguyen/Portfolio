@@ -105,6 +105,8 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 
 
+**Pratt Truss – Internal Member Forces**
+
 | Member | Length (m) | Axial force (kN) | Tension / compression |
 |---|---:|---:|---|
 | AB | 2.000 | 5.000 | Tension |
