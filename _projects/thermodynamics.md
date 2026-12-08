@@ -277,7 +277,360 @@ $$
 P_4 = P_1 = 3.73075\ \mathrm{bar\ (abs)}
 $$
 
-Isenthalpic expansion
+Isenthalpic expansion:
+
+$$
+h_4 = h_3
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+h_4 = 269.85\ \mathrm{kJ/kg}
+$$
+</div>div>
+
+<u>From the saturated-temperature table [1]:</u>
+
+$$
+h_f = 206.51\ \mathrm{kJ/kg}
+$$
+
+$$
+h_g = 366.52\ \mathrm{kJ/kg}
+$$
+
+<u>Phase:</u>
+
+$$
+h_f < h_4 < h_g
+$$
+
+$$
+206.51 < 269.85 < 366.52
+$$
+
+Saturated liquid-vapor mixture.
+
+$$
+T_4 = T_{\mathrm{sat}}(P_4)
+$$
+
+$$
+T_4 = 5^\circ\mathrm{C}
+$$
+
+<u>Quality:</u>
+
+$$
+h_4 = h_f+x_4(h_g-h_f)
+$$
+
+$$
+h_4-h_f = x_4(h_g-h_f)
+$$
+
+$$
+x_4 = \frac{h_4-h_f}{h_g-h_f}
+$$
+
+$$
+x_4 =
+\frac{(269.85-206.51)\ \mathrm{kJ/kg}}
+{(366.52-206.51)\ \mathrm{kJ/kg}}
+$$
+
+$$
+x_4 = \frac{63.34}{160.01}
+$$
+
+$$
+x_4 = 0.395850
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+x_4 \approx 0.3959
+$$
+</div>div>
+
+*note: units cancel out*
+
+
+### B.4 State 2s: Determining h₂ₛ
+
+<u>Given:</u>
+
+$$
+P_{2s} = P_2 = 13.023\ \mathrm{bar\ (abs)}
+$$
+
+$$
+s_{2s} = s_1
+$$
+
+$$
+s_{2s} = 1.5987\ \mathrm{kJ/(kg\cdot K)}
+$$
+
+<u>From the saturated-temperature table [1] at 50°C:</u>
+
+| Property | Value | Units |
+| --- | ---: | --- |
+| s_f | 1.2312 | kJ/(kg·K) |
+| s_g | 1.6092 | kJ/(kg·K) |
+| h_f | 269.85 | kJ/kg |
+| h_g | 391.98 | kJ/kg |
+
+<u>Phase:</u>
+
+$$
+s_f < s_{2s} < s_g
+$$$$
+1.2312 < 1.5987 < 1.6092
+$$
+
+State 2s is inside the saturation dome.
+
+$$
+T_{2s} = T_{\mathrm{sat}}(P_{2s})
+$
+
+$
+T_{2s} = 50^\circ\mathrm{C}
+$$
+
+<u>Quality:</u>
+
+$$
+s_{2s} = s_f+x_{2s}(s_g-s_f)
+$$
+
+$$
+s_{2s}-s_f = x_{2s}(s_g-s_f)
+$$
+
+$$
+x_{2s} = \frac{s_{2s}-s_f}{s_g-s_f}
+$$
+
+$$
+x_{2s} =
+\frac{(1.5987-1.2312)\ \mathrm{kJ/(kg\cdot K)}}
+{(1.6092-1.2312)\ \mathrm{kJ/(kg\cdot K)}}
+$$
+
+$$
+x_{2s} = \frac{0.3675}{0.3780}
+$$
+
+$$
+x_{2s} = 0.972222...
+$$
+
+<u>Enthalpy:</u>
+
+$$
+h_{2s} = h_f+x_{2s}(h_g-h_f)
+$$
+
+$$
+h_{2s} = h_f+x_{2s}h_{fg}
+$$
+
+$$
+h_{2s} =
+\left[269.85+
+\frac{0.3675}{0.3780}(391.98-269.85)\right]
+\mathrm{kJ/kg}
+$$
+
+$$
+h_{2s} = (269.85+118.7375)\ \mathrm{kJ/kg}
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+h_{2s} = 388.5875\ \mathrm{kJ/kg}
+$$
+</div>div>
+
+
+### B.5 State 2: Determining h₂
+
+<u>Given:</u>
+
+$$
+\eta_c = 0.75
+$$
+
+$$
+h_1 = 366.52\ \mathrm{kJ/kg}
+$$
+
+$$
+h_{2s} = 388.5875\ \mathrm{kJ/kg}
+$$
+
+<u>Enthalpy:</u>
+
+$$
+\eta_c = \frac{h_{2s}-h_1}{h_2-h_1}
+$$
+
+$$
+\eta_c(h_2-h_1) = h_{2s}-h_1
+$$
+
+$$
+h_2-h_1 = \frac{h_{2s}-h_1}{\eta_c}
+$$
+
+$$
+h_2 = h_1+\frac{h_{2s}-h_1}{\eta_c}
+$$
+
+$$
+h_2 =
+\left[366.52+
+\frac{388.5875-366.52}{0.75}\right]
+\mathrm{kJ/kg}
+$$
+
+$$
+h_2 =
+\left[366.52+\frac{22.0675}{0.75}\right]
+\mathrm{kJ/kg}
+$$
+
+$$
+h_2 = (366.52+29.423333)\ \mathrm{kJ/kg}
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+h_2 \approx 395.9433\ \mathrm{kJ/kg}
+$$
+</div>div>
+
+<u>Phase:</u>
+
+$$
+h_2 > h_g
+$$
+
+$$
+395.9433 > 391.98
+$$
+
+Superheated vapor.
+
+<u>Temperature:</u>
+
+$$
+P_2 = 13.023\ \mathrm{bar\ (bs)}
+$$
+
+<u>From the superheated-vapor table [1]:</u>
+
+| P (bar abs) | T (°C) | h (kJ/kg) |
+| ---: | ---: | ---: |
+| 13 | 55 | 398.3 |
+| 14 | 55 | 395.8 |
+
+<u>Interpolation at 55°C:</u>
+
+$$
+\frac{h-h_a}{h_b-h_a}
+=
+\frac{P-P_a}{P_b-P_a}
+$$
+
+$$
+h-h_a =
+\frac{P-P_a}{P_b-P_a}(h_b-h_a)
+$$
+
+$$
+h = h_a+\frac{P-P_a}{P_b-P_a}(h_b-h_a)
+$$
+
+$$
+h = 398.3\ \mathrm{kJ/kg}+
+\frac{(13.023-13)\ \mathrm{bar}}
+{(14-13)\ \mathrm{bar}}
+(395.8-398.3)\ \mathrm{kJ/kg}
+$$
+
+$$
+h = [398.3+(0.023)(-2.5)]\ \mathrm{kJ/kg}
+$$
+
+$$
+h = (398.3-0.0575)\ \mathrm{kJ/kg}
+$$
+
+$$
+h = 398.2425\ \mathrm{kJ/kg}
+$$
+
+At P = 13.023 bar:
+
+| T (°C) | h (kJ/kg) |
+| ---: | ---: |
+| 50 | 391.98|
+| T₂ | 395.9433 |
+| 55 | 398.2425 |
+
+*note: saturated vapor at 50°C is used as the lower interpolation point.*
+
+<u>Interpolation for T₂:</u>
+
+$$
+\frac{T_2-T_a}{T_b-T_a}
+=
+\frac{h_2-h_a}{h_b-h_a}
+$$
+
+$$
+T_2-T_a =
+\frac{h_2-h_a}{h_b-h_a}(T_b-T_a)
+$$
+
+$$
+T_2 = T_a+
+\frac{h_2-h_a}{h_b-h_a}(T_b-T_a)
+$$
+
+$$
+T_2 = 50^\circ\mathrm{C}+
+\frac{(395.9433-391.98)\ \mathrm{kJkg}}
+{(398.2425-391.98)\ \mathrm{kJ/kg}}
+(55-50)^\circ\mathrm{C}
+$$
+
+$$
+T_2 = 50+\frac{3.9633}{6.2625}(5)
+$$
+
+$$
+T_2 = 50+3.1643
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+T_2 \approx 53.16^\circ\mathrm{C}
+$</div>div>
+
+
+### R-1234yf State Table
+
+| State | Phase | P (bar abs) | T (°C) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) | x |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Saturated vapor | 3.73075 | 5 | 366.52 | 1.5987 | 0.048235 | 1 |
+| 2s | Liquid-vapor mixture | 13.023 | 50 | 388.5875 | 1.5987 | — | 0.9722 |
+| 2 | Superheated vapor | 13.023 | 53.16 | 395.9433 | — | — | — |
+| 3 | Saturated liquid | 13.023 | 50 | 269.85 | — | — | 0 |
+| 4 | Liquid-vapor mixture | 3.73075 | 5 | 269.85 | — | — | 0.3959 |
 
 
 
