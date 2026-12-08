@@ -192,7 +192,7 @@ The first two metals I thought about using were aluminum and steel. Looking thro
 
 #### A.1 Properties
 
-*From Appendix C of Statics and Mechanics of Materials (p. A7).*
+*From Appendix C of Statics and Mechanics of Materials*
 
 | Property | ASTM-A709 Grade 345 | Aluminum 6061-T6 |
 |---|---:|---:|
