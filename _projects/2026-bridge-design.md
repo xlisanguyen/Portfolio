@@ -185,6 +185,28 @@ Note: If both designs used the same material and cross-sectional area, the Pratt
 
 The first two metals I thought about using were aluminum and steel. Looking through Appendix C of *Statics and Mechanics of Materials* by Ferdinand P. Beer et al., I narrowed my options down to ASTM-A709 Grade 50 steel and Aluminum 6061-T6.  Steel A709 Grade 50 for its  higher yield strength than A36 steel (50 ksi compared to 36 ksi). And 6061-T6 for its reasonable yield strength at a considerably lower specific weight.
 
+#### A.1 Material Properties
+
+*From Appendix C of Statics and Mechanics of Materials (p. A7).*
+
+| Property | ASTM-A709 Grade 345 | Aluminum 6061-T6 |
+|---|---:|---:|
+| Density, ρ (kg/m³) | 7,860 | 2,710 |
+| Yield strength, σᵧ (MPa) | 345 | 240 |
+| Modulus of elasticity, E (GPa) | 200 | 70 |
+
+#### A.2 Material Comparison
+
+| Parameter | ASTM-A709 Grade 345 | Aluminum 6061-T6 |
+|---|---:|---:|
+| Specific strength, σᵧ/ρ (kN·m/kg) | 43.89 | **88.56** |
+| Specific stiffness, E/ρ (MN·m/kg) | 25.45 | **25.83** |
+
+#### A.3 Material Selection
+
+Steel is stronger and stiffer, but aluminum has nearly twice the specific strength (88.56 > 43.89 kN·m/kg) and a slightly higher specific stiffness (25.83 > 25.45 MN·m/kg). To minimize weight, I'll be continuing calculations using Aluminum 6061-T6 for both designs.
+
+#### B. Member Dimensions
 
 | Member / group | Material | Section dimensions | Area | Second moment of area |
 |---|---|---|---|---|
