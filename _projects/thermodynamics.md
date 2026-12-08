@@ -65,7 +65,7 @@ $$
 P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(T_e)
 $$
 
-<u>From the temperature table [1], row 13:</u>
+<u>From temperature table [1]:</u>
 
 $$
 P_1 = P_4 = P_{\mathrm{sat,R1234yf}}(5^\circ\mathrm{C})
@@ -89,7 +89,7 @@ $$
 P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(T_c)
 $$
 
-<u>From the temperature table [1], row 22:</u>
+<u>From temperature table [1]:</u>
 
 $$
 P_{2s} = P_2 = P_3 = P_{\mathrm{sat,R1234yf}}(50^\circ\mathrm{C})
@@ -208,7 +208,7 @@ P_1 = 3.73075\ \mathrm{bar\ (abs)}
 $$
 
 
-<u>From the saturated-temperature table [1]:</u>
+<u>From saturated-temperature table [1]:</u>
 
 $$
 h_1 = h_g(T_1)
@@ -254,7 +254,7 @@ P_3 = 13.023\ \mathrm{bar\ (abs)}
 $$
 
 
-<u>From the saturated-temperature table [1]:</u>
+<u>From saturated-temperature table [1]:</u>
 
 $$
 h_3 = h_f(T_3)
@@ -287,7 +287,7 @@ h_4 = 269.85\ \mathrm{kJ/kg}
 $$
 </div>div>
 
-<u>From the saturated-temperature table [1]:</u>
+<u>From saturated-temperature table [1]:</u>
 
 $$
 h_f = 206.51\ \mathrm{kJ/kg}
@@ -370,7 +370,7 @@ $$
 s_{2s} = 1.5987\ \mathrm{kJ/(kg\cdot K)}
 $$
 
-<u>From the saturated-temperature table [1] at 50°C:</u>
+<u>From saturated-temperature table [1] at 50°C:</u>
 
 | Property | Value | Units |
 | --- | ---: | --- |
@@ -528,7 +528,7 @@ $$
 P_2 = 13.023\ \mathrm{bar\ (bs)}
 $$
 
-<u>From the superheated-vapor table [1]:</u>
+<u>From superheated-vapor table [1]:</u>
 
 | P (bar abs) | T (°C) | h (kJ/kg) |
 | ---: | ---: | ---: |
