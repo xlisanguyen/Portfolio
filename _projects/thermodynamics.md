@@ -608,7 +608,156 @@ $$
 | 3 | Saturated liquid | 13.023 | 50 | 269.85 | — | — | 0 |
 | 4 | Liquid-vapor mixture | 3.73075 | 5 | 269.85 | — | — | 0.3959 |
 
-*note: dashes indicate properties not required.*
+<!-----section 3--------------------------------------------------------------------->
+## Part C: R-1234yf System Performance
+
+### C.1 Refrigeration Effect
+
+$$
+q_e = h_1-h_4
+$$
+
+$$
+q_e = (366.52-269.85)\ \mathrm{kJ/kg}
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+q_e = 96.67\ \mathrm{kJ/kg}
+$$
+</div>
+
+### C.2 Refrigerant Mass Flow Rate
+
+<u>Given:</u>
+
+$$
+\dot{Q}_e = 6.50\ \mathrm{kW}
+$$
+
+$$
+\dot{Q}_e = \dot{m}q_e
+$$
+
+$$
+\dot{m} = \frac{\dot{Q}_e}{q_e}
+$$
+
+$$
+\dot{m} = \frac{6.50\ \mathrm{kJ/s}}
+{96.67\ \mathrm{kJ/kg}}
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\dot{m} \approx 0.06724\ \mathrm{kg/s}
+$$
+</div>
+
+### C.3 Compressor Power
+
+$$
+\dot{W}_c = \dot{m}(h_2-h_1)
+$$
+
+$$
+\dot{W}_c =
+(0.06724\ \mathrm{kg/s})
+(395.9433-366.52)\ \mathrm{kJ/kg}
+$$
+
+$$
+\dot{W}_c = 1.9784\ \mathrm{kJ/s}
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\dot{W}_c \approx 1.98\ \mathrm{kW}
+$$
+</div>
+
+### C.4 Cooling COP
+
+$$
+COP_R = \frac{\dot{Q}_e}{\dot{W}_c}
+$$
+
+$$
+COP_R = \frac{6.50\ \mathrm{kW}}
+{1.9784\ \mathrm{kW}}
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+COP_R \approx 3.29
+$$
+</div>
+
+*note: units cancel out*
+
+### C.5 Condenser Heat Rejection
+
+<u>Energy balance:</u>
+
+$$
+\dot{Q}_e+\dot{W}_c-\dot{Q}_c=0
+$$
+
+$$
+\dot{Q}_c = \dot{Q}_e+\dot{W}_c
+$$
+
+$$
+\dot{Q}_c = (6.50+1.9784)\ \mathrm{kW}
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\dot{Q}_c \approx 8.48\ \mathrm{kW}
+$$
+</div>
+
+### C.6 Compressor Inlet Volumetric Flow Rate
+
+$$
+\dot{V}_1 = \dot{m}v_1
+$$
+
+$$
+\dot{V}_1 =
+(0.06724\ \mathrm{kg/s})
+(0.048235\ \mathrm{m^3/kg})
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\dot{V}_1 \approx 0.003243\ \mathrm{m^3/s}
+$$
+</div>
+
+<u>Conversion to m³/h:</u>
+
+$$
+\dot{V}_1 =
+0.003243\ \mathrm{m^3/s}
+\left(\frac{3600\ \mathrm{s}}{1\ \mathrm{h}}\right)
+$$
+
+<div class="answer-highlight" markdown="0">
+$$
+\dot{V}_1 \approx 11.68\ \mathrm{m^3/h}
+$$
+</div>
+
+### Part C: Answer Summary
+
+- **C.1 (Refrigeration effect):** 96.67 kJ/kg
+- **C.2 (Refrigerant mass flow rate):** 0.06724 kg/s
+- **C.3 (Compressor power):** 1.98 kW
+- **C.4 (Cooling COP):** 3.29
+- **C.5 (Condenser heat rejection):** 8.48 kW
+- **C.6 (Compressor inlet volumetric flow rate):** 0.003243 m³/s or 11.68 m³/h
+
 
 ## References
 [1] MAE 2210. *R-1234yf Property Tables — Textbook Format.*
