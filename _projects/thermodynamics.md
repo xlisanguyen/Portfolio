@@ -48,10 +48,8 @@ the original R-134a system and the redesigned R-1234yf system.
 Using R-1234yf saturated-temperature property
 table [1]:
 
-| Temperature | Value (°C) | Saturation Pressure (bar abs) |
-|:---:|---:|---:|
-| T₁ = T₄ | 5 | 3.73075 |
-| T₃ | 50 | 13.023 |
+- T₁ = T₄ = 5°C: Pₛₐₜ = 3.73075 bar (abs)
+- T₃ = 50°C: Pₛₐₜ = 13.023 bar (abs)
 
 ### A.1 Evaporator Pressure
 
@@ -170,13 +168,11 @@ $$
 $$
 </div>
 
-| Refrigerant / Comparison | Compressor Pressure Ratio |
-| --- | ---: |
-| R-134a | 3.64 |
-| R-1234yf | 3.49 |
-| Percentage Change | −4.10% |
+### Part A: Answer Summary
 
-The pressure ratio decreases by 4.10%.
+- **A.1:** P₁ = P₄ = 3.73075 bar (abs)
+- **A.2:** P₂ = P₃ = P₂ₛ = 13.023 bar (abs)
+- **A.3:** Pressure ratio = 3.49 (R-134a baseline = 3.64), decrease of 4.10%
 
 <!--section 2--> 
 ## Part B: The four thermodynamic states
@@ -353,12 +349,8 @@ $$
 
 <u>From saturated-temperature table [1] at 50°C:</u>
 
-| Property | Value | Units |
-| --- | ---: | --- |
-| s_f | 1.2312 | kJ/(kg·K) |
-| s_g | 1.6092 | kJ/(kg·K) |
-| h_f | 269.85 | kJ/kg |
-| h_g | 391.98 | kJ/kg |
+- s<sub>f</sub> = 1.2312 kJ/(kg·K), s<sub>g</sub> = 1.6092 kJ/(kg·K)
+- h<sub>f</sub> = 269.85 kJ/kg, h<sub>g</sub> = 391.98 kJ/kg
 
 <u>Phase:</u>
 
@@ -512,10 +504,8 @@ $$
 
 <u>From superheated-vapor table [1]:</u>
 
-| P (bar abs) | T (°C) | h (kJ/kg) |
-| ---: | ---: | ---: |
-| 13 | 55 | 398.3 |
-| 14 | 55 | 395.8 |
+- P = 13 bar (abs), T = 55°C: h = 398.3 kJ/kg
+- P = 14 bar (abs), T = 55°C: h = 395.8 kJ/kg
 
 <u>Interpolation at 55°C:</u>
 
@@ -555,11 +545,9 @@ $$
 
 At P = 13.023 bar:
 
-| T (°C) | h (kJ/kg) |
-| ---: | ---: |
-| 50 | 391.98 |
-| T₂ | 395.9433 |
-| 55 | 398.2425 |
+- T = 50°C: h = 391.98 kJ/kg
+- T₂: h = 395.9433 kJ/kg
+- T = 55°C: h = 398.2425 kJ/kg
 
 *note: saturated vapor at 50°C is used as the lower interpolation point.*
 
@@ -610,8 +598,17 @@ $$
 - **B.4:** h₂ₛ = 388.5875 kJ/kg, T₂ₛ = 50°C (inside saturation dome)
 - **B.5:** h₂ = 395.9433 kJ/kg, T₂ = 53.16°C (superheated vapor)
 
+### R-1234yf State Table
 
+| State | Phase | P (bar abs) | T (°C) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) | x |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Saturated vapor | 3.73075 | 5 | 366.52 | 1.5987 | 0.048235 | 1 |
+| 2s | Liquid-vapor mixture | 13.023 | 50 | 388.5875 | 1.5987 | — | 0.9722 |
+| 2 | Superheated vapor | 13.023 | 53.16 | 395.9433 | — | — | — |
+| 3 | Saturated liquid | 13.023 | 50 | 269.85 | — | — | 0 |
+| 4 | Liquid-vapor mixture | 3.73075 | 5 | 269.85 | — | — | 0.3959 |
 
+*note: dashes indicate properties not required.*
 
 ## References
 [1] MAE 2210. *R-1234yf Property Tables — Textbook Format.*
