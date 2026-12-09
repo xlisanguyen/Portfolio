@@ -629,7 +629,7 @@ $$\frac{35.61823-28.02648}{35.61823}\times100=21.3\%$$
 | Maximum vertical deflection | 24.91 mm | ≤ 25 mm — Pass |
 | Support conditions | Pin and roller | Pass |
 | Rigidity and symmetry | Stable planar truss; symmetric geometry and loading | Pass in planar model |
-| Total longitudinal truss mass | 28.03 kg (both trusses) | Lightest acceptable iteration |
+| Total longitudinal truss mass | 28.03 kg (both trusses) | Good |
 
 #### C. Engineering Recommendations
 
