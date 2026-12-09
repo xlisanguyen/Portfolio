@@ -304,9 +304,9 @@ FS = σ<sub>y</sub>/|σ|
 
 For member AB (Pratt):
 
-σ_AB = (5040.060)/81 = 62.22 MPa
+σ<sub>AB</sub> = (5040.060)/81 = 62.22 MPa
 
-FS_AB = 240/62.22 = 3.86
+FS<sub>AB</sub> = 240/62.22 = 3.86
 
 Positive values indicate tension and negative values indicate compression. Required FS ≥ 2.
 
