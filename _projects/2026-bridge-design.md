@@ -600,7 +600,7 @@ $$m=2(2710)(121\times10^{-6})(54.311)=35.62\text{ kg}$$
 
 $$\frac{35.61823-28.02648}{35.61823}\times100=21.3\%$$
 
-**Selected design:** Pratt truss, iteration 2, with 10 mm × 10 mm solid square members. The revised Pratt is approximately 21.3% lighter than the revised Warren and meets the modeled yielding and deflection requirements. Buckling is excluded from this analysis; the selected section has limited deflection margin and is not a construction-ready design.
+**Selected design:** Pratt truss, iteration 2, with 10 mm × 10 mm solid square members. The revised Pratt is approximately 21.3% lighter than the revised Warren and meets the modeled yielding and deflection requirements.
 
 <div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
