@@ -633,11 +633,11 @@ $$\frac{35.61823-28.02648}{35.61823}\times100=21.3\%$$
 
 #### C. Engineering Recommendations
 
-The Pratt configuration was selected due to its lower structural mass compared to the Warren configuration. Although both preliminary designs satisfied the yielding requirement, neither satisfied the vertical deflection requirement.
+I chose the Pratt truss because it was lighter than the Warren truss. Both original designs met the factor of safety requirement, but they deflected more than the allowed 25 mm.
 
-Increasing the Pratt member cross-section from 9 × 9 mm to 10 × 10 mm reduced the midspan deflection from 30.69 mm to 24.91 mm. The revised design satisfied the modeled yielding and deflection requirements while remaining approximately 21.3% lighter than the revised Warren configuration.
+Increasing the Pratt member dimensions from 9 × 9 mm to 10 × 10 mm reduced the midspan deflection from 30.69 mm to 24.91 mm. The new design met both the yielding and deflection requirements and was still about 21.3% lighter than the updated Warren design.
 
-The remaining deflection margin is approximately 0.09 mm. A slightly larger cross-section could provide additional stiffness at the expense of increased mass. Further analysis of member buckling, connections, decking, and lateral stability would be necessary before practical implementation.
+Since the final deflection is very close to the limit, I would consider using slightly larger members if weight were less of a concern. Before actually building the bridge, I would also look into buckling, how the members would be connected, and how the bridge would be supported against sideways movement. The decking would need to be considered as well.
 
 <div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
