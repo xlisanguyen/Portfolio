@@ -246,11 +246,11 @@ For member AB: W = (2.1534)(2) = 4.307 N
 
 At joint A (Pratt):
 
-W_A = (W_AB + W_AH)/2
+W<sub>A</sub> = (W<sub>AB</sub> + W<sub>AH</sub>)/2
 
-W_A = [4.307 + 6.894]/2 = 5.601 N
+W<sub>A</sub> = [4.307 + 6.894]/2 = 5.601 N
 
-P_A = 1250 + W_A = 1255.601 N
+P<sub>A</sub> = 1250 + W<sub>A</sub> = 1255.601 N
 
 The same procedure is applied to each joint. All loads below act downward.
 
@@ -274,33 +274,33 @@ The same procedure is applied to each joint. All loads below act downward.
 
 **Updated support reactions**
 
-ΣF_y = 0: A_y + G_y = 15000 + w(L_total)
+ΣF<sub>y</sub> = 0: A<sub>y</sub> + G<sub>y</sub> = 15000 + w(L<sub>total</sub>)
 
-By symmetry, A_y = G_y and A_x = 0.
+By symmetry, A<sub>y</sub> = G<sub>y</sub> and A<sub>x</sub> = 0.
 
-Pratt: A_y = G_y = [15000 + (2.1534)(51.709)]/2
+Pratt: A<sub>y</sub> = G<sub>y</sub> = [15000 + (2.1534)(51.709)]/2
 
-**A_y = G_y = 7555.675 N**
+**A<sub>y</sub> = G<sub>y</sub> = 7555.675 N**
 
-Warren: A_y = G_y = [15000 + (2.1534)(54.311)]/2
+Warren: A<sub>y</sub> = G<sub>y</sub> = [15000 + (2.1534)(54.311)]/2
 
-**A_y = G_y = 7558.476 N**
+**A<sub>y</sub> = G<sub>y</sub> = 7558.476 N**
 
-Member forces were recalculated using joint equilibrium (ΣF_x = 0 and ΣF_y = 0) with the updated loads. For example, at joint A of the Pratt truss:
+Member forces were recalculated using joint equilibrium (ΣF<sub>x</sub> = 0 and ΣF<sub>y</sub> = 0) with the updated loads. For example, at joint A of the Pratt truss:
 
-ΣF_y = 0: A_y − P_A + F_AH(2.5/√[2² + 2.5²]) = 0
+ΣF<sub>y</sub> = 0: A<sub>y</sub> − P<sub>A</sub> + F<sub>AH</sub>(2.5/√[2² + 2.5²]) = 0
 
-F_AH = (P_A − A_y)(√[2² + 2.5²]/2.5) = -8.068 kN
+F<sub>AH</sub> = (P<sub>A</sub> − A<sub>y</sub>)(√[2² + 2.5²]/2.5) = -8.068 kN
 
-ΣF_x = 0: F_AB + F_AH(2/√[2² + 2.5²]) = 0
+ΣF<sub>x</sub> = 0: F<sub>AB</sub> + F<sub>AH</sub>(2/√[2² + 2.5²]) = 0
 
-F_AB = 5.040 kN
+F<sub>AB</sub> = 5.040 kN
 
 ##### C.3 Normal Stress and Factor of Safety
 
 σ = F/A
 
-FS = σᵧ/|σ|
+FS = σ<sub>y</sub>/|σ|
 
 For member AB (Pratt):
 
