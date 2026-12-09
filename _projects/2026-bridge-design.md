@@ -372,8 +372,6 @@ Minimum FS = **2.14**
 
 Both preliminary designs satisfy the yielding requirement with member self-weight included. The 25 mm deflection limit still needs to be checked; dimensions may change in later iterations.
 
-*AI was used to calculate and format the updated joint loads, member forces, stresses, and factors of safety. Results should be independently verified.*
-
 <div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
 ### [5] Vertical Deflection Calculation
@@ -416,7 +414,7 @@ Both preliminary designs satisfy the yielding requirement with member self-weigh
 <hr>
 
 <div style="font-size: 0.75rem; line-height: 1.5; font-style: italic;">
-<p>Note: After a hour of just trying to get the images to be side by side, I accepted human defeat. Due to difficulties with HTML coding, ChatGPT was used solely for formatting purposes under the [1] Truss Design and Sketches section. No AI usage was implemented for calculations or other parts. Happy to provide other documentation history concerning notes and organization upon request (Google Docs history). You should also be able to see my coding history in the repository.</p>
+<p>Note: After a hour of just trying to get the images to be side by side, I accepted human defeat. Due to difficulties with HTML coding, ChatGPT was initially used for formatting under section [1]. Additional AI assistance was used for formatting and engineering calculations, including updated joint loads, member forces, stresses, and factors of safety in section [4]. Results should be independently verified. Happy to provide other documentation history concerning notes and organization upon request (Google Docs history). You should also be able to see my coding history in the repository.</p>
 
 <details>
   <summary style="cursor: pointer;"><strong>AI Usage Documentation</strong></summary>
@@ -452,7 +450,7 @@ can you format it so that when i add into my github website code they are side b
 
   <p><strong>AI Output:</strong> ChatGPT generated HTML code using a flexbox layout to display the sketches and their corresponding tables side by side. Represented in the code.</p>
 
-  <p><strong>Iteration:</strong> No further iterations were requested. All other formatting changes were done by myself with the use of Google, YouTube tutorials, prior knowledge of other coding languages, hair pulling, frustration, and Gatorade. Self creative formatting edits include, but are not limited to, background color, page width, text formatting, etc.</p>
+  <p><strong>Iteration:</strong> Subsequent iterations included AI-assisted formatting and calculations, alongside my own edits using Google, YouTube tutorials, prior knowledge of other coding languages, hair pulling, frustration, and Gatorade. Self creative formatting edits include, but are not limited to, background color, page width, text formatting, etc.</p>
 
 </details>
 
