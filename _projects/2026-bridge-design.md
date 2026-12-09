@@ -217,9 +217,160 @@ Steel is stronger and stiffer, but aluminum has nearly twice the specific streng
 
 #### C. Stress Analysis and Factor of Safety
 
-| Member / group | Governing failure mode | Factor of safety |
-|---|---|---:|
-| [ID] | — | — |
+*Preliminary design iteration: uniform 9 mm × 9 mm solid square members. Buckling is excluded.*
+
+##### C.1 Self-Weight
+
+Half of each member's weight is applied at each connecting joint.
+
+**Given:** ρ = 2710 kg/m³, A = 81 mm² = 81 × 10⁻⁶ m², g = 9.81 m/s²
+
+w = ρAg
+
+w = (2710)(81 × 10⁻⁶)(9.81)
+
+**w = 2.1534 N/m**
+
+W = wL
+
+For member AB: W = (2.1534)(2) = 4.307 N
+
+| Member type | Length (m) | Weight (N) |
+|---|---:|---:|
+| Bottom and top chords | 2.000 | 4.307 |
+| Pratt vertical | 2.500 | 5.383 |
+| Pratt diagonal | 3.202 | 6.894 |
+| Warren diagonal | 2.693 | 5.798 |
+
+##### C.2 Updated Joint Loads and Member Forces
+
+At joint A (Pratt):
+
+W_A = (W_AB + W_AH)/2
+
+W_A = [4.307 + 6.894]/2 = 5.601 N
+
+P_A = 1250 + W_A = 1255.601 N
+
+The same procedure is applied to each joint. All loads below act downward.
+
+| Joint | Pratt total load (N) | Warren total load (N) |
+|---|---:|---:|
+| A | 1255.601 | 1255.052 |
+| B | 2506.999 | 2510.105 |
+| C | 2510.446 | 2510.105 |
+| D | 2513.893 | 2510.105 |
+| E | 2510.446 | 2510.105 |
+| F | 2506.999 | 2510.105 |
+| G | 1255.601 | 1255.052 |
+| H | 11.739 | 7.952 |
+| I | 10.446 | 10.105 |
+| J | 6.999 | 10.105 |
+| K | 10.446 | 10.105 |
+| L | 11.739 | 10.105 |
+| M | — | 7.952 |
+
+**Updated support reactions**
+
+ΣF_y = 0: A_y + G_y = 15000 + w(L_total)
+
+By symmetry, A_y = G_y and A_x = 0.
+
+Pratt: A_y = G_y = [15000 + (2.1534)(51.709)]/2
+
+**A_y = G_y = 7555.675 N**
+
+Warren: A_y = G_y = [15000 + (2.1534)(54.311)]/2
+
+**A_y = G_y = 7558.476 N**
+
+Member forces were recalculated using joint equilibrium (ΣF_x = 0 and ΣF_y = 0) with the updated loads. For example, at joint A of the Pratt truss:
+
+ΣF_y = 0: A_y − P_A + F_AH(2.5/√[2² + 2.5²]) = 0
+
+F_AH = (P_A − A_y)(√[2² + 2.5²]/2.5) = -8.068 kN
+
+ΣF_x = 0: F_AB + F_AH(2/√[2² + 2.5²]) = 0
+
+F_AB = 5.040 kN
+
+##### C.3 Normal Stress and Factor of Safety
+
+σ = F/A
+
+FS = σᵧ/|σ|
+
+For member AB (Pratt):
+
+σ_AB = (5040.060)/81 = 62.22 MPa
+
+FS_AB = 240/62.22 = 3.86
+
+Positive values indicate tension and negative values indicate compression. Required FS ≥ 2.
+
+##### C.4 Results Summary
+
+**Pratt Truss**
+
+| Member | Axial force (kN) | Stress (MPa) | FS | Status |
+|---|---:|---:|---:|---|
+| AB | 5.040 | 62.22 | 3.86 | Pass |
+| BC | 5.040 | 62.22 | 3.86 | Pass |
+| CD | 8.065 | 99.57 | 2.41 | Pass |
+| DE | 8.065 | 99.57 | 2.41 | Pass |
+| EF | 5.040 | 62.22 | 3.86 | Pass |
+| FG | 5.040 | 62.22 | 3.86 | Pass |
+| HI | -8.065 | -99.57 | 2.41 | Pass |
+| IJ | -9.073 | -112.02 | 2.14 | Pass |
+| JK | -9.073 | -112.02 | 2.14 | Pass |
+| KL | -8.065 | -99.57 | 2.41 | Pass |
+| BH | 2.507 | 30.95 | 7.75 | Pass |
+| CI | -1.271 | -15.69 | 15.30 | Pass |
+| DJ | -0.007 | -0.09 | 2777.73 | Pass |
+| EK | -1.271 | -15.69 | 15.30 | Pass |
+| FL | 2.507 | 30.95 | 7.75 | Pass |
+| AH | -8.068 | -99.61 | 2.41 | Pass |
+| HC | 4.842 | 59.78 | 4.01 | Pass |
+| ID | 1.614 | 19.93 | 12.04 | Pass |
+| DK | 1.614 | 19.93 | 12.04 | Pass |
+| EL | 4.842 | 59.78 | 4.01 | Pass |
+| LG | -8.068 | -99.61 | 2.41 | Pass |
+
+Minimum FS = **2.14**
+
+**Warren Truss**
+
+| Member | Axial force (kN) | Stress (MPa) | FS | Status |
+|---|---:|---:|---:|---|
+| AB | 2.521 | 31.13 | 7.71 | Pass |
+| BC | 6.554 | 80.91 | 2.97 | Pass |
+| CD | 8.570 | 105.80 | 2.27 | Pass |
+| DE | 8.570 | 105.80 | 2.27 | Pass |
+| EF | 6.554 | 80.91 | 2.97 | Pass |
+| FG | 2.521 | 31.13 | 7.71 | Pass |
+| HI | -5.040 | -62.22 | 3.86 | Pass |
+| IJ | -8.064 | -99.55 | 2.41 | Pass |
+| JK | -9.072 | -112.00 | 2.14 | Pass |
+| KL | -8.064 | -99.55 | 2.41 | Pass |
+| LM | -5.040 | -62.22 | 3.86 | Pass |
+| AH | -6.789 | -83.81 | 2.86 | Pass |
+| HB | 6.780 | 83.71 | 2.87 | Pass |
+| BI | -4.077 | -50.33 | 4.77 | Pass |
+| IC | 4.066 | 50.20 | 4.78 | Pass |
+| CJ | -1.363 | -16.82 | 14.27 | Pass |
+| JD | 1.352 | 16.69 | 14.38 | Pass |
+| DK | 1.352 | 16.69 | 14.38 | Pass |
+| KE | -1.363 | -16.82 | 14.27 | Pass |
+| EL | 4.066 | 50.20 | 4.78 | Pass |
+| LF | -4.077 | -50.33 | 4.77 | Pass |
+| FM | 6.780 | 83.71 | 2.87 | Pass |
+| MG | -6.789 | -83.81 | 2.86 | Pass |
+
+Minimum FS = **2.14**
+
+Both preliminary designs satisfy the yielding requirement with member self-weight included. The 25 mm deflection limit still needs to be checked; dimensions may change in later iterations.
+
+*AI was used to calculate and format the updated joint loads, member forces, stresses, and factors of safety. Results should be independently verified.*
 
 <div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
