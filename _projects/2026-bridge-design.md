@@ -348,6 +348,8 @@ Both preliminary designs satisfy the yielding requirement with member self-weigh
 
 ### [5] Vertical Deflection Calculation
 
+<p><a href="{{ '/assets/Vertical%20Deflection%20Calculations.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" style="color: #1565c0 !important; text-decoration: underline;">Click here to see full calculations for this section</a></p>
+
 #### A. Virtual Work Method
 
 A downward unit load is applied at joint D to determine the midspan deflection. Actual member forces from Section C include member self-weight.
