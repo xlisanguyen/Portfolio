@@ -223,17 +223,21 @@ Steel is stronger and stiffer, but aluminum has nearly twice the specific streng
 
 Half of each member's weight is applied at each connecting joint.
 
-**Given:** ρ = 2710 kg/m³, A = 81 mm² = 81 × 10⁻⁶ m², g = 9.81 m/s²
+**Given:**
 
-w = ρAg
+$\rho = 2710\ \text{kg/m}^3,\quad A=81\ \text{mm}^2=81\times10^{-6}\ \text{m}^2,\quad g=9.81\ \text{m/s}^2$
 
-w = (2710)(81 × 10⁻⁶)(9.81)
+$w=\rho Ag$
 
-**w = 2.1534 N/m**
+$w=(2710)(81\times10^{-6})(9.81)$
 
-W = wL
+$\boxed{w=2.1534\ \text{N/m}}$
 
-For member AB: W = (2.1534)(2) = 4.307 N
+$W=wL$
+
+For member AB:
+
+$W_{AB}=(2.1534)(2)=4.307\ \text{N}$
 
 | Member type | Length (m) | Weight (N) |
 |---|---:|---:|
@@ -246,11 +250,11 @@ For member AB: W = (2.1534)(2) = 4.307 N
 
 At joint A (Pratt):
 
-W<sub>A</sub> = (W<sub>AB</sub> + W<sub>AH</sub>)/2
+$W_A=\frac{W_{AB}+W_{AH}}{2}$
 
-W<sub>A</sub> = [4.307 + 6.894]/2 = 5.601 N
+$W_A=\frac{4.307+6.894}{2}=5.601\ \text{N}$
 
-P<sub>A</sub> = 1250 + W<sub>A</sub> = 1255.601 N
+$P_A=1250+W_A=1255.601\ \text{N}$
 
 The same procedure is applied to each joint. All loads below act downward.
 
@@ -274,27 +278,33 @@ The same procedure is applied to each joint. All loads below act downward.
 
 **Updated support reactions**
 
-ΣF<sub>y</sub> = 0: A<sub>y</sub> + G<sub>y</sub> = 15000 + w(L<sub>total</sub>)
+$\sum F_y=0:\quad A_y+G_y=15000+wL_{\text{total}}$
 
-By symmetry, A<sub>y</sub> = G<sub>y</sub> and A<sub>x</sub> = 0.
+By symmetry:
 
-Pratt: A<sub>y</sub> = G<sub>y</sub> = [15000 + (2.1534)(51.709)]/2
+$A_y=G_y,\quad A_x=0$
 
-**A<sub>y</sub> = G<sub>y</sub> = 7555.675 N**
+Pratt:
 
-Warren: A<sub>y</sub> = G<sub>y</sub> = [15000 + (2.1534)(54.311)]/2
+$A_y=G_y=\frac{15000+(2.1534)(51.709)}{2}$
 
-**A<sub>y</sub> = G<sub>y</sub> = 7558.476 N**
+$\boxed{A_y=G_y=7555.675\ \text{N}}$
 
-Member forces were recalculated using joint equilibrium (ΣF<sub>x</sub> = 0 and ΣF<sub>y</sub> = 0) with the updated loads. For example, at joint A of the Pratt truss:
+Warren:
 
-ΣF<sub>y</sub> = 0: A<sub>y</sub> − P<sub>A</sub> + F<sub>AH</sub>(2.5/√[2² + 2.5²]) = 0
+$A_y=G_y=\frac{15000+(2.1534)(54.311)}{2}$
 
-F<sub>AH</sub> = (P<sub>A</sub> − A<sub>y</sub>)(√[2² + 2.5²]/2.5) = -8.068 kN
+$\boxed{A_y=G_y=7558.476\ \text{N}}$
 
-ΣF<sub>x</sub> = 0: F<sub>AB</sub> + F<sub>AH</sub>(2/√[2² + 2.5²]) = 0
+Member forces were recalculated using joint equilibrium with the updated loads. For example, at joint A of the Pratt truss:
 
-F<sub>AB</sub> = 5.040 kN
+$\sum F_y=0:\quad A_y-P_A+F_{AH}\left(\frac{2.5}{\sqrt{2^2+2.5^2}}\right)=0$
+
+$F_{AH}=(P_A-A_y)\left(\frac{\sqrt{2^2+2.5^2}}{2.5}\right)=-8.068\ \text{kN}$
+
+$\sum F_x=0:\quad F_{AB}+F_{AH}\left(\frac{2}{\sqrt{2^2+2.5^2}}\right)=0$
+
+$F_{AB}=5.040\ \text{kN}$
 
 ##### C.3 Normal Stress and Factor of Safety
 
@@ -308,7 +318,9 @@ $$\sigma_{AB} = \frac{5040.060}{81} = 62.22\ \text{MPa}$$
 
 $$FS_{AB} = \frac{240}{62.22} = 3.86$$
 
-Positive stress indicates tension and negative stress indicates compression. Required FS ≥ 2.
+Positive stress indicates tension and negative stress indicates compression.
+
+$FS\geq 2$
 
 ##### C.4 Results Summary
 
@@ -338,7 +350,7 @@ Positive stress indicates tension and negative stress indicates compression. Req
 | EL | 4.842 | 59.78 | 4.01 | Pass |
 | LG | -8.068 | -99.61 | 2.41 | Pass |
 
-Minimum FS = **2.14**
+$$FS_{\min}=2.14$$
 
 **Warren Truss**
 
@@ -368,7 +380,7 @@ Minimum FS = **2.14**
 | FM | 6.780 | 83.71 | 2.87 | Pass |
 | MG | -6.789 | -83.81 | 2.86 | Pass |
 
-Minimum FS = **2.14**
+$$FS_{\min}=2.14$$
 
 Both preliminary designs satisfy the yielding requirement with member self-weight included. The 25 mm deflection limit still needs to be checked; dimensions may change in later iterations.
 
