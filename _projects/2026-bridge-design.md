@@ -266,7 +266,7 @@ Member forces were recalculated using joint equilibrium and symmetry with the up
 
 ##### C.3 Normal Stress and Factor of Safety
 
-Since I used the same material and cross-sectional area for all members, I can start with the members experiencing the largest axial force magnitude to see if either truss fails the factor of safety requirement.
+Same material and cross-sectional area for all members. The largest axial force magnitude therefore gives the lowest factor of safety. Starting with these members:
 
 **Given:** A = 81 mm², σ<sub>y</sub> = 240 MPa, minimum FS = 2
 
@@ -286,7 +286,7 @@ $$\sigma_{JK}=\frac{-9071.894}{81}=-112.00\ \text{MPa}$$
 
 $$FS_{\min}=\frac{240}{112.00}\approx 2.143>2$$
 
-So far, the 9 mm × 9 mm members work for both designs in terms of yielding. I still need to check deflection.
+Both designs meet the minimum factor of safety of 2 for yielding. Deflection still needs to be checked.
 
 ##### C.4 Results Summary
 
