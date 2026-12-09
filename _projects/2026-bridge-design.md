@@ -278,23 +278,11 @@ The same procedure is applied to each joint. All loads below act downward.
 
 **Updated support reactions**
 
-$\sum F_y=0:\quad A_y+G_y=15000+wL_{\text{total}}$
-
-By symmetry:
-
-$A_y=G_y,\quad A_x=0$
-
-Pratt:
-
-$A_y=G_y=\frac{15000+(2.1534)(51.709)}{2}$
-
-$\boxed{A_y=G_y=7555.675\ \text{N}}$
-
-Warren:
-
-$A_y=G_y=\frac{15000+(2.1534)(54.311)}{2}$
-
-$\boxed{A_y=G_y=7558.476\ \text{N}}$
+| Reaction | Pratt (N) | Warren (N) |
+|---|---:|---:|
+| A<sub>x</sub> | 0 | 0 |
+| A<sub>y</sub> | 7555.675 | 7558.476 |
+| G<sub>y</sub> | 7555.675 | 7558.476 |
 
 Member forces were recalculated using joint equilibrium with the updated loads. For example, at joint A of the Pratt truss:
 
