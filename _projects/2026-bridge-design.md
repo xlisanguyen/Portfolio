@@ -610,37 +610,28 @@ $$\frac{35.61823-28.02648}{35.61823}\times100=21.3\%$$
 
 <img src="{{ '/assets/images/Final.png' | relative_url }}" alt="Final bridge design drawing" style="display: block; width: 100%; max-width: 1100px; margin: 16px auto;">
 
-#### B. Final Design Specifications
+#### B. Final Design Specifications and Verification
 
-| Parameter | Final design |
-|---|---|
-| Truss configuration | Pratt |
-| Material | Aluminum 6061-T6 |
-| Span | 12 m |
-| Height | 2.5 m |
-| Bridge width | 2 m |
-| Number of panels | 6 |
-| Members per truss | 21 |
-| Solid square cross-section | 10 × 10 mm |
-| Cross-sectional area | 100 mm² |
-| Total longitudinal truss mass | 28.03 kg |
-
-#### C. Design Requirement Verification
-
-| Requirement | Final result | Status |
+| Parameter | Final design | Requirement / Status |
 |---|---|---|
-| Span: 12 m | 12 m | Pass |
-| Height: 2–3 m | 2.5 m | Pass |
-| Width: 2 m | 2 m | Pass |
-| Pedestrian load: 30 kN | 15 kN per truss | Included |
+| Truss configuration | Pratt | Selected configuration |
+| Material | Aluminum 6061-T6 | Selected material |
+| Span | 12 m | 12 m — Pass |
+| Height | 2.5 m | 2–3 m — Pass |
+| Bridge width | 2 m | 2 m — Pass |
+| Number of panels | 6 | — |
+| Members per truss | 21 | — |
+| Solid square cross-section | 10 × 10 mm | — |
+| Cross-sectional area | 100 mm² | — |
+| Pedestrian load | 15 kN per truss | 30 kN total — Included |
 | Member self-weight | 137.47 N per truss | Included |
-| Minimum factor of safety against yielding: 2 | 2.640 | Pass |
-| Maximum vertical deflection: 25 mm | 24.91 mm | Pass |
+| Minimum factor of safety against yielding | 2.640 | ≥ 2 — Pass |
+| Maximum vertical deflection | 24.91 mm | ≤ 25 mm — Pass |
 | Support conditions | Pin and roller | Pass |
 | Rigidity and symmetry | Stable planar truss; symmetric geometry and loading | Pass in planar model |
-| Structural mass | 28.03 kg (both longitudinal trusses) | Lightest acceptable iteration |
+| Total longitudinal truss mass | 28.03 kg (both trusses) | Lightest acceptable iteration |
 
-#### D. Engineering Recommendations
+#### C. Engineering Recommendations
 
 The Pratt configuration was selected due to its lower structural mass compared to the Warren configuration. Although both preliminary designs satisfied the yielding requirement, neither satisfied the vertical deflection requirement.
 
