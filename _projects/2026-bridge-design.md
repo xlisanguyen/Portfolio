@@ -298,17 +298,17 @@ F<sub>AB</sub> = 5.040 kN
 
 ##### C.3 Normal Stress and Factor of Safety
 
-σ = F/A
+$$\sigma = \frac{F}{A}$$
 
-FS = σ<sub>y</sub>/|σ|
+$$FS = \frac{\sigma_y}{\lvert \sigma \rvert}$$
 
 For member AB (Pratt):
 
-σ<sub>AB</sub> = (5040.060)/81 = 62.22 MPa
+$$\sigma_{AB} = \frac{5040.060}{81} = 62.22\ \text{MPa}$$
 
-FS<sub>AB</sub> = 240/62.22 = 3.86
+$$FS_{AB} = \frac{240}{62.22} = 3.86$$
 
-Positive values indicate tension and negative values indicate compression. Required FS ≥ 2.
+Positive stress indicates tension and negative stress indicates compression. Required FS ≥ 2.
 
 ##### C.4 Results Summary
 
