@@ -646,3 +646,5 @@ Since the final deflection is very close to the limit, I would consider using sl
 [1] For adding tables into GitHub: https://www.tablesgenerator.com/markdown_tables
   
 [2] Fall Creek Bridge Info: https://www.bridgehunter.com/bridges/83894
+
+[3] help w/ LaTeX: https://latexeditor.lagrida.com/
