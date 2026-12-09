@@ -409,8 +409,6 @@ $$\delta_D=\frac{174,026,104}{81(70,000)}=\boxed{30.69\text{ mm downward}}$$
 
 $$\delta_D=\frac{178,503,304}{81(70,000)}=\boxed{31.48\text{ mm downward}}$$
 
-*Products and totals calculated before rounding.*
-
 #### D. Results and Comparison
 
 Vertical deflection at each deck joint, calculated using a unit load at the corresponding joint:
