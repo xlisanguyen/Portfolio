@@ -348,6 +348,85 @@ Both preliminary designs satisfy the yielding requirement with member self-weigh
 
 ### [5] Vertical Deflection Calculation
 
+#### A. Virtual Work Method
+
+A downward unit load is applied at joint D to determine the midspan deflection. Actual member forces from Section C include member self-weight.
+
+**Given:** A = 81 mm², E = 70,000 MPa, allowable deflection = 25 mm.
+
+$$\delta_D=\frac{1}{AE}\sum FnL$$
+
+F = actual axial member force; n = virtual member force per unit load; L = member length.
+
+#### B. Virtual Loading Diagrams
+
+<img src="{{ '/assets/images/Virtual%20Loading%20Diagrams.png' | relative_url }}" alt="Virtual loading diagrams for the Pratt and Warren trusses" style="display: block; width: 100%; max-width: 1000px; margin: 16px auto;">
+
+**Virtual support reactions (both trusses):** Aₓ = 0, Aᵧ = Gᵧ = 0.5 N.
+
+#### C. Vertical Deflection Calculations
+
+Virtual member forces determined using the method of joints and symmetry. Positive = tension; negative = compression. Symmetric members grouped together.
+
+##### C.1 Pratt Truss
+
+| Member(s) | F (N) | n | L (mm) | Combined FnL (N·mm) |
+|---|---:|---:|---:|---:|
+| AB, FG | 5040.06 | 0.4000 | 2000 | 8,064,096 |
+| BC, EF | 5040.06 | 0.4000 | 2000 | 8,064,096 |
+| CD, DE | 8065.13 | 0.8000 | 2000 | 25,808,414 |
+| HI, KL | −8065.13 | −0.8000 | 2000 | 25,808,414 |
+| IJ, JK | −9073.49 | −1.2000 | 2000 | 43,552,732 |
+| BH, FL | 2507.00 | 0 | 2500 | 0 |
+| CI, EK | −1270.89 | −0.5000 | 2500 | 3,177,228 |
+| DJ | −7.00 | 0 | 2500 | 0 |
+| AH, LG | −8068.03 | −0.6403 | 3201.56 | 33,078,933 |
+| HC, EL | 4842.47 | 0.6403 | 3201.56 | 19,854,143 |
+| ID, DK | 1614.16 | 0.6403 | 3201.56 | 6,618,048 |
+| **Total** | | | | **174,026,104** |
+
+$$\delta_D=\frac{174,026,104}{81(70,000)}=\boxed{30.69\text{ mm downward}}$$
+
+##### C.2 Warren Truss
+
+| Member(s) | F (N) | n | L (mm) | Combined FnL (N·mm) |
+|---|---:|---:|---:|---:|
+| AB, FG | 2521.37 | 0.2000 | 2000 | 2,017,096 |
+| BC, EF | 6553.71 | 0.6000 | 2000 | 15,728,893 |
+| CD, DE | 8569.87 | 1.0000 | 2000 | 34,279,494 |
+| HI, LM | −5039.56 | −0.4000 | 2000 | 8,063,294 |
+| IJ, KL | −8063.81 | −0.8000 | 2000 | 25,804,194 |
+| JK | −9071.89 | −1.2000 | 2000 | 21,772,547 |
+| AH, MG | −6789.00 | −0.5385 | 2692.58 | 19,688,087 |
+| HB, FM | 6780.43 | 0.5385 | 2692.58 | 19,663,251 |
+| BI, LF | −4076.97 | −0.5385 | 2692.58 | 11,823,200 |
+| IC, EL | 4066.08 | 0.5385 | 2692.58 | 11,791,638 |
+| CJ, KE | −1362.62 | −0.5385 | 2692.58 | 3,951,587 |
+| JD, DK | 1351.73 | 0.5385 | 2692.58 | 3,920,025 |
+| **Total** | | | | **178,503,304** |
+
+$$\delta_D=\frac{178,503,304}{81(70,000)}=\boxed{31.48\text{ mm downward}}$$
+
+*Products and totals calculated before rounding.*
+
+#### D. Results and Comparison
+
+Vertical deflection at each deck joint, calculated using a unit load at the corresponding joint:
+
+| Joint(s) | Pratt (mm) | Warren (mm) |
+|---|---:|---:|
+| A, G | 0 | 0 |
+| B, F | 16.90 | 16.54 |
+| C, E | 26.40 | 27.60 |
+| D | **30.69** | **31.48** |
+
+| Design requirement | Pratt | Warren |
+|---|---|---|
+| Minimum factor of safety ≥ 2 | Pass | Pass |
+| Maximum vertical deflection ≤ 25 mm | Fail | Fail |
+
+Both trusses meet the yielding requirement but exceed the allowable vertical deflection. A larger cross-sectional area is needed for the next design iteration.
+
 <div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
 ### [6] Total Structural Mass Calculation
