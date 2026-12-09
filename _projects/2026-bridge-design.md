@@ -273,27 +273,17 @@ Member forces were recalculated using joint equilibrium and symmetry with the up
 
 ##### C.3 Normal Stress and Factor of Safety
 
-Same material and cross-sectional area for all members. The largest axial force magnitude therefore gives the lowest factor of safety. Starting with these members:
+Same material and cross-sectional area for all members. The largest axial force magnitude corresponds to the lowest factor of safety.
 
-**Given:** A = 81 mm², σ<sub>y</sub> = 240 MPa, minimum FS = 2
+| Parameter | Pratt | Warren |
+|---|---:|---:|
+| Governing members | IJ, JK | JK |
+| Maximum stress magnitude (MPa) | 112.02 | 112.00 |
+| Minimum factor of safety | 2.143 | 2.143 |
+| Required factor of safety | 2.000 | 2.000 |
+| Yielding requirement | Pass | Pass |
 
-**Equations:**
-
-$$\sigma=\frac{F}{A},\qquad FS=\frac{\sigma_y}{\lvert\sigma\rvert}$$
-
-*Pratt (members IJ and JK):*
-
-$$\sigma_{IJ}=\sigma_{JK}=\frac{-9073.486}{81}=-112.02\ \text{MPa}$$
-
-$$FS_{\min}=\frac{240}{112.02}\approx 2.143>2$$
-
-*Warren (member JK):*
-
-$$\sigma_{JK}=\frac{-9071.894}{81}=-112.00\ \text{MPa}$$
-
-$$FS_{\min}=\frac{240}{112.00}\approx 2.143>2$$
-
-Both designs meet the minimum factor of safety of 2 for yielding. Deflection still needs to be checked.
+Both designs meet the minimum factor of safety for yielding. Deflection still needs to be checked.
 
 ##### C.4 Results Summary
 
