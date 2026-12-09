@@ -254,6 +254,8 @@ P_A = 1250 + W_A = 1255.601 N
 
 The same procedure is applied to each joint. All loads below act downward.
 
+<img src="{{ '/assets/images/AB.png' | relative_url }}" alt="Drawing of updated member loading" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
+
 | Joint | Pratt total load (N) | Warren total load (N) |
 |---|---:|---:|
 | A | 1255.601 | 1255.052 |
