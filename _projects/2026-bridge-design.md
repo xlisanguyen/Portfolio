@@ -2,8 +2,8 @@
 layout: project
 title: Lightweight Pedestrian Truss Bridge
 featured: true
-image: /assets/images/truss-bridge/placeholder.svg
-imagealt: Project cover placeholder
+image: /assets/images/ithacaBridge.webp
+imagealt: Ithaca bridge
 permalink: /projects/pedestrian-truss-bridge/
 ---
 
@@ -608,7 +608,7 @@ $$\frac{35.61823-28.02648}{35.61823}\times100=21.3\%$$
 
 ### [8] Final Design Drawing and Engineering Recommendations
 
-[Insert final design drawing and discuss limitations.]
+<img src="{{ '/assets/images/Final.png' | relative_url }}" alt="Final bridge design drawing" style="display: block; width: 100%; max-width: 1100px; margin: 16px auto;">
 
 | Requirement | Final result | Status |
 |---|---|---|
