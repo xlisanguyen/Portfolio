@@ -223,21 +223,7 @@ Steel is stronger and stiffer, but aluminum has nearly twice the specific streng
 
 Half of each member's weight is applied at each connecting joint.
 
-**Given:**
-
-$\rho = 2710\ \text{kg/m}^3,\quad A=81\ \text{mm}^2=81\times10^{-6}\ \text{m}^2,\quad g=9.81\ \text{m/s}^2$
-
-$w=\rho Ag$
-
-$w=(2710)(81\times10^{-6})(9.81)$
-
-$\boxed{w=2.1534\ \text{N/m}}$
-
-$W=wL$
-
-For member AB:
-
-$W_{AB}=(2.1534)(2)=4.307\ \text{N}$
+**Member weight summary**
 
 | Member type | Length (m) | Weight (N) |
 |---|---:|---:|
@@ -248,15 +234,7 @@ $W_{AB}=(2.1534)(2)=4.307\ \text{N}$
 
 ##### C.2 Updated Joint Loads and Member Forces
 
-At joint A (Pratt):
-
-$W_A=\frac{W_{AB}+W_{AH}}{2}$
-
-$W_A=\frac{4.307+6.894}{2}=5.601\ \text{N}$
-
-$P_A=1250+W_A=1255.601\ \text{N}$
-
-The same procedure is applied to each joint. All loads below act downward.
+The member self-weight is distributed equally between its connecting joints. All loads below act downward.
 
 <img src="{{ '/assets/images/AB.png' | relative_url }}" alt="Drawing of updated member loading" style="display: block; width: 100%; max-width: 850px; height: auto; margin: 12px auto;">
 
@@ -284,31 +262,11 @@ The same procedure is applied to each joint. All loads below act downward.
 | A<sub>y</sub> | 7555.675 | 7558.476 |
 | G<sub>y</sub> | 7555.675 | 7558.476 |
 
-Member forces were recalculated using joint equilibrium with the updated loads. For example, at joint A of the Pratt truss:
-
-$\sum F_y=0:\quad A_y-P_A+F_{AH}\left(\frac{2.5}{\sqrt{2^2+2.5^2}}\right)=0$
-
-$F_{AH}=(P_A-A_y)\left(\frac{\sqrt{2^2+2.5^2}}{2.5}\right)=-8.068\ \text{kN}$
-
-$\sum F_x=0:\quad F_{AB}+F_{AH}\left(\frac{2}{\sqrt{2^2+2.5^2}}\right)=0$
-
-$F_{AB}=5.040\ \text{kN}$
+Member forces were recalculated using joint equilibrium and symmetry with the updated loads.
 
 ##### C.3 Normal Stress and Factor of Safety
 
-$$\sigma = \frac{F}{A}$$
-
-$$FS = \frac{\sigma_y}{\lvert \sigma \rvert}$$
-
-For member AB (Pratt):
-
-$$\sigma_{AB} = \frac{5040.060}{81} = 62.22\ \text{MPa}$$
-
-$$FS_{AB} = \frac{240}{62.22} = 3.86$$
-
-Positive stress indicates tension and negative stress indicates compression.
-
-$FS\geq 2$
+Positive stress indicates tension and negative stress indicates compression. The minimum required factor of safety against yielding is 2.0.
 
 ##### C.4 Results Summary
 
