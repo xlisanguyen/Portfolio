@@ -217,7 +217,7 @@ Steel is stronger and stiffer, but aluminum has nearly twice the specific streng
 
 #### C. Stress Analysis and Factor of Safety
 
-<p><a href="{{ '/assets/images/Section%20C%20-%20Stress%20Analysis%20and%20Factor%20of%20Safety.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Click here to see full calculations for this section</a></p>
+<p><a href="{{ '/assets/images/Section%20C%20-%20Stress%20Analysis%20and%20Factor%20of%20Safety.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" style="color: #1565c0 !important; text-decoration: underline;">Click here to see full calculations for this section</a></p>
 
 <p style="font-size: 0.8rem; font-style: italic;">Sorry, the detailed calculations are provided in a separate PDF rather than displayed directly on the site.</p>
 
