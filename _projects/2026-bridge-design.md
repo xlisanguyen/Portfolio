@@ -217,9 +217,12 @@ Steel is stronger and stiffer, but aluminum has nearly twice the specific streng
 
 #### C. Stress Analysis and Factor of Safety
 
-<p><em><a href="{{ '/assets/images/Section%20C%20-%20Stress%20Analysis%20and%20Factor%20of%20Safety' | relative_url }}" target="_blank" rel="noopener noreferrer">View complete calculations for Section C (PDF)</a></em></p>
+<div style="max-width: 900px; margin: 16px auto 24px;">
+  <iframe src="{{ '/assets/images/Section%20C%20-%20Stress%20Analysis%20and%20Factor%20of%20Safety.pdf' | relative_url }}#view=FitH" title="Section C calculation pages" style="display: block; width: 100%; height: 75vh; min-height: 480px; border: 1px solid #d9a1b7; border-radius: 4px;" loading="lazy"></iframe>
+  <p style="font-size: 0.8rem; text-align: right; margin-top: 6px;"><a href="{{ '/assets/images/Section%20C%20-%20Stress%20Analysis%20and%20Factor%20of%20Safety.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Open full PDF</a></p>
+</div>
 
-<p style="font-size: 0.8rem; font-style: italic;">Note: Unlike the earlier digital notes displayed directly on the site, the calculations for this section are provided as a separate PDF for easier viewing.</p>
+<p style="font-size: 0.8rem; font-style: italic;">Note: Unlike the earlier digital notes displayed directly on the site, the calculations for this section are displayed in a scrollable PDF viewer.</p>
 
 *Preliminary design iteration: uniform 9 mm × 9 mm solid square members. Buckling is excluded.*
 
