@@ -268,6 +268,26 @@ Member forces were recalculated using joint equilibrium and symmetry with the up
 
 Positive stress indicates tension and negative stress indicates compression. The minimum required factor of safety against yielding is 2.0.
 
+**Governing equations:**
+
+$$\sigma=\frac{F}{A}\qquad FS=\frac{\sigma_y}{\lvert\sigma\rvert}$$
+
+Since all members have the same cross-sectional area (81 mm²) and yield strength (240 MPa), the largest axial force magnitude corresponds to the lowest factor of safety.
+
+**Pratt — governing members IJ and JK**
+
+$$\sigma_{IJ}=\sigma_{JK}=\frac{-9073.486}{81}=-112.02\ \text{MPa}$$
+
+$$FS_{\min}=\frac{240}{112.02}\approx 2.143>2$$
+
+**Warren — governing member JK**
+
+$$\sigma_{JK}=\frac{-9071.894}{81}=-112.00\ \text{MPa}$$
+
+$$FS_{\min}=\frac{240}{112.00}\approx 2.143>2$$
+
+Both trusses satisfy the preliminary yielding requirement. The complete member-by-member results are shown below.
+
 ##### C.4 Results Summary
 
 **Pratt Truss**
