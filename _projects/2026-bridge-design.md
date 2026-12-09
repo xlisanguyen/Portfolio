@@ -433,6 +433,46 @@ Both trusses meet the yielding requirement but exceed the allowable vertical def
 
 ### [6] Total Structural Mass Calculation
 
+Total structural mass calculated using the combined member lengths, cross-sectional area, and density of Aluminum 6061-T6.
+
+**<u>Given:</u>**
+
+$$\rho=2710\text{ kg/m}^3$$
+
+$$A=81\times10^{-6}\text{ m}^2$$
+
+**Governing Equation:**
+
+$$\boxed{m=2\rho AL}$$
+
+*Multiplied by 2 to account for both longitudinal trusses.*
+
+#### A. Pratt Truss
+
+$$m=2(2710)(81\times10^{-6})(51.709)$$
+
+<div style="background: #e5f3e5; color: #203b24; padding: 6px 12px; border-radius: 3px; display: inline-block;"><strong>m = 22.70 kg</strong></div>
+
+#### B. Warren Truss
+
+$$m=2(2710)(81\times10^{-6})(54.311)$$
+
+<div style="background: #e5f3e5; color: #203b24; padding: 6px 12px; border-radius: 3px; display: inline-block;"><strong>m = 23.84 kg</strong></div>
+
+#### C. Mass Comparison
+
+| Parameter | Pratt | Warren |
+|---|---:|---:|
+| Total member length per truss (m) | 51.709 | 54.311 |
+| Individual truss mass (kg) | 11.35 | 11.92 |
+| **Combined truss mass (kg)** | **22.70** | **23.84** |
+
+**<u>Percent difference relative to Warren:</u>**
+
+$$\frac{23.84-22.70}{23.84}\times100\approx4.8\%$$
+
+The Pratt configuration is approximately **4.8% lighter** than the Warren configuration for the preliminary design iteration.
+
 <div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
 ### [7] Comparison of Design Iterations
