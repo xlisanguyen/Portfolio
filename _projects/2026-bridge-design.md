@@ -465,11 +465,11 @@ The Pratt truss configuration is **4.8% lighter** than the Warren configuration.
 
 ### [7] Comparison of Design Iterations
 
-Both preliminary designs satisfy the yielding requirement but exceed the allowable deck deflection. Increase the uniform square cross-section while retaining the material and geometry.
+Both preliminary designs satisfy the yielding requirement but exceed the allowable deck deflection. The second iteration uses larger uniform square cross-sections with the original material and geometry unchanged.
 
 #### A. Cross-Section Optimization
 
-Separate the pedestrian and self-weight contributions using the member forces from [3] and [4] and the virtual forces from [5].
+Pedestrian and self-weight contributions are determined from the member forces in [3] and [4] and the virtual forces in [5].
 
 $$F_{SW,1}=F_1-F_P$$
 
@@ -553,7 +553,7 @@ $$\sigma=\frac{F_2}{A_2},\qquad FS=\frac{\sigma_y}{|\sigma|}$$
 
 #### D. Updated Vertical Deflection
 
-The virtual forces remain unchanged. Use the updated actual member forces and cross-sectional areas.
+The virtual member forces remain unchanged. Deflections are calculated using the updated actual member forces and cross-sectional areas.
 
 $$\delta_D=\frac{\sum F_2nL}{A_2E}$$
 
