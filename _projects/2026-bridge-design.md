@@ -217,6 +217,8 @@ Steel is stronger and stiffer, but aluminum has nearly twice the specific streng
 
 #### C. Stress Analysis and Factor of Safety
 
+<p><em><a href="{{ '/assets/images/Section%20C%20-%20Stress%20Analysis%20and%20Factor%20of%20Safety' | relative_url }}" target="_blank" rel="noopener noreferrer">View complete calculations for Section C (PDF)</a></em></p>
+
 *Preliminary design iteration: uniform 9 mm × 9 mm solid square members. Buckling is excluded.*
 
 ##### C.1 Self-Weight
