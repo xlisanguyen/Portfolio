@@ -465,9 +465,142 @@ The Pratt truss configuration is **4.8% lighter** than the Warren configuration.
 
 ### [7] Comparison of Design Iterations
 
-| Iteration | Total truss mass (kg) | Minimum factor of safety | Maximum deflection (mm) |
+Both preliminary designs satisfy the yielding requirement but exceed the allowable deck deflection. Increase the uniform square cross-section while retaining the material and geometry.
+
+#### A. Cross-Section Optimization
+
+Separate the pedestrian and self-weight contributions using the member forces from [3] and [4] and the virtual forces from [5].
+
+$$F_{SW,1}=F_1-F_P$$
+
+$$\delta_{SW}=\frac{\sum (F_1-F_P)nL}{A_1E}$$
+
+For a uniform change in area, the self-weight contribution remains constant and the pedestrian-load contribution is inversely proportional to area.
+
+$$\delta_2=\delta_{P,1}\frac{A_1}{A_2}+\delta_{SW}$$
+
+$$A_{\mathrm{required}}=\frac{A_1\delta_{P,1}}{25-\delta_{SW}}$$
+
+| Parameter | Pratt | Warren |
+|---|---:|---:|
+| Initial area (mm²) | 81 | 81 |
+| Pedestrian deflection at D (mm) | 30.4398 | 31.2304 |
+| Self-weight deflection at D (mm) | 0.2526 | 0.2517 |
+| Required area (mm²) | 99.632 | 102.215 |
+| Required side length (mm) | 9.982 | 10.110 |
+| Selected side length (mm) | 10 | 11 |
+| Selected area (mm²) | 100 | 121 |
+
+*Side lengths rounded up to the nearest whole millimeter.*
+
+#### B. Updated Member Forces
+
+$$w=\rho A_2g$$
+
+$$F_2=F_P+(F_1-F_P)\frac{A_2}{A_1}$$
+
+| Parameter | Pratt | Warren |
+|---|---:|---:|
+| Weight per unit length (N/m) | 2.659 | 3.217 |
+| Self-weight per truss (N) | 137.470 | 174.707 |
+| Aᵧ = Gᵧ (N) | 7568.735 | 7587.354 |
+| Aₓ (N) | 0 | 0 |
+
+##### B.1 Pratt Truss
+
+| Members | Pedestrian force (N) | Iteration 1 force (N) | Iteration 2 force (N) |
 |---|---:|---:|---:|
-| [ID] | — | — | — |
+| AB, FG | 5000.00 | 5040.06 | 5049.46 |
+| BC, EF | 5000.00 | 5040.06 | 5049.46 |
+| CD, DE | 8000.00 | 8065.13 | 8080.41 |
+| HI, KL | −8000.00 | −8065.13 | −8080.41 |
+| IJ, JK | −9000.00 | −9073.49 | −9090.72 |
+| BH, FL | 2500.00 | 2507.00 | 2508.64 |
+| CI, EK | −1250.00 | −1270.89 | −1275.79 |
+| DJ | 0 | −7.00 | −8.64 |
+| AH, LG | −8003.91 | −8068.03 | −8083.07 |
+| HC, EL | 4802.34 | 4842.47 | 4851.89 |
+| ID, DK | 1600.78 | 1614.16 | 1617.30 |
+
+##### B.2 Warren Truss
+
+| Members | Pedestrian force (N) | Iteration 1 force (N) | Iteration 2 force (N) |
+|---|---:|---:|---:|
+| AB, FG | 2500.00 | 2521.37 | 2531.92 |
+| BC, EF | 6500.00 | 6553.71 | 6580.23 |
+| CD, DE | 8500.00 | 8569.87 | 8604.38 |
+| HI, LM | −5000.00 | −5039.56 | −5059.09 |
+| IJ, KL | −8000.00 | −8063.81 | −8095.32 |
+| JK | −9000.00 | −9071.89 | −9107.40 |
+| AH, MG | −6731.46 | −6789.00 | −6817.41 |
+| HB, FM | 6731.46 | 6780.43 | 6804.62 |
+| BI, LF | −4038.87 | −4076.97 | −4095.78 |
+| IC, EL | 4038.87 | 4066.08 | 4079.52 |
+| CJ, KE | −1346.29 | −1362.62 | −1370.68 |
+| JD, DK | 1346.29 | 1351.73 | 1354.42 |
+
+#### C. Updated Stress and Factor of Safety
+
+$$\sigma=\frac{F_2}{A_2},\qquad FS=\frac{\sigma_y}{|\sigma|}$$
+
+| Parameter | Pratt | Warren |
+|---|---:|---:|
+| Governing members | IJ, JK | JK |
+| Maximum force magnitude (N) | 9090.72 | 9107.40 |
+| Maximum stress magnitude (MPa) | 90.91 | 75.27 |
+| Minimum factor of safety | 2.640 | 3.189 |
+| Yielding requirement | Pass | Pass |
+
+#### D. Updated Vertical Deflection
+
+The virtual forces remain unchanged. Use the updated actual member forces and cross-sectional areas.
+
+$$\delta_D=\frac{\sum F_2nL}{A_2E}$$
+
+Pratt:
+
+$$\delta_D=\frac{174,362,071.22}{100(70,000)}=24.91\text{ mm}$$
+
+Warren:
+
+$$\delta_D=\frac{179,207,948.30}{121(70,000)}=21.16\text{ mm}$$
+
+| Joint(s) | Pratt (mm) | Warren (mm) |
+|---|---:|---:|
+| A, G | 0 | 0 |
+| B, F | 13.71 | 11.12 |
+| C, E | 21.43 | 18.55 |
+| D | 24.91 | 21.16 |
+
+Both satisfy the deck deflection requirement of 25 mm. The Pratt top joint J also remains within the limit (24.912 mm).
+
+#### E. Updated Structural Mass
+
+$$m=2\rho A_2L$$
+
+Pratt:
+
+$$m=2(2710)(100\times10^{-6})(51.709)=28.03\text{ kg}$$
+
+Warren:
+
+$$m=2(2710)(121\times10^{-6})(54.311)=35.62\text{ kg}$$
+
+#### F. Final Comparison
+
+| Parameter | Pratt (1) | Pratt (2) | Warren (1) | Warren (2) |
+|---|---:|---:|---:|---:|
+| Square side (mm) | 9 | 10 | 9 | 11 |
+| Area (mm²) | 81 | 100 | 81 | 121 |
+| Total longitudinal truss mass (kg) | 22.70 | 28.03 | 23.84 | 35.62 |
+| Minimum factor of safety | 2.143 | 2.640 | 2.143 | 3.189 |
+| Maximum deck deflection (mm) | 30.69 | 24.91 | 31.48 | 21.16 |
+| Yielding requirement | Pass | Pass | Pass | Pass |
+| Deck deflection requirement | Fail | Pass | Fail | Pass |
+
+$$\frac{35.61823-28.02648}{35.61823}\times100=21.3\%$$
+
+**Selected design:** Pratt truss, iteration 2, with 10 mm × 10 mm solid square members. The revised Pratt is approximately 21.3% lighter than the revised Warren and meets the modeled yielding and deflection requirements. Buckling is excluded from this analysis; the selected section has limited deflection margin and is not a construction-ready design.
 
 <div class="bridge-section-divider" role="separator" style="height: 0; border-top: 1px solid #d9a1b7; margin: 28px 0 20px;"></div>
 
