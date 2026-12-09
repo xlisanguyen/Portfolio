@@ -266,27 +266,27 @@ Member forces were recalculated using joint equilibrium and symmetry with the up
 
 ##### C.3 Normal Stress and Factor of Safety
 
-Positive stress indicates tension and negative stress indicates compression. The minimum required factor of safety against yielding is 2.0.
+Since I used the same material and cross-sectional area for all members, I can start with the members experiencing the largest axial force magnitude to see if either truss fails the factor of safety requirement.
 
-**Governing equations:**
+**Given:** A = 81 mm², σ<sub>y</sub> = 240 MPa, minimum FS = 2
 
-$$\sigma=\frac{F}{A}\qquad FS=\frac{\sigma_y}{\lvert\sigma\rvert}$$
+**Equations:**
 
-Since all members have the same cross-sectional area (81 mm²) and yield strength (240 MPa), the largest axial force magnitude corresponds to the lowest factor of safety.
+$$\sigma=\frac{F}{A},\qquad FS=\frac{\sigma_y}{\lvert\sigma\rvert}$$
 
-**Pratt — governing members IJ and JK**
+*Pratt (members IJ and JK):*
 
 $$\sigma_{IJ}=\sigma_{JK}=\frac{-9073.486}{81}=-112.02\ \text{MPa}$$
 
 $$FS_{\min}=\frac{240}{112.02}\approx 2.143>2$$
 
-**Warren — governing member JK**
+*Warren (member JK):*
 
 $$\sigma_{JK}=\frac{-9071.894}{81}=-112.00\ \text{MPa}$$
 
 $$FS_{\min}=\frac{240}{112.00}\approx 2.143>2$$
 
-Both trusses satisfy the preliminary yielding requirement. The complete member-by-member results are shown below.
+So far, the 9 mm × 9 mm members work for both designs in terms of yielding. I still need to check deflection.
 
 ##### C.4 Results Summary
 
