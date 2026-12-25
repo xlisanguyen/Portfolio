@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Lightweight Pedestrian Truss Bridge
+description: "MAE 2020: Statics and Mechanics of Solids"
 featured: true
 image: /assets/images/ithacaBridge.webp
 imagealt: Ithaca bridge
