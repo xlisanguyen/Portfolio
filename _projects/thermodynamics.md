@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Automobile Air-Conditioning System
+description: "MAE 2210: Thermodynamics"
 featured: true
 image: /assets/images/Screenshot 2026-12-07 203653.png
 imagealt: Automobile air-conditioning system
